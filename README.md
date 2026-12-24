@@ -76,5 +76,5 @@ The **Fund pull and model comparison** workflow under GitHub Actions runs the sa
 An earlier version compared 10-K filings and tracked stocks. Its code still works and is described in the
 [earlier README](docs/archive/EARLIER_README.md).
 
-Independent personal project using public SEC filings. Not affiliated with the SEC or any fund company.
+Uses public SEC filings. Not affiliated with the SEC or any fund company.
 Not investment advice.

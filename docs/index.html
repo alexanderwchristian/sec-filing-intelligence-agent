@@ -85,4 +85,4 @@ for(const id of['fund','form','type','sort'])$(id).onchange=()=>{open=-1;render(
 function worth(){const h=Math.max(0,(+$('hours').value||0)-(+$('review').value||0))*data.weeks,m=x=>'$'+Math.round(x).toLocaleString('en-US');
  $('saved').textContent=Math.round(h)+' hours';$('worth').textContent=m(h*(+$('salary').value||0)/data.workHours)}
 for(const id of['hours','review','salary'])$(id).oninput=worth;$('assumptions').onsubmit=e=>e.preventDefault();worth();render();
-</script><footer>Independent personal project using public SEC filings. Not affiliated with the SEC or any fund company. Not investment advice.</footer></main></body></html>
+</script><footer>Uses public SEC filings. Not affiliated with the SEC or any fund company. Not investment advice.</footer></main></body></html>

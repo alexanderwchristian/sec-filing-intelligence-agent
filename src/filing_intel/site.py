@@ -41,7 +41,7 @@ def _page(title: str, current: str, body: str) -> str:
                     for href, label in (("index.html", "Demo"), ("evals.html", "How I tested it"), (REPO, "Code on GitHub")))
     return (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
             f"<title>{escape(title)}</title><style>{CSS}</style></head><body><main><nav>{links}</nav>{body}"
-            "<footer>Independent personal project using public SEC filings. Not affiliated with the SEC or any fund company. "
+            "<footer>Uses public SEC filings. Not affiliated with the SEC or any fund company. "
             "Not investment advice.</footer></main></body></html>\n")
 
 
