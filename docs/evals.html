@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How I tested the fund brief</title><style>:root{--bg:#f5f6f5;--card:#fff;--ink:#17292e;--muted:#56686d;--line:#dde3e2;--accent:#066c5b;--hot:#a33a1d;--hotbg:#fdeee8}
+@media(prefers-color-scheme:dark){:root{--bg:#10191c;--card:#182428;--ink:#e6edec;--muted:#a2b2b4;--line:#2c3c40;--accent:#74cfb5;--hot:#ffb199;--hotbg:#3d231b}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main{max-width:780px;margin:auto;padding:32px 20px 60px}
+h1{font-size:28px;line-height:1.2;margin:0 0 6px}h2{font-size:19px;margin:36px 0 2px}p{margin:4px 0}.muted{color:var(--muted);font-size:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:12px 0}.top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.when{font-size:14px;font-weight:600;color:var(--accent)}.now .when{color:var(--hot);background:var(--hotbg);border-radius:6px;padding:2px 9px}.what{margin:6px 0}.values{font-weight:600}
+blockquote{margin:8px 0;padding-left:12px;border-left:2px solid var(--line);color:var(--muted);font-size:14.5px;overflow-wrap:anywhere}a{color:var(--accent)}summary{cursor:pointer;color:var(--accent);font-size:14.5px;font-weight:600}
+main{max-width:860px}nav{display:flex;gap:20px;flex-wrap:wrap;font-size:15px;font-weight:600;margin-bottom:34px}nav a{text-decoration:none}nav a[aria-current]{color:var(--ink)}
+h1{font-size:clamp(28px,5vw,40px);letter-spacing:-.02em;margin-bottom:10px}.lede{font-size:18px;max-width:62ch}
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:24px 0}.flow div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;font-size:14px;color:var(--muted)}.flow b{display:block;font-size:30px;line-height:1.2;color:var(--ink)}
+.flow div:last-child b{color:var(--hot)}.note{border-left:3px solid var(--accent);padding:2px 0 2px 14px;margin:18px 0;color:var(--muted);font-size:15px}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:15px;margin:12px 0}th,td{text-align:left;padding:9px 12px 9px 0;border-bottom:1px solid var(--line);vertical-align:top}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.prose p,.prose li{max-width:68ch}.prose h2{margin-top:40px}footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+</style></head><body><main><nav><a href="index.html">Demo</a><a href="evals.html" aria-current=page>How I tested it</a><a href="https://github.com/alexanderwchristian/sec-filing-intelligence-agent">Code on GitHub</a></nav><div class="prose"><h1>How I tested it</h1>
+<p class="lede">For a fund analyst, missing a real change costs far more than reading one extra line. So I put recall first: of the changes that matter, how many does the tool catch?</p>
+<h2>1. Decide what counts</h2>
+<p>AI drafted the practice cases and their labels. I reviewed every one, changed the ones I disagreed with, and wrote down what counts:</p>
+<div class="scroll"><table><tr><th>Material</th><td>Fees, waivers ending, managers, strategy, limits, index, minimum investment, fund name, closing or merging</td></tr>
+<tr><th>Worth noting</th><td>Very small expense moves, routine waiver extensions, updated returns, board changes</td></tr>
+<tr><th>Leave out</th><td>Rewording, broker-specific sales charge rules, index brand renames</td></tr>
+<tr><th>Out of scope</th><td>Risk wording. It can matter, but I kept this proof of concept focused</td></tr></table></div>
+<h2>2. Compare models on the same practice cases</h2>
+<p>24 fictional cases, 3 runs each, with the same prompt, output format and effort for every model. Code does the scoring, so no AI grades another AI.</p>
+<div class="scroll"><table><thead><tr><th>Model</th><th class="n">Recall</th><th class="n">Precision</th><th class="n">Upcoming changes caught</th><th class="n">Median time</th><th class="n">Total cost</th></tr></thead><tbody><tr><td>Claude Haiku 5.5</td><td class="n">100%</td><td class="n">100%</td><td class="n">100%</td><td class="n">2.1s</td><td class="n">$0.03</td></tr><tr><td>Claude Sonnet 5.6</td><td class="n">100%</td><td class="n">100%</td><td class="n">100%</td><td class="n">2.5s</td><td class="n">$0.44</td></tr><tr><td>GPT-6.2 Sol</td><td class="n">100%</td><td class="n">95%</td><td class="n">94%</td><td class="n">2.7s</td><td class="n">$0.26</td></tr><tr><td>GPT-6 Luna</td><td class="n">96%</td><td class="n">100%</td><td class="n">100%</td><td class="n">1.9s</td><td class="n">$0.01</td></tr><tr><td>Keyword rules (no AI)</td><td class="n">33%</td><td class="n">47%</td><td class="n">9%</td><td class="n">0.0s</td><td class="n">$0.00</td></tr></tbody></table></div>
+<p>The rules-only version caught 33% of material changes, which is why the tool uses a model. The AI models score close together because these cases are short and the prompt was written with their rules in mind. This shows the approach works. It does not predict results on real filings.</p>
+<p>The demo uses Claude Haiku 5.5, a low-cost model that caught every material practice case. The gap to GPT-6 Luna is a single case, so I would not call it a clear winner.</p>
+<h2>3. Check it on real filings</h2>
+<p>I ran two low-cost models on real filings for 20 funds and reviewed what they flagged.</p>
+<p><strong>When only one model flagged a change, I agreed it was material 3 of 34 times.</strong> I left out 28. Most were fine print, so I turned those verdicts into rules.</p>
+<p><strong>When both models flagged a change, I agreed it was material 23 of 29 times</strong> (79%). I marked 2 more as worth noting. I reviewed a varied selection of these, not a random sample.</p><p>So agreement between two models is a useful signal, and a change only one model reports deserves more doubt.</p>
+<h2>What testing changed</h2>
+<ul><li><strong>The answer key was wrong once.</strong> The models flagged a new high-yield bond allowance that the draft labels had missed. I agreed with them, and the label was corrected.</li>
+<li><strong>The scoring was unfair once.</strong> It penalized models for reporting that total expenses rose along with the management fee. That was true, so the scoring was fixed.</li>
+<li><strong>Real filings exposed noise that practice cases did not.</strong> One Vanguard board notice appeared separately for five funds. It now appears once.</li>
+<li><strong>Dates needed their own logic.</strong> An upcoming change stays visible until a week after it takes effect, however old the filing is.</li></ul>
+<h2>What I have not proven</h2>
+<ul><li>Recall on real filings. That needs someone to read whole filings and list every change.</li>
+<li>That the labels hold up with other analysts. One person reviewed them.</li>
+<li>That it covers everything. It reads summary prospectuses and supplements, not full prospectuses.</li></ul>
+<h2>What I would build next</h2>
+<ul><li><strong>Feedback in the product.</strong> Let analysts open the filing, challenge the evidence, and mark a change material, worth noting or leave out. Each verdict becomes a new test case.</li>
+<li><strong>Checks that run by themselves.</strong> Rescore the tool on a schedule and whenever a model or filing format changes, and raise an alert if recall drops.</li>
+<li><strong>Define your own change type.</strong> Describe something new to look for, label a few examples, and see its recall, precision and cost before turning it on.</li>
+<li><strong>Ask a question.</strong> Chat about a fund, filing or change, with every answer quoting the filing.</li></ul>
+<p><a href="https://github.com/alexanderwchristian/sec-filing-intelligence-agent/tree/main/evals/fund">See the cases, labels and results</a></p></div><footer>Independent personal project using public SEC filings. Not affiliated with the SEC or any fund company. Not investment advice.</footer></main></body></html>

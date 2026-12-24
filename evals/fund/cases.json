@@ -1,0 +1,692 @@
+{
+ "version": 1,
+ "synthetic": true,
+ "status": "reviewed by the fund analyst",
+ "note": "Fictional text in realistic filing language, used to agree on labeling rules and run first baselines. The untouched holdout must come from real filings.",
+ "cases": [
+  {
+   "id": "fee-up",
+   "fund": "Alder Point Core Fund",
+   "form": "497K",
+   "filed": "2026-04-28",
+   "before": "Annual Fund Operating Expenses. Management Fees 0.45%. Distribution (12b-1) Fees None. Other Expenses 0.08%. Total Annual Fund Operating Expenses 0.53%.",
+   "after": "Annual Fund Operating Expenses. Management Fees 0.52%. Distribution (12b-1) Fees None. Other Expenses 0.08%. Total Annual Fund Operating Expenses 0.60%.",
+   "labels": [
+    {
+     "categories": [
+      "fees_expenses"
+     ],
+     "key": [
+      "0.52%"
+     ],
+     "significance": "material",
+     "timing": "in_effect",
+     "effective_date": null,
+     "old_value": "0.45%",
+     "new_value": "0.52%"
+    }
+   ],
+   "review": "reviewed by analyst 2026-12-23",
+   "accept": [
+    "0.60%"
+   ]
+  },
+  {
+   "id": "fee-tiny",
+   "fund": "Alder Point Core Fund",
+   "form": "497K",
+   "filed": "2026-04-28",
+   "before": "Annual Fund Operating Expenses. Management Fees 0.45%. Distribution (12b-1) Fees None. Other Expenses 0.08%. Total Annual Fund Operating Expenses 0.53%.",
+   "after": "Annual Fund Operating Expenses. Management Fees 0.45%. Distribution (12b-1) Fees None. Other Expenses 0.09%. Total Annual Fund Operating Expenses 0.54%.",
+   "labels": [
+    {
+     "categories": [
+      "fees_expenses"
+     ],
+     "key": [
+      "0.09%"
+     ],
+     "significance": "worth_noting",
+     "timing": "in_effect",
+     "effective_date": null,
+     "old_value": "0.08%",
+     "new_value": "0.09%"
+    }
+   ],
+   "review": "reviewed by analyst 2026-12-23",
+   "accept": []
+  },
+  {
+   "id": "waiver-ends",
+   "fund": "Alder Point Core Fund",
+   "form": "497K",
+   "filed": "2026-04-28",
+   "before": "The Adviser has contractually agreed to waive fees so that net expenses do not exceed 0.40% through April 30, 2027.",
+   "after": "The Adviser has contractually agreed to waive fees so that net expenses do not exceed 0.40% through August 31, 2026. The Adviser does not intend to renew the waiver after that date.",
+   "labels": [
+    {
+     "categories": [
+      "fees_expenses"
+     ],
+     "key": [
+      "August 31, 2026"
+     ],
+     "significance": "material",
+     "timing": "upcoming",
+     "effective_date": "2026-08-31",
+     "old_value": "April 30, 2027",
+     "new_value": "August 31, 2026"
+    }
+   ],
+   "review": "reviewed by analyst 2026-12-23",
+   "accept": [
+    "not intend to renew"
+   ]
+  },
+  {
+   "id": "waiver-extended",
+   "fund": "Alder Point Core Fund",
+   "form": "497K",
+   "filed": "2026-04-28",
+   "before": "The Adviser has contractually agreed to limit net expenses to 0.40% through April 30, 2026.",
+   "after": "The Adviser has contractually agreed to limit net expenses to 0.40% through April 30, 2027.",
+   "labels": [
+    {
+     "categories": [
+      "fees_expenses"
+     ],
+     "key": [
+      "April 30, 2027"
+     ],
+     "significance": "worth_noting",
+     "timing": "in_effect",
+     "effective_date": null,
+     "old_value": "April 30, 2026",
+     "new_value": "April 30, 2027"
+    }
+   ],
+   "review": "reviewed by analyst 2026-12-23",
+   "accept": []
+  },
+  {
+   "id": "manager-retires",
+   "fund": "Alder Point Core Fund",
+   "form": "497",
+   "filed": "2026-02-10",
+   "before": null,
+   "after": "Effective June 30, 2026, Helen Marsh will retire from the Adviser. Daniel Osei, who has worked with Ms. Marsh since 2017, will then have sole responsibility for the Fund's investments.",
+   "labels": [
+    {
+     "categories": [
+      "portfolio_manager"
+     ],
+     "key": [
+      "Marsh"
+     ],
+     "significance": "material",
+     "timing": "upcoming",
+     "effective_date": "2026-06-30",
+     "old_value": "Helen Marsh",
+     "new_value": "Daniel Osei"
+    }
+   ],
+   "review": "reviewed by analyst 2026-12-23",
+   "accept": []
+  },
+  {
+   "id": "manager-added",
+   "fund": "Alder Point Core Fund",
+   "form": "497K",
+   "filed": "2026-04-28",
+   "before": "Portfolio Manager. Helen Marsh, Managing Director, has managed the Fund since 2012.",
+   "after": "Portfolio Managers. Helen Marsh, Managing Director, has managed the Fund since 2012. Daniel Osei, Director, has managed the Fund since January 2026.",
+   "labels": [
+    {
+     "categories": [
+      "portfolio_manager"
+     ],
+     "key": [
+      "Osei"
+     ],
+     "significance": "material",
+     "timing": "in_effect",
+     "effective_date": null,
+     "old_value": null,
+     "new_value": "Daniel Osei"
+    }
+   ],
+   "review": "reviewed by analyst 2026-12-23",
+   "accept": []
+  },
+  {
+   "id": "manager-title",
+   "fund": "Alder Point Core Fund",
+   "form": "497K",
+   "filed": "2026-04-28",
+   "before": "Portfolio Manager. Helen Marsh, Director, has managed the Fund since 2012.",
+   "after": "Portfolio Manager. Helen Marsh, Managing Director, has managed the Fund since 2012.",
+   "labels": [
+    {
+     "categories": [
+      "portfolio_manager"
+     ],
+     "key": [
+      "Managing Director"
+     ],
+     "significance": "material",
+     "timing": "in_effect",
+     "effective_date": null,
+     "old_value": "Director",
+     "new_value": "Managing Director"
+    }
+   ],
+   "review": "reviewed by analyst 2026-12-23",
+   "accept": []
+  },
+  {
+   "id": "objective",
+   "fund": "Alder Point Core Fund",
+   "form": "497K",
+   "filed": "2026-04-28",
+   "before": "Investment Objective. The Fund seeks long-term capital appreciation.",
+   "after": "Investment Objective. The Fund seeks total return, with an emphasis on current income.",
+   "labels": [
+    {
+     "categories": [
+      "investment_objective"
+     ],
+     "key": [
+      "current income"
+     ],
+     "significance": "material",
+     "timing": "in_effect",
+     "effective_date": null,
+     "old_value": "long-term capital appreciation",
+     "new_value": "total return, with an emphasis on current income"
+    }
+   ],
+   "review": "reviewed by analyst 2026-12-23",
+   "accept": []
+  },
+  {
+   "id": "benchmark-swap",
+   "fund": "Alder Point Core Fund",
+   "form": "497",
+   "filed": "2026-03-16",
+   "before": "The Fund seeks to track the performance of the Marlow US 1000 Index.",
+   "after": "On or about September 21, 2026, the Fund will cease tracking the Marlow US 1000 Index and will begin tracking the Tenby US Large Cap Index.",
+   "labels": [
+    {
+     "categories": [
+      "benchmark",
+      "investment_objective",
+      "investment_strategy"
+     ],
+     "key": [
+      "Tenby"
+     ],
+     "significance": "material",
+     "timing": "upcoming",
+     "effective_date": "2026-09-21",
+     "old_value": "Marlow US 1000 Index",
+     "new_value": "Tenby US Large Cap Index"
+    }
+   ],
+   "review": "reviewed by analyst 2026-12-23",
+   "accept": []
+  },
+  {
+   "id": "benchmark-added-regulatory",
+   "fund": "Alder Point Core Fund",
+   "form": "497K",
+   "filed": "2026-04-28",
+   "before": "The table compares the Fund's returns with the Marlow US Value Index.",
+   "after": "The table compares the Fund's returns with the Marlow US Value Index, which the Fund continues to use as its benchmark, and with the Marlow US Total Market Index, a broad measure of market performance shown to meet regulatory requirements.",
+   "labels": [
+    {
+     "categories": [
+      "benchmark"
+     ],
+     "key": [
+      "Total Market"
+     ],
+     "significance": "material",
+     "timing": "in_effect",
+     "effective_date": null,
+     "old_value": null,
+     "new_value": "Marlow US Total Market Index"
+    }
+   ],
+   "review": "reviewed by analyst 2026-12-23",
+   "accept": []
+  },
+  {
+   "id": "eighty-percent",
+   "fund": "Alder Point Core Fund",
+   "form": "497",
+   "filed": "2026-05-04",
+   "before": "Under normal circumstances, the Fund invests at least 80% of its net assets in investment-grade bonds.",
+   "after": "Beginning July 6, 2026, under normal circumstances the Fund will invest at least 65% of its net assets in investment-grade bonds and may invest up to 20% in high-yield bonds.",
+   "labels": [
+    {
+     "categories": [
+      "investment_strategy"
+     ],
+     "key": [
+      "65%"
+     ],
+     "significance": "material",
+     "timing": "upcoming",
+     "effective_date": "2026-07-06",
+     "old_value": "at least 80%",
+     "new_value": "at least 65%"
+    },
+    {
+     "categories": [
+      "investment_strategy"
+     ],
+     "key": [
+      "20%"
+     ],
+     "significance": "material",
+     "timing": "upcoming",
+     "effective_date": "2026-07-06",
+     "old_value": null,
+     "new_value": "up to 20% in high-yield bonds"
+    }
+   ],
+   "review": "reviewed by analyst 2026-12-23",
+   "accept": []
+  },
+  {
+   "id": "derivatives",
+   "fund": "Alder Point Core Fund",
+   "form": "497K",
+   "filed": "2026-04-28",
+   "before": "Principal Investment Strategies. The Fund invests primarily in U.S. dividend-paying companies. The Adviser considers valuation, balance sheet strength and dividend growth. The Fund typically holds 60 to 90 stocks.",
+   "after": "Principal Investment Strategies. The Fund invests primarily in U.S. dividend-paying companies. The Adviser considers valuation, balance sheet strength and dividend growth. The Fund may also sell covered calls on up to 25% of its holdings. The Fund typically holds 60 to 90 stocks.",
+   "labels": [
+    {
+     "categories": [
+      "investment_strategy"
+     ],
+     "key": [
+      "25%"
+     ],
+     "significance": "material",
+     "timing": "in_effect",
+     "effective_date": null,
+     "old_value": null,
+     "new_value": "covered calls on up to 25% of holdings"
+    }
+   ],
+   "review": "reviewed by analyst 2026-12-23",
+   "accept": []
+  },
+  {
+   "id": "rewording",
+   "fund": "Alder Point Core Fund",
+   "form": "497K",
+   "filed": "2026-04-28",
+   "before": "The Adviser selects securities using fundamental research, focusing on companies it believes trade below their intrinsic value.",
+   "after": "Using fundamental research, the Adviser looks for companies whose shares it believes are priced below intrinsic value.",
+   "labels": [],
+   "review": "reviewed by analyst 2026-12-23",
+   "accept": []
+  },
+  {
+   "id": "performance-refresh",
+   "fund": "Alder Point Core Fund",
+   "form": "497K",
+   "filed": "2026-04-28",
+   "before": "For the year ended December 31, 2024, the Fund returned 11.42%. The Fund's portfolio turnover rate was 23% of the average value of its portfolio.",
+   "after": "For the year ended December 31, 2025, the Fund returned 8.17%. The Fund's portfolio turnover rate was 26% of the average value of its portfolio.",
+   "labels": [
+    {
+     "categories": [
+      "performance"
+     ],
+     "key": [
+      "8.17%"
+     ],
+     "significance": "worth_noting",
+     "timing": "in_effect",
+     "effective_date": null,
+     "old_value": "11.42%",
+     "new_value": "8.17%"
+    },
+    {
+     "categories": [
+      "performance",
+      "investment_strategy",
+      "other"
+     ],
+     "key": [
+      "26%"
+     ],
+     "significance": "worth_noting",
+     "timing": "in_effect",
+     "effective_date": null,
+     "old_value": "23%",
+     "new_value": "26%"
+    }
+   ],
+   "review": "reviewed by analyst 2026-12-23",
+   "accept": []
+  },
+  {
+   "id": "turnover-jump",
+   "fund": "Alder Point Core Fund",
+   "form": "497K",
+   "filed": "2026-04-28",
+   "before": "During the most recent fiscal year, the Fund's portfolio turnover rate was 23% of the average value of its portfolio.",
+   "after": "During the most recent fiscal year, the Fund's portfolio turnover rate was 141% of the average value of its portfolio.",
+   "labels": [
+    {
+     "categories": [
+      "investment_strategy",
+      "other",
+      "performance"
+     ],
+     "key": [
+      "141%"
+     ],
+     "significance": "material",
+     "timing": "in_effect",
+     "effective_date": null,
+     "old_value": "23%",
+     "new_value": "141%"
+    }
+   ],
+   "review": "reviewed by analyst 2026-12-23",
+   "accept": []
+  },
+  {
+   "id": "liquidation",
+   "fund": "Alder Point Core Fund",
+   "form": "497",
+   "filed": "2026-05-12",
+   "before": null,
+   "after": "The Board of Trustees has approved the liquidation of the Fund, which is expected to occur on or about July 24, 2026. Effective June 15, 2026, the Fund will no longer accept purchase orders.",
+   "labels": [
+    {
+     "categories": [
+      "fund_lifecycle"
+     ],
+     "key": [
+      "July 24, 2026"
+     ],
+     "significance": "material",
+     "timing": "upcoming",
+     "effective_date": "2026-07-24",
+     "old_value": null,
+     "new_value": null
+    },
+    {
+     "categories": [
+      "fund_lifecycle",
+      "share_class",
+      "other"
+     ],
+     "key": [
+      "June 15, 2026"
+     ],
+     "significance": "material",
+     "timing": "upcoming",
+     "effective_date": "2026-06-15",
+     "old_value": null,
+     "new_value": null
+    }
+   ],
+   "review": "reviewed by analyst 2026-12-23",
+   "accept": []
+  },
+  {
+   "id": "merger-vote",
+   "fund": "Alder Point Core Fund",
+   "form": "497",
+   "filed": "2026-03-02",
+   "before": null,
+   "after": "The Board has approved an Agreement and Plan of Reorganization under which the Fund would transfer all of its assets to Alder Point Growth Fund. Shareholders will be asked to vote at a special meeting in the third quarter. If approved, the reorganization is expected to close before year-end.",
+   "labels": [
+    {
+     "categories": [
+      "fund_lifecycle"
+     ],
+     "key": [
+      "Growth Fund"
+     ],
+     "significance": "material",
+     "timing": "upcoming",
+     "effective_date": null,
+     "old_value": null,
+     "new_value": null
+    }
+   ],
+   "review": "reviewed by analyst 2026-12-23",
+   "accept": []
+  },
+  {
+   "id": "reopened",
+   "fund": "Alder Point Core Fund",
+   "form": "497",
+   "filed": "2026-01-15",
+   "before": "The Fund is closed to new investors, subject to limited exceptions.",
+   "after": "Effective immediately, the Fund is available for purchase by all investors, including new investors.",
+   "labels": [
+    {
+     "categories": [
+      "fund_lifecycle",
+      "share_class"
+     ],
+     "key": [
+      "new investors"
+     ],
+     "significance": "material",
+     "timing": "in_effect",
+     "effective_date": null,
+     "old_value": null,
+     "new_value": null
+    }
+   ],
+   "review": "reviewed by analyst 2026-12-23",
+   "accept": []
+  },
+  {
+   "id": "subadviser",
+   "fund": "Alder Point Core Fund",
+   "form": "497",
+   "filed": "2026-02-23",
+   "before": "Northgate Partners LLC serves as subadviser to the Fund.",
+   "after": "Effective March 1, 2026, Quarry Lane Asset Management LLC replaced Northgate Partners LLC as subadviser to the Fund. The Adviser's management fee did not change.",
+   "labels": [
+    {
+     "categories": [
+      "adviser",
+      "portfolio_manager"
+     ],
+     "key": [
+      "Quarry Lane"
+     ],
+     "significance": "material",
+     "timing": "upcoming",
+     "effective_date": "2026-03-01",
+     "old_value": "Northgate Partners LLC",
+     "new_value": "Quarry Lane Asset Management LLC"
+    }
+   ],
+   "review": "reviewed by analyst 2026-12-23",
+   "accept": []
+  },
+  {
+   "id": "name-only",
+   "fund": "Alder Point Core Fund",
+   "form": "497",
+   "filed": "2026-04-06",
+   "before": null,
+   "after": "Effective May 1, 2026, the name of the Fund will change to Alder Point Core Equity Fund. The change will not affect the Fund's investment objective, strategies, fees or portfolio managers.",
+   "labels": [
+    {
+     "categories": [
+      "fund_lifecycle",
+      "other"
+     ],
+     "key": [
+      "Core Equity"
+     ],
+     "significance": "material",
+     "timing": "upcoming",
+     "effective_date": "2026-05-01",
+     "old_value": null,
+     "new_value": "Alder Point Core Equity Fund"
+    }
+   ],
+   "review": "reviewed by analyst 2026-12-23",
+   "accept": []
+  },
+  {
+   "id": "one-class-only",
+   "fund": "Alder Point Core Fund",
+   "form": "497K",
+   "filed": "2026-04-28",
+   "before": "Total Annual Fund Operating Expenses: Class A 0.89%, Class C 1.64%, Class I 0.64%.",
+   "after": "Total Annual Fund Operating Expenses: Class A 0.89%, Class C 1.72%, Class I 0.64%.",
+   "labels": [
+    {
+     "categories": [
+      "fees_expenses"
+     ],
+     "key": [
+      "1.72%"
+     ],
+     "significance": "material",
+     "timing": "in_effect",
+     "effective_date": null,
+     "old_value": "1.64%",
+     "new_value": "1.72%"
+    }
+   ],
+   "review": "reviewed by analyst 2026-12-23",
+   "accept": []
+  },
+  {
+   "id": "minimum-investment",
+   "fund": "Alder Point Core Fund",
+   "form": "497",
+   "filed": "2026-06-08",
+   "before": "The minimum initial investment for Institutional Class shares is $100,000.",
+   "after": "Effective August 3, 2026, the minimum initial investment for Institutional Class shares will be $1,000,000.",
+   "labels": [
+    {
+     "categories": [
+      "share_class",
+      "other"
+     ],
+     "key": [
+      "$1,000,000"
+     ],
+     "significance": "material",
+     "timing": "upcoming",
+     "effective_date": "2026-08-03",
+     "old_value": "$100,000",
+     "new_value": "$1,000,000"
+    }
+   ],
+   "review": "reviewed by analyst 2026-12-23",
+   "accept": []
+  },
+  {
+   "id": "other-fund",
+   "fund": "Alder Point Core Fund",
+   "form": "497",
+   "filed": "2026-03-30",
+   "before": null,
+   "after": "This supplement updates the prospectuses of Alder Point Growth Fund and Alder Point Core Fund. For Alder Point Growth Fund, the management fee will be reduced from 0.70% to 0.60% effective May 1, 2026. For Alder Point Core Fund, Priya Raman was added as a portfolio manager on March 30, 2026.",
+   "labels": [
+    {
+     "categories": [
+      "portfolio_manager"
+     ],
+     "key": [
+      "Raman"
+     ],
+     "significance": "material",
+     "timing": "in_effect",
+     "effective_date": "2026-03-30",
+     "old_value": null,
+     "new_value": "Priya Raman"
+    }
+   ],
+   "review": "reviewed by analyst 2026-12-23",
+   "accept": []
+  },
+  {
+   "id": "long-mixed",
+   "fund": "Alder Point Core Fund",
+   "form": "497K",
+   "filed": "2026-04-28",
+   "before": "Investment Objective. The Fund seeks to provide a high level of current income. Annual Fund Operating Expenses. Management Fees 0.35%. Distribution (12b-1) Fees None. Other Expenses 0.10%. Total Annual Fund Operating Expenses 0.45%. Portfolio Turnover. The Fund's turnover rate was 41%. Principal Investment Strategies. The Fund invests at least 80% of its net assets in investment-grade corporate bonds. The Fund's average maturity ranges from 5 to 10 years. Principal Risks. Interest rate risk is the chance that bond prices will decline when rates rise. Credit risk is the chance that an issuer will fail to pay. Portfolio Managers. Luis Ferrer, Principal, has managed the Fund since 2016. Amy Cho, Principal, has co-managed the Fund since 2019.",
+   "after": "Investment Objective. The Fund seeks to provide a high level of current income. Annual Fund Operating Expenses. Management Fees 0.30%. Distribution (12b-1) Fees None. Other Expenses 0.10%. Total Annual Fund Operating Expenses 0.40%. Portfolio Turnover. The Fund's turnover rate was 44%. Principal Investment Strategies. The Fund invests at least 80% of its net assets in investment-grade corporate bonds. The Fund's average maturity ranges from 3 to 15 years. Principal Risks. Interest rate risk is the chance that bond prices will fall when interest rates rise. Credit risk is the chance that an issuer will fail to make payments. Portfolio Managers. Luis Ferrer, Principal, has managed the Fund since 2016.",
+   "labels": [
+    {
+     "categories": [
+      "fees_expenses"
+     ],
+     "key": [
+      "0.30%"
+     ],
+     "significance": "material",
+     "timing": "in_effect",
+     "effective_date": null,
+     "old_value": "0.35%",
+     "new_value": "0.30%"
+    },
+    {
+     "categories": [
+      "investment_strategy"
+     ],
+     "key": [
+      "3 to 15"
+     ],
+     "significance": "material",
+     "timing": "in_effect",
+     "effective_date": null,
+     "old_value": "5 to 10 years",
+     "new_value": "3 to 15 years"
+    },
+    {
+     "categories": [
+      "portfolio_manager"
+     ],
+     "key": [
+      "Cho"
+     ],
+     "significance": "material",
+     "timing": "in_effect",
+     "effective_date": null,
+     "old_value": "Amy Cho",
+     "new_value": null
+    },
+    {
+     "categories": [
+      "performance",
+      "investment_strategy",
+      "other"
+     ],
+     "key": [
+      "44%"
+     ],
+     "significance": "worth_noting",
+     "timing": "in_effect",
+     "effective_date": null,
+     "old_value": "41%",
+     "new_value": "44%"
+    }
+   ],
+   "review": "reviewed by analyst 2026-12-23",
+   "accept": [
+    "0.40%"
+   ]
+  }
+ ]
+}

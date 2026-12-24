@@ -1,0 +1,106 @@
+{
+ "what": "The same cases scored with the detector from commit 91c0550, before the fixes. Kept for comparison; not used by any test.",
+ "benchmark": {
+  "cases": 35,
+  "passed": 18,
+  "events": {
+   "tp": 44,
+   "fp": 11,
+   "fn": 10,
+   "precision": 0.8,
+   "recall": 0.815,
+   "f1": 0.807
+  },
+  "tiers": {
+   "adversarial": {
+    "cases": 10,
+    "passed": 5,
+    "tp": 29,
+    "fp": 7,
+    "fn": 3,
+    "precision": 0.806,
+    "recall": 0.906,
+    "f1": 0.853
+   },
+   "core": {
+    "cases": 22,
+    "passed": 13,
+    "tp": 15,
+    "fp": 1,
+    "fn": 6,
+    "precision": 0.938,
+    "recall": 0.714,
+    "f1": 0.811
+   },
+   "stretch": {
+    "cases": 3,
+    "passed": 0,
+    "tp": 0,
+    "fp": 3,
+    "fn": 1,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+   }
+  },
+  "effective_dates": {
+   "checked": 4,
+   "correct": 0
+  },
+  "failed_cases": [
+   "fund-fee-prose",
+   "fund-fee-table",
+   "fund-manager-added-plural",
+   "fund-strategy-added",
+   "fund-liquidation-supplement",
+   "fund-layout-only",
+   "fund-new-class-listed-first",
+   "fund-as-of-is-not-effective",
+   "fund-table-then-sentence",
+   "stock-credit-facility",
+   "stock-8k-restructuring",
+   "stock-8k-merger",
+   "stock-8k-cfo-resigns",
+   "stock-typography-only",
+   "stretch-paraphrase",
+   "stretch-year-roll",
+   "stretch-guidance-no-keyword"
+  ]
+ },
+ "holdout": {
+  "cases": 14,
+  "passed": 8,
+  "events": {
+   "tp": 8,
+   "fp": 0,
+   "fn": 5,
+   "precision": 1.0,
+   "recall": 0.615,
+   "f1": 0.762
+  },
+  "tiers": {
+   "holdout": {
+    "cases": 14,
+    "passed": 8,
+    "tp": 8,
+    "fp": 0,
+    "fn": 5,
+    "precision": 1.0,
+    "recall": 0.615,
+    "f1": 0.762
+   }
+  },
+  "effective_dates": {
+   "checked": 1,
+   "correct": 0
+  },
+  "failed_cases": [
+   "h-fund-net-expense-cap",
+   "h-fund-manager-retires-no-title",
+   "h-fund-reorganization",
+   "h-stock-customer-loss",
+   "h-stock-8k-auditor",
+   "h-stock-8k-interim-ceo"
+  ]
+ }
+}

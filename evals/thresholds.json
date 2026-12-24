@@ -1,0 +1,10 @@
+{
+  "benchmark.tiers.core.recall": 1.0,
+  "benchmark.tiers.core.precision": 1.0,
+  "benchmark.tiers.adversarial.recall": 1.0,
+  "benchmark.tiers.adversarial.precision": 1.0,
+  "benchmark.effective_dates.correct": 4,
+  "holdout.events.recall": 0.76,
+  "holdout.events.precision": 0.9,
+  "holdout.effective_dates.correct": 3
+}

@@ -1,0 +1,147 @@
+{
+ "version": 1,
+ "synthetic": true,
+ "note": "Fictional companies, funds and filings for the offline demo.",
+ "since": "2026-01-01",
+ "entities": [
+  {
+   "kind": "stock",
+   "name": "Meridian Loop Systems",
+   "ticker": "MLSX",
+   "filings": [
+    {
+     "accession": "DEMO-MLSX-10K-2024",
+     "form": "10-K",
+     "filed": "2025-02-20",
+     "period_end": "2024-12-31",
+     "paragraphs": [
+      "We design and sell workflow software to regional logistics customers in North America.",
+      "Total revenue for the year was $412 million, driven by growth in subscription contracts.",
+      "Operating income was $58 million for the year, reflecting disciplined hiring.",
+      "Morgan Lee has served as our Chief Financial Officer since 2018.",
+      "Our operations depend on third-party data centers, and cybersecurity threats could disrupt service to customers.",
+      "Our board of directors has seven members, five of whom are independent."
+     ]
+    },
+    {
+     "accession": "DEMO-MLSX-10K-2025",
+     "form": "10-K",
+     "filed": "2026-02-20",
+     "period_end": "2025-12-31",
+     "paragraphs": [
+      "We design and sell workflow software to regional logistics customers in North America.",
+      "Total revenue for the year was $365 million, reflecting the loss of two subscription contracts.",
+      "Operating income was $31 million for the year, reflecting higher hosting costs.",
+      "Taylor Kim has served as our Chief Financial Officer since 2025.",
+      "Our operations depend on third-party data centers, and cybersecurity threats could disrupt service to customers.",
+      "In August we experienced a cybersecurity incident that interrupted service for some customers for four days.",
+      "In October we entered into a $150 million revolving credit facility that matures in 2031.",
+      "Our board of directors has seven members, five of whom are independent."
+     ]
+    },
+    {
+     "accession": "DEMO-MLSX-8K-0304",
+     "form": "8-K",
+     "filed": "2026-03-04",
+     "period_end": null,
+     "paragraphs": [
+      "The Company approved a restructuring plan that reduces its workforce by about 12%, effective March 31, 2026."
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "stock",
+   "name": "Fenwick Tidal Energy",
+   "ticker": "FTEN",
+   "filings": [
+    {
+     "accession": "DEMO-FTEN-10Q-Q1-2025",
+     "form": "10-Q",
+     "filed": "2025-05-05",
+     "period_end": "2025-03-31",
+     "paragraphs": [
+      "We develop and operate small tidal generation projects along the Atlantic coast.",
+      "Net sales for the quarter were $81 million across all regions.",
+      "We were in compliance with every debt covenant at quarter end."
+     ]
+    },
+    {
+     "accession": "DEMO-FTEN-10Q-Q3-2025",
+     "form": "10-Q",
+     "filed": "2025-11-05",
+     "period_end": "2025-09-30",
+     "paragraphs": [
+      "We develop and operate small tidal generation projects along the Atlantic coast.",
+      "Net sales for the quarter were $88 million across all regions."
+     ]
+    },
+    {
+     "accession": "DEMO-FTEN-10Q-Q1-2026",
+     "form": "10-Q",
+     "filed": "2026-05-05",
+     "period_end": "2026-03-31",
+     "paragraphs": [
+      "We develop and operate small tidal generation projects along the Atlantic coast.",
+      "Net sales for the quarter were $96 million across all regions.",
+      "We were not in compliance with one debt covenant at quarter end and obtained a waiver from our lenders."
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "fund",
+   "name": "Harbor Ridge Income Fund",
+   "ticker": "HRIFX",
+   "series_id": "S990000001",
+   "class_id": "C990000001",
+   "filings": [
+    {
+     "accession": "DEMO-HRIFX-485B-2025",
+     "form": "485BPOS",
+     "filed": "2025-04-28",
+     "period_end": null,
+     "paragraphs": [
+      "Harbor Ridge Income Fund, a series of Harbor Ridge Trust. Series S990000001, Class A C990000001.",
+      "The Fund's investment objective is current income consistent with preservation of capital.",
+      "<table><tr><td>Management Fees</td><td>0.50%</td></tr><tr><td>Distribution (12b-1) Fees</td><td>0.25%</td></tr><tr><td>Other Expenses</td><td>0.10%</td></tr></table>",
+      "Alice Smith is the portfolio manager primarily responsible for day-to-day management of the Fund.",
+      "The Fund compares its returns with its benchmark index, the Alder Broad Bond Index."
+     ]
+    },
+    {
+     "accession": "DEMO-HRIFX-485B-2026",
+     "form": "485BPOS",
+     "filed": "2026-04-28",
+     "period_end": null,
+     "paragraphs": [
+      "Harbor Ridge Income Fund, a series of Harbor Ridge Trust. Series S990000001, Class A C990000001.",
+      "The Fund's investment objective is current income consistent with preservation of capital.",
+      "<table><tr><td>Management Fees</td><td>0.65%</td></tr><tr><td>Distribution (12b-1) Fees</td><td>0.25%</td></tr><tr><td>Other Expenses</td><td>0.10%</td></tr></table>",
+      "Robert Jones is the portfolio manager primarily responsible for day-to-day management of the Fund.",
+      "The Fund compares its returns with its benchmark index, the Alder Short Credit Index.",
+      "The Fund's principal investment strategies now include writing covered call options on up to 30% of its portfolio."
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "fund",
+   "name": "Copperfield Global Equity ETF",
+   "ticker": "CGEQ",
+   "series_id": "S990000002",
+   "filings": [
+    {
+     "accession": "DEMO-CGEQ-497-0512",
+     "form": "497",
+     "filed": "2026-05-12",
+     "period_end": null,
+     "paragraphs": [
+      "Copperfield Global Equity ETF, a series of Copperfield ETF Trust.",
+      "The Board of Trustees approved the liquidation of the Fund, effective on or about June 30, 2026."
+     ]
+    }
+   ]
+  }
+ ]
+}

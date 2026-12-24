@@ -1,0 +1,537 @@
+{
+ "version": 1,
+ "synthetic": true,
+ "note": "Written after the detector was fixed and scored without further tuning. Same author as the detector fixes, so it reduces overfitting but is not independent. If you change the detector because of a case here, move that case to benchmark.json.",
+ "cases": [
+  {
+   "id": "h-fund-net-expense-cap",
+   "tier": "holdout",
+   "why": "Expense cap lowered inside a long contractual sentence",
+   "watch": {
+    "kind": "fund",
+    "name": "Copperfield Global Equity ETF",
+    "series_id": "S990000002",
+    "class_id": "C990000002"
+   },
+   "filings": [
+    {
+     "accession": "OLD",
+     "form": "485BPOS",
+     "filed": "2025-02-27",
+     "period_end": null,
+     "paragraphs": [
+      "Copperfield Global Equity ETF S990000002 C990000002",
+      "The Adviser has agreed to limit net expenses to 0.75% of average daily net assets through February 28, 2026, and may recoup amounts waived."
+     ]
+    },
+    {
+     "accession": "NEW",
+     "form": "485BPOS",
+     "filed": "2026-02-27",
+     "period_end": null,
+     "paragraphs": [
+      "Copperfield Global Equity ETF S990000002 C990000002",
+      "The Adviser has agreed to limit net expenses to 0.62% of average daily net assets through February 28, 2027, and may recoup amounts waived."
+     ]
+    }
+   ],
+   "expect": {
+    "events": [
+     {
+      "category": "fees_expenses",
+      "change_type": "revised",
+      "contains": "0.62%",
+      "effective_date": null
+     }
+    ],
+    "baseline": "OLD"
+   }
+  },
+  {
+   "id": "h-fund-manager-leaves",
+   "tier": "holdout",
+   "why": "A co-manager departs; only a removal is left",
+   "watch": {
+    "kind": "fund",
+    "name": "Copperfield Global Equity ETF",
+    "series_id": "S990000002",
+    "class_id": "C990000002"
+   },
+   "filings": [
+    {
+     "accession": "OLD",
+     "form": "485BPOS",
+     "filed": "2025-02-27",
+     "period_end": null,
+     "paragraphs": [
+      "Copperfield Global Equity ETF S990000002 C990000002",
+      "Priya Nair, a portfolio manager of the Fund, joined the Adviser in 2015.",
+      "Tom Okafor, a portfolio manager of the Fund, joined the Adviser in 2011."
+     ]
+    },
+    {
+     "accession": "NEW",
+     "form": "485BPOS",
+     "filed": "2026-02-27",
+     "period_end": null,
+     "paragraphs": [
+      "Copperfield Global Equity ETF S990000002 C990000002",
+      "Priya Nair, a portfolio manager of the Fund, joined the Adviser in 2015."
+     ]
+    }
+   ],
+   "expect": {
+    "events": [
+     {
+      "category": "portfolio_manager",
+      "change_type": "removed",
+      "contains": "Tom Okafor"
+     }
+    ],
+    "baseline": "OLD"
+   }
+  },
+  {
+   "id": "h-fund-manager-retires-no-title",
+   "tier": "holdout",
+   "why": "Retirement described without the words portfolio manager",
+   "watch": {
+    "kind": "fund",
+    "name": "Copperfield Global Equity ETF",
+    "series_id": "S990000002",
+    "class_id": "C990000002"
+   },
+   "filings": [
+    {
+     "accession": "NEW",
+     "form": "497",
+     "filed": "2026-03-04",
+     "period_end": null,
+     "paragraphs": [
+      "Copperfield Global Equity ETF S990000002 C990000002",
+      "Effective April 15, 2026, Tom Okafor will retire from the Adviser and will no longer manage the Fund."
+     ]
+    }
+   ],
+   "expect": {
+    "events": [
+     {
+      "category": "portfolio_manager",
+      "change_type": "first_observed",
+      "contains": "Okafor",
+      "effective_date": "2026-04-15"
+     }
+    ],
+    "baseline": null
+   }
+  },
+  {
+   "id": "h-fund-80-percent-policy",
+   "tier": "holdout",
+   "why": "Name-rule policy changes from 80% to 65%",
+   "watch": {
+    "kind": "fund",
+    "name": "Copperfield Global Equity ETF",
+    "series_id": "S990000002",
+    "class_id": "C990000002"
+   },
+   "filings": [
+    {
+     "accession": "OLD",
+     "form": "485BPOS",
+     "filed": "2025-02-27",
+     "period_end": null,
+     "paragraphs": [
+      "Copperfield Global Equity ETF S990000002 C990000002",
+      "Under normal conditions the Fund invests at least 80% of its assets in equity securities of issuers outside the United States."
+     ]
+    },
+    {
+     "accession": "NEW",
+     "form": "485BPOS",
+     "filed": "2026-02-27",
+     "period_end": null,
+     "paragraphs": [
+      "Copperfield Global Equity ETF S990000002 C990000002",
+      "Under normal conditions the Fund invests at least 65% of its assets in equity securities of issuers outside the United States."
+     ]
+    }
+   ],
+   "expect": {
+    "events": [
+     {
+      "category": "investment_strategy",
+      "change_type": "revised",
+      "contains": "65%"
+     }
+    ],
+    "baseline": "OLD"
+   }
+  },
+  {
+   "id": "h-fund-reorganization",
+   "tier": "holdout",
+   "why": "Reorganization into another fund",
+   "watch": {
+    "kind": "fund",
+    "name": "Copperfield Global Equity ETF",
+    "series_id": "S990000002",
+    "class_id": "C990000002"
+   },
+   "filings": [
+    {
+     "accession": "NEW",
+     "form": "497",
+     "filed": "2026-03-04",
+     "period_end": null,
+     "paragraphs": [
+      "Copperfield Global Equity ETF S990000002 C990000002",
+      "Shareholders will be asked to approve the reorganization of the Fund into the Larkspur World Fund, expected to close in the third quarter."
+     ]
+    }
+   ],
+   "expect": {
+    "events": [
+     {
+      "category": "fund_lifecycle",
+      "change_type": "first_observed",
+      "contains": "Larkspur",
+      "effective_date": null
+     }
+    ],
+    "baseline": null
+   }
+  },
+  {
+   "id": "h-fund-index-provider",
+   "tier": "holdout",
+   "why": "Tracked index renamed without the word benchmark",
+   "watch": {
+    "kind": "fund",
+    "name": "Copperfield Global Equity ETF",
+    "series_id": "S990000002",
+    "class_id": "C990000002"
+   },
+   "filings": [
+    {
+     "accession": "OLD",
+     "form": "485BPOS",
+     "filed": "2025-02-27",
+     "period_end": null,
+     "paragraphs": [
+      "Copperfield Global Equity ETF S990000002 C990000002",
+      "The Fund seeks to track the Brightwater Developed Markets Index before fees and expenses."
+     ]
+    },
+    {
+     "accession": "NEW",
+     "form": "485BPOS",
+     "filed": "2026-02-27",
+     "period_end": null,
+     "paragraphs": [
+      "Copperfield Global Equity ETF S990000002 C990000002",
+      "The Fund seeks to track the Quillon Developed Markets Index before fees and expenses."
+     ]
+    }
+   ],
+   "expect": {
+    "events": [
+     {
+      "category": "investment_objective",
+      "change_type": "revised",
+      "contains": "Quillon"
+     }
+    ],
+    "baseline": "OLD"
+   }
+  },
+  {
+   "id": "h-stock-margin",
+   "tier": "holdout",
+   "why": "Gross margin decline",
+   "watch": {
+    "kind": "stock",
+    "name": "Fenwick Tidal Energy"
+   },
+   "filings": [
+    {
+     "accession": "OLD",
+     "form": "10-K",
+     "filed": "2025-02-20",
+     "period_end": "2024-12-31",
+     "paragraphs": [
+      "We develop and operate small tidal generation projects along the Atlantic coast.",
+      "Gross margin was 41.2% for the year, helped by lower turbine costs."
+     ]
+    },
+    {
+     "accession": "NEW",
+     "form": "10-K",
+     "filed": "2026-02-20",
+     "period_end": "2025-12-31",
+     "paragraphs": [
+      "We develop and operate small tidal generation projects along the Atlantic coast.",
+      "Gross margin was 36.8% for the year, hurt by higher turbine costs."
+     ]
+    }
+   ],
+   "expect": {
+    "events": [
+     {
+      "category": "financial_performance",
+      "change_type": "revised",
+      "contains": "36.8%"
+     }
+    ],
+    "baseline": "OLD"
+   }
+  },
+  {
+   "id": "h-stock-covenant-breach",
+   "tier": "holdout",
+   "why": "Debt covenant breach and waiver",
+   "watch": {
+    "kind": "stock",
+    "name": "Fenwick Tidal Energy"
+   },
+   "filings": [
+    {
+     "accession": "OLD",
+     "form": "10-K",
+     "filed": "2025-02-20",
+     "period_end": "2024-12-31",
+     "paragraphs": [
+      "We develop and operate small tidal generation projects along the Atlantic coast."
+     ]
+    },
+    {
+     "accession": "NEW",
+     "form": "10-K",
+     "filed": "2026-02-20",
+     "period_end": "2025-12-31",
+     "paragraphs": [
+      "We develop and operate small tidal generation projects along the Atlantic coast.",
+      "At year end we were not in compliance with a debt covenant and obtained a waiver from our lenders."
+     ]
+    }
+   ],
+   "expect": {
+    "events": [
+     {
+      "category": "liquidity_financing",
+      "change_type": "added",
+      "contains": "not in compliance"
+     }
+    ],
+    "baseline": "OLD"
+   }
+  },
+  {
+   "id": "h-stock-customer-loss",
+   "tier": "holdout",
+   "why": "Loss of a major customer, with no category keyword",
+   "watch": {
+    "kind": "stock",
+    "name": "Fenwick Tidal Energy"
+   },
+   "filings": [
+    {
+     "accession": "OLD",
+     "form": "10-K",
+     "filed": "2025-02-20",
+     "period_end": "2024-12-31",
+     "paragraphs": [
+      "We develop and operate small tidal generation projects along the Atlantic coast."
+     ]
+    },
+    {
+     "accession": "NEW",
+     "form": "10-K",
+     "filed": "2026-02-20",
+     "period_end": "2025-12-31",
+     "paragraphs": [
+      "We develop and operate small tidal generation projects along the Atlantic coast.",
+      "Our largest customer, which accounted for 28% of sales, notified us that it will not renew its contract."
+     ]
+    }
+   ],
+   "expect": {
+    "events": [
+     {
+      "category": "risk_disclosure",
+      "change_type": "added",
+      "contains": "largest customer"
+     }
+    ],
+    "baseline": "OLD"
+   }
+  },
+  {
+   "id": "h-stock-8k-auditor",
+   "tier": "holdout",
+   "why": "Auditor dismissed, a common 8-K item",
+   "watch": {
+    "kind": "stock",
+    "name": "Fenwick Tidal Energy"
+   },
+   "filings": [
+    {
+     "accession": "NEW",
+     "form": "8-K",
+     "filed": "2026-03-04",
+     "period_end": null,
+     "paragraphs": [
+      "The Audit Committee dismissed Pell & Marsh LLP as the Company's independent registered public accounting firm."
+     ]
+    }
+   ],
+   "expect": {
+    "events": [
+     {
+      "category": "management_governance",
+      "change_type": "first_observed",
+      "contains": "Pell & Marsh"
+     }
+    ],
+    "baseline": null
+   }
+  },
+  {
+   "id": "h-stock-8k-notes",
+   "tier": "holdout",
+   "why": "Senior notes offering priced",
+   "watch": {
+    "kind": "stock",
+    "name": "Fenwick Tidal Energy"
+   },
+   "filings": [
+    {
+     "accession": "NEW",
+     "form": "8-K",
+     "filed": "2026-03-04",
+     "period_end": null,
+     "paragraphs": [
+      "The Company priced an offering of $300 million of 6.25% senior notes due 2033."
+     ]
+    }
+   ],
+   "expect": {
+    "events": [
+     {
+      "category": "liquidity_financing",
+      "change_type": "first_observed",
+      "contains": "$300 million"
+     }
+    ],
+    "baseline": null
+   }
+  },
+  {
+   "id": "h-stock-8k-interim-ceo",
+   "tier": "holdout",
+   "why": "Interim chief executive officer appointed",
+   "watch": {
+    "kind": "stock",
+    "name": "Fenwick Tidal Energy"
+   },
+   "filings": [
+    {
+     "accession": "NEW",
+     "form": "8-K",
+     "filed": "2026-03-04",
+     "period_end": null,
+     "paragraphs": [
+      "The Board named Ines Duarte interim Chief Executive Officer, effective as of March 9, 2026."
+     ]
+    }
+   ],
+   "expect": {
+    "events": [
+     {
+      "category": "management_governance",
+      "change_type": "first_observed",
+      "contains": "Ines Duarte",
+      "effective_date": "2026-03-09"
+     }
+    ],
+    "baseline": null
+   }
+  },
+  {
+   "id": "h-stock-share-count-boilerplate",
+   "tier": "holdout",
+   "why": "Routine cover-page style update that is not a finding",
+   "watch": {
+    "kind": "stock",
+    "name": "Fenwick Tidal Energy"
+   },
+   "filings": [
+    {
+     "accession": "OLD",
+     "form": "10-K",
+     "filed": "2025-02-20",
+     "period_end": "2024-12-31",
+     "paragraphs": [
+      "We develop and operate small tidal generation projects along the Atlantic coast.",
+      "Our executive officers as of February 14, 2025 are listed below with their ages."
+     ]
+    },
+    {
+     "accession": "NEW",
+     "form": "10-K",
+     "filed": "2026-02-20",
+     "period_end": "2025-12-31",
+     "paragraphs": [
+      "We develop and operate small tidal generation projects along the Atlantic coast.",
+      "Our executive officers as of February 13, 2026 are listed below with their ages."
+     ]
+    }
+   ],
+   "expect": {
+    "events": [],
+    "baseline": "OLD"
+   }
+  },
+  {
+   "id": "h-stock-litigation-settled",
+   "tier": "holdout",
+   "why": "Named litigation resolved",
+   "watch": {
+    "kind": "stock",
+    "name": "Fenwick Tidal Energy"
+   },
+   "filings": [
+    {
+     "accession": "OLD",
+     "form": "10-K",
+     "filed": "2025-02-20",
+     "period_end": "2024-12-31",
+     "paragraphs": [
+      "We develop and operate small tidal generation projects along the Atlantic coast.",
+      "We are defending litigation brought by Corran Marine over turbine blade designs."
+     ]
+    },
+    {
+     "accession": "NEW",
+     "form": "10-K",
+     "filed": "2026-02-20",
+     "period_end": "2025-12-31",
+     "paragraphs": [
+      "We develop and operate small tidal generation projects along the Atlantic coast.",
+      "We settled the litigation brought by Corran Marine over turbine blade designs for $14 million."
+     ]
+    }
+   ],
+   "expect": {
+    "events": [
+     {
+      "category": "risk_disclosure",
+      "change_type": "revised",
+      "contains": "settled"
+     }
+    ],
+    "baseline": "OLD"
+   }
+  }
+ ]
+}

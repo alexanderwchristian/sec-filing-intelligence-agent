@@ -1,0 +1,500 @@
+{
+ "version": 1,
+ "source": "SEC EDGAR, second run of 2026-12-23",
+ "note": "29 changes that both Claude Haiku 5.5 and GPT-6 Luna reported as material, picked for variety from 77, with the analyst's verdicts from 2026-12-23. Not a random sample.",
+ "items": [
+  {
+   "tickers": [
+    "ARKK"
+   ],
+   "category": "investment_strategy",
+   "description": "Raised the minimum proportion of assets invested in domestic and foreign equity securities relevant to disruptive innovation from 65% to 80%.",
+   "old_value": "At least 65% of its assets",
+   "new_value": "At least 80% of its assets",
+   "effective_date": null,
+   "evidence_quote": "The Fund is an actively -managed exchange -traded fund (\u201cETF\u201d) that will invest under normal circumstances primarily (at least 80% of its assets) in domestic and foreign equity securities of companies that are relevant to the Fund\u2019s investment theme of disruptive innovation.",
+   "form": "497K",
+   "filed": "2026-11-30",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1579982/000121390026124814/ea0312309-02_497k.htm",
+   "accession": "0001213900-26-124814",
+   "id": "A01",
+   "verdict": "material"
+  },
+  {
+   "tickers": [
+    "ARKK"
+   ],
+   "category": "investment_strategy",
+   "description": "Changed the stated approach to integrating ESG considerations in the top-down research process: from using the UN Sustainable Development Goals framework to assessing a company\u2019s progress toward each goal.",
+   "old_value": "In its \u201ctop down\u201d approach, the Adviser uses the framework of the United Nations Sustainable Development Goals to integrate ESG considerations into its research and investment process.",
+   "new_value": "In its \u201ctop down\u201d approach, to integrate ESG considerations into its research and investment process, the Adviser assesses the degree to which a company may be progressing towards each of the United Nations Sustainable Development Goals.",
+   "effective_date": null,
+   "evidence_quote": "In its \u201ctop down\u201d approach, to integrate ESG considerations into its research and investment process, the Adviser assesses the degree to which a company may be progressing towards each of the United Nations Sustainable Development Goals.",
+   "form": "497K",
+   "filed": "2026-11-30",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1579982/000121390026124814/ea0312309-02_497k.htm",
+   "accession": "0001213900-26-124814",
+   "id": "A02",
+   "verdict": "material"
+  },
+  {
+   "tickers": [
+    "BND"
+   ],
+   "category": "investment_strategy",
+   "description": "The strategy no longer says the Fund seeks to maintain average duration consistent with the index; the disclosed average-duration target and figure were removed.",
+   "old_value": "The Fund also seeks to maintain an average duration consistent with that of the Index. As of December 31, 2024, the average duration of the Index was 6 years.",
+   "new_value": null,
+   "effective_date": null,
+   "evidence_quote": "The Fund also seeks to maintain an average duration consistent with that of the Index. As of December 31, 2024, the average duration of the Index was 6 years.",
+   "form": "497K",
+   "filed": "2026-04-28",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/794105/000079410526000124/f44834d1.htm",
+   "accession": "0000794105-26-000124",
+   "id": "A03",
+   "verdict": "material"
+  },
+  {
+   "tickers": [
+    "DODGX"
+   ],
+   "category": "fees_expenses",
+   "description": "The contractual Class X expense waiver/reimbursement period was extended from April 30, 2026 to April 30, 2029.",
+   "old_value": "Contractual waiver/reimbursement through April 30, 2026",
+   "new_value": "Contractual waiver/reimbursement through April 30, 2029",
+   "effective_date": null,
+   "evidence_quote": "Dodge & Cox has contractually agreed, through April 30, 2029, to waive management fees or reimburse the Fund for ordinary expenses to the extent necessary to maintain the net ordinary expense ratio of the Fund\u2019s Class X shares at an amount 0.10% less than the net ordinary expense ratio of the Fund\u2019s Class I shares.",
+   "form": "497K",
+   "filed": "2026-05-01",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/29440/000119312526197960/d42954d497k.htm",
+   "accession": "0001193125-26-197960",
+   "id": "A04",
+   "verdict": "leave_out"
+  },
+  {
+   "tickers": [
+    "DODGX"
+   ],
+   "category": "fees_expenses",
+   "description": "The waiver terms no longer include the separate provision capping Class X total ordinary expenses at 0.41%; the stated protection is now limited to maintaining the 0.10% expense-ratio differential versus Class I.",
+   "old_value": "Waiver also applied to the extent total ordinary expenses of Class X would otherwise exceed 0.41%.",
+   "new_value": "No separate 0.41% cap stated; waiver maintains the 0.10% differential versus Class I.",
+   "effective_date": null,
+   "evidence_quote": "Dodge & Cox has contractually agreed, through April 30, 2029, to waive management fees or reimburse the Fund for ordinary expenses to the extent necessary to maintain the net ordinary expense ratio of the Fund\u2019s Class X shares at an amount 0.10% less than the net ordinary expense ratio of the Fund\u2019s Class I shares.",
+   "form": "497K",
+   "filed": "2026-05-01",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/29440/000119312526197960/d42954d497k.htm",
+   "accession": "0001193125-26-197960",
+   "id": "A05",
+   "verdict": "leave_out"
+  },
+  {
+   "tickers": [
+    "DODGX"
+   ],
+   "category": "other",
+   "description": "A lower initial investment is newly available to direct shareholders who open an account and establish an Automatic Investment Plan; the standard minimum remains stated as $2,500 ($1,000 for IRAs).",
+   "old_value": "No AIP-based reduced minimum stated.",
+   "new_value": "$500 minimum for direct accounts opened with an AIP of at least $100 per month.",
+   "effective_date": null,
+   "evidence_quote": "The minimum initial investment for shareholders who open an account directly with the Fund is reduced to $500, provided the shareholder establishes an Automatic Investment Plan (\u201cAIP\u201d) of at least $100 per month at the time the account is opened.",
+   "form": "497K",
+   "filed": "2026-05-01",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/29440/000119312526197960/d42954d497k.htm",
+   "accession": "0001193125-26-197960",
+   "id": "A06",
+   "verdict": "leave_out"
+  },
+  {
+   "tickers": [
+    "FCNTX"
+   ],
+   "category": "fees_expenses",
+   "description": "The management fee increased from 0.63% to 0.73%.",
+   "old_value": "0.63%",
+   "new_value": "0.73%",
+   "effective_date": null,
+   "evidence_quote": "Management fee (fluctuates based on the fund's performance relative to a securities market index) 0.73 % A",
+   "form": "497K",
+   "filed": "2026-02-27",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/24238/000002423826000030/filing10989.htm",
+   "accession": "0000024238-26-000030",
+   "id": "A07",
+   "verdict": "material"
+  },
+  {
+   "tickers": [
+    "FCNTX"
+   ],
+   "category": "portfolio_manager",
+   "description": "The management-fee adjustment description now specifies a maximum adjustment of 0.20%.",
+   "old_value": "Adjusted up or down (subject to a maximum rate) based on performance relative to the S&P 500\u00ae Index",
+   "new_value": "Adjusted up or down by a maximum of 0.20% based on performance relative to the S&P 500\u00ae Index",
+   "effective_date": null,
+   "evidence_quote": "A The management fee comprises a basic fee, which may vary by class, that is adjusted up or down by a maximum of 0.20% based on the performance of the fund or a designated class of the fund relative to that of the S&P 500\u00ae Index. Please see \"Fund Services - Fund Management - Advisory Fee(s)\" for additional information.",
+   "form": "497K",
+   "filed": "2026-02-27",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/24238/000002423826000030/filing10989.htm",
+   "accession": "0000024238-26-000030",
+   "id": "A08",
+   "verdict": "material"
+  },
+  {
+   "tickers": [
+    "HYG"
+   ],
+   "category": "other",
+   "description": "Portfolio turnover increased from 14% to 22% of average portfolio value, a substantial jump.",
+   "old_value": "14%",
+   "new_value": "22%",
+   "effective_date": null,
+   "evidence_quote": "During the most recent fiscal year, the Fund's portfolio turnover rate was 22% of the average value of its portfolio.",
+   "form": "497K",
+   "filed": "2026-06-29",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1100663/000119312526287950/d128451d497k.htm",
+   "accession": "0001193125-26-287950",
+   "id": "A09",
+   "verdict": "material"
+  },
+  {
+   "tickers": [
+    "ICLN"
+   ],
+   "category": "investment_strategy",
+   "description": "The index weighting methodology is revised to weight constituents using float-adjusted market capitalization multiplied by an exposure score, with constituent weights capped using exposure scores and liquidity weights; liquidity weight is based on relative six-month median daily value.",
+   "old_value": null,
+   "new_value": "Weights are based on float-adjusted market capitalization multiplied by exposure score, with caps based on exposure score and liquidity weight; liquidity weight is based on relative six-month median daily value.",
+   "effective_date": "2027-01-18",
+   "evidence_quote": "Constituents are weighted based on the product of the constituent\u2019s float-adjusted market capitalization and exposure score, with weights of constituents capped based on their exposure score and liquidity weight. The Index Provider determines liquidity weight based on the relative six\u2011month median daily value of a security compared to that measure for the overall index.",
+   "form": "497",
+   "filed": "2026-12-18",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1100663/000119312526503247/d135926d497.htm",
+   "accession": "0001193125-26-503247",
+   "id": "A10",
+   "verdict": "material"
+  },
+  {
+   "tickers": [
+    "ICLN"
+   ],
+   "category": "fees_expenses",
+   "description": "Management fee decreased from 0.39% to 0.37%.",
+   "old_value": "0.39% management fee",
+   "new_value": "0.37% management fee",
+   "effective_date": null,
+   "evidence_quote": "Annual Fund Operating Expenses (expenses that you pay each year as a percentage of the value of your investment) 1 Management Fee 0.37 % Other Expenses 0.01 % Total Annual Fund Operating Expenses 0.38 %",
+   "form": "497K",
+   "filed": "2026-08-31",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1100663/000119312526375955/d156775d497k.htm",
+   "accession": "0001193125-26-375955",
+   "id": "A11",
+   "verdict": "material"
+  },
+  {
+   "tickers": [
+    "ICLN"
+   ],
+   "category": "other",
+   "description": "Portfolio turnover increased substantially, from 39% to 68% of average portfolio value.",
+   "old_value": "39%",
+   "new_value": "68%",
+   "effective_date": null,
+   "evidence_quote": "During the most recent fiscal year, the Fund's portfolio turnover rate was 68% of the average value of its portfolio.",
+   "form": "497K",
+   "filed": "2026-08-31",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1100663/000119312526375955/d156775d497k.htm",
+   "accession": "0001193125-26-375955",
+   "id": "A12",
+   "verdict": "material"
+  },
+  {
+   "tickers": [
+    "ICLN"
+   ],
+   "category": "fees_expenses",
+   "description": "A new advisory fee breakpoint tier was added for assets above $100 billion.",
+   "old_value": null,
+   "new_value": "Greater than $100 billion: 0.292410%",
+   "effective_date": null,
+   "evidence_quote": "iShares Global Clean Energy ETF 0.480000% 0.430000% 0.380000% 0.342000% 0.307800% 0.292410%",
+   "form": "497",
+   "filed": "2026-07-31",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1100663/000119312526326445/d25273d497.htm",
+   "accession": "0001193125-26-326445",
+   "id": "A13",
+   "verdict": "worth_noting"
+  },
+  {
+   "tickers": [
+    "IVV"
+   ],
+   "category": "investment_strategy",
+   "description": "The 80% investment policy now applies to net assets plus investment-purpose borrowings, counts certain derivatives and other investments toward the policy, and may be changed by the Board on 60 days\u2019 notice. Previously, the text said the Fund generally invested at least 80% of assets in index component securities.",
+   "old_value": "Generally at least 80% of assets in component securities of the Underlying Index.",
+   "new_value": "At least 80% of net assets plus investment-purpose borrowings in index components, with qualifying derivatives and other investments counted; the Board may change the policy on 60 days\u2019 notice.",
+   "effective_date": null,
+   "evidence_quote": "In accordance with Rule 35d-1 under the Investment Company Act of 1940, as amended (the \u201c 1940 Act \u201d ), under normal circumstances, the Fund will not invest less than 80% of the value of its net assets, plus the amount of any borrowings for investment purposes, in components of its Underlying Index. Investments in derivatives and other investments will be counted toward the Fund\u2019s 80% investment policy to the extent that they provide exposure to the components of its Underlying Index or exposure to one or more market risk factors associated with such components. The Fund\u2019s 80% investment policy may be changed by the Trust\u2019s Board of Trustees (the \u201c Board \u201d ) upon 60 days\u2019 notice to shareholders.",
+   "form": "497K",
+   "filed": "2026-07-31",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1100663/000119312526327930/d113852d497k.htm",
+   "accession": "0001193125-26-327930",
+   "id": "A14",
+   "verdict": "material"
+  },
+  {
+   "tickers": [
+    "IVV"
+   ],
+   "category": "other",
+   "description": "Introduces a proxy-voting choice program for eligible IVV shareholders, who may select among BlackRock\u2019s policy and third-party proxy voting policies; BlackRock\u2019s policy remains the default when a shareholder does not make a selection or a selected policy is unavailable.",
+   "old_value": null,
+   "new_value": "Eligible shareholders may select among eight proxy voting policies; BlackRock\u2019s policy is the default for shareholders who do not select another policy.",
+   "effective_date": "2025-01-01",
+   "evidence_quote": "Under the Policy, eligible Fund shareholders have the opportunity to select from among eight proxy voting policies that include: 1) BlackRock Investment Stewardship\u2019s Global Benchmark Policy, comprised of the Global Principles for Benchmark Policies, regional voting guidelines, and engagement priorities, ( \u201c BFA\u2019s Proxy Voting Policy \u201d ) and 2) various third-party proxy voting policies (each, a \u201c Third-Party Proxy Voting Policy \u201d and together with BFA\u2019s Proxy Voting Policy, the \u201c IVV Proxy Voting Policies \u201d ).",
+   "form": "497",
+   "filed": "2026-03-18",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1100663/000119312526114192/d45638d497.htm",
+   "accession": "0001193125-26-114192",
+   "id": "A15",
+   "verdict": "leave_out"
+  },
+  {
+   "tickers": [
+    "PRNHX"
+   ],
+   "category": "portfolio_manager",
+   "description": "Shaun Currie replaced Joshua K. Spencer as portfolio manager and is listed as Chair of the Investment Advisory Committee as well as Portfolio Manager.",
+   "old_value": "Joshua K. Spencer \u2014 Chair of Investment Advisory Committee; managed fund since 2019; joined adviser in 2004.",
+   "new_value": "Shaun Currie \u2014 Portfolio Manager and Chair of Investment Advisory Committee; managed fund since 2025; joined adviser in 2016.",
+   "effective_date": null,
+   "evidence_quote": "Name Title Managed Fund Since Joined Investment Adviser Shaun Currie Portfolio Manager and Chair of Investment Advisory Committee 2025 2016",
+   "form": "497K",
+   "filed": "2026-02-26",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/80248/000199937126004341/nhf-497k_030126.htm",
+   "accession": "0001999371-26-004341",
+   "id": "A17",
+   "verdict": "material"
+  },
+  {
+   "tickers": [
+    "PRNHX"
+   ],
+   "category": "other",
+   "description": "Portfolio turnover increased substantially from 31.9% to 92.8% of average portfolio value.",
+   "old_value": "31.9% of the average value of its portfolio.",
+   "new_value": "92.8% of the average value of its portfolio.",
+   "effective_date": null,
+   "evidence_quote": "During the most recent fiscal year, the fund\u2019s portfolio turnover rate was 92.8% of the average value of its portfolio.",
+   "form": "497K",
+   "filed": "2026-02-26",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/80248/000199937126004341/nhf-497k_030126.htm",
+   "accession": "0001999371-26-004341",
+   "id": "A18",
+   "verdict": "material"
+  },
+  {
+   "tickers": [
+    "QQQM"
+   ],
+   "category": "investment_strategy",
+   "description": "The stated investment threshold and eligible investments changed: the prior strategy said the Fund would generally invest at least 90% of total assets in index securities; the later prospectus states an 80% policy covering index components and investments with similar economic characteristics, including derivatives.",
+   "old_value": "Generally invest at least 90% of total assets in securities comprising the Underlying Index.",
+   "new_value": "Under normal circumstances, invest at least 80% of net assets plus investment borrowings in Underlying Index components and derivatives or other investments with similar economic characteristics.",
+   "effective_date": null,
+   "evidence_quote": "In accordance with Rule 35d-1 under the 1940 Act, the Fund has adopted a policy to invest, under normal circumstances, at least 80% of the value of its net assets, plus the amount of any borrowings for investment purposes, in the components of the Underlying Index and in derivatives and other investments that have economic characteristics similar to the components of the Underlying Index (the \u201c80% investment policy\u201d).",
+   "form": "497K",
+   "filed": "2026-12-18",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1378872/000119312526502851/d883237d497k.htm",
+   "accession": "0001193125-26-502851",
+   "id": "A19",
+   "verdict": "material"
+  },
+  {
+   "tickers": [
+    "QQQM"
+   ],
+   "category": "investment_strategy",
+   "description": "The stated listing-exchange eligibility for companies included in the Underlying Index changed from The Nasdaq Stock Market LLC to U.S. Nasdaq-affiliated listing exchanges.",
+   "old_value": "Companies listed on The Nasdaq Stock Market LLC.",
+   "new_value": "Companies listed on U.S. Nasdaq-affiliated listing exchanges.",
+   "effective_date": null,
+   "evidence_quote": "Strictly in accordance with its guidelines and mandated procedures, Nasdaq, Inc. (\u201cNasdaq\u201d or the \u201cIndex Provider\u201d) compiles, maintains and calculates the Underlying Index, which is designed to include securities of 100 of the largest domestic and international non-financial companies listed on U.S. Nasdaq-affiliated listing exchanges based on market capitalization.",
+   "form": "497K",
+   "filed": "2026-12-18",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1378872/000119312526502851/d883237d497k.htm",
+   "accession": "0001193125-26-502851",
+   "id": "A20",
+   "verdict": "material"
+  },
+  {
+   "tickers": [
+    "QQQM"
+   ],
+   "category": "other",
+   "description": "Portfolio turnover increased from 6% to 14% of average portfolio value, a large increase.",
+   "old_value": "6%",
+   "new_value": "14%",
+   "effective_date": null,
+   "evidence_quote": "During the most recent fiscal year, the Fund's portfolio turnover rate was 14 % of the average value of its portfolio.",
+   "form": "497K",
+   "filed": "2026-12-18",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1378872/000119312526502851/d883237d497k.htm",
+   "accession": "0001193125-26-502851",
+   "id": "A21",
+   "verdict": "material"
+  },
+  {
+   "tickers": [
+    "QQQM"
+   ],
+   "category": "portfolio_manager",
+   "description": "Tony Seisser is no longer listed as a portfolio manager responsible for day-to-day management of the Fund.",
+   "old_value": "Tony Seisser \u2014 Senior Portfolio Manager of the Adviser; began managing the Fund in October 2020.",
+   "new_value": null,
+   "effective_date": null,
+   "evidence_quote": "Tony Seisser Senior Portfolio Manager of the Adviser October 2020",
+   "form": "497K",
+   "filed": "2026-12-18",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1378872/000119312526502851/d883237d497k.htm",
+   "accession": "0001193125-26-502851",
+   "id": "A22",
+   "verdict": "material"
+  },
+  {
+   "tickers": [
+    "QQQM"
+   ],
+   "category": "portfolio_manager",
+   "description": "Peter Hubbard\u2019s listed title changed from Head of Equities and Director of Portfolio Management to Portfolio Manager of the Adviser.",
+   "old_value": "Head of Equities and Director of Portfolio Management of the Adviser; Vice President of the Trust.",
+   "new_value": "Portfolio Manager of the Adviser; Vice President of the Trust.",
+   "effective_date": null,
+   "evidence_quote": "Peter Hubbard Portfolio Manager of the Adviser; Vice President of the Trust October 2020",
+   "form": "497K",
+   "filed": "2026-12-18",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1378872/000119312526502851/d883237d497k.htm",
+   "accession": "0001193125-26-502851",
+   "id": "A23",
+   "verdict": "material"
+  },
+  {
+   "tickers": [
+    "QQQM"
+   ],
+   "category": "benchmark",
+   "description": "The methodology provides for expedited additions of certain newly listed issuers, with specified evaluation and addition timing, top-40 market-capitalization ranking, and the possibility of temporarily exceeding 100 constituents without removing another security.",
+   "old_value": null,
+   "new_value": "Eligible fast-entry issuers are evaluated at the end of their seventh trading day and added after 15 trading days, subject to the stated timing exception around scheduled reweightings or rebalances; they must meet applicable criteria and rank within the top 40 constituents. Their addition does not require removal of another security and may temporarily raise the constituent count above 100.",
+   "effective_date": "2026-05-01",
+   "evidence_quote": "In addition, certain newly listed issuers, such as those that are listed via an initial public offering (\u201cIPO\u201d) or ones that were recently listed on an eligible exchange, may be added to the Underlying Index on an expedited (\u201cfast entry\u201d) basis. Such issuers will be evaluated as of the end of their seventh trading day and will be added to the Underlying Index after 15 trading days (except that, if the 15th trading day falls in the same month as the scheduled reweighting or rebalance, then such issuers will either be added to the Underlying Index as part of the scheduled reweighting or rebalance or no sooner than five trading days after the scheduled reweighting or rebalance, as applicable per the requirements of the Index Provider's methodology). Issuers that are added to the Underlying Index on a fast entry basis must, among other things, satisfy all applicable eligibility criteria and their market capitalization must rank within the top 40 Underlying Index constituents. Fast entry additions will be weighted based on the Index Provider\u2019s \u201cmodified market capitalization-weighted\u201d methodology. Their addition to the Underlying Index will not require removal of another security and may temporarily increase the Underlying Index constituent count to more than 100.",
+   "form": "497K",
+   "filed": "2026-04-30",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1378872/000110465926052977/tm2612890d3_497k.htm",
+   "accession": "0001104659-26-052977",
+   "id": "A24",
+   "verdict": "worth_noting"
+  },
+  {
+   "tickers": [
+    "QQQM"
+   ],
+   "category": "benchmark",
+   "description": "A 24% maximum weight for any issuer is specified at quarterly weight adjustments.",
+   "old_value": null,
+   "new_value": "No issuer may exceed 24% of the Underlying Index at the quarterly weight adjustment",
+   "effective_date": "2026-05-01",
+   "evidence_quote": "At the quarterly weight adjustment, no issuer may exceed 24% of the weight of the Underlying Index.",
+   "form": "497K",
+   "filed": "2026-04-30",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1378872/000110465926052977/tm2612890d3_497k.htm",
+   "accession": "0001104659-26-052977",
+   "id": "A25",
+   "verdict": "material"
+  },
+  {
+   "tickers": [
+    "SCHZ"
+   ],
+   "category": "investment_strategy",
+   "description": "The fund may now use futures and other derivatives to manage credit risk exposure in addition to interest rate exposure.",
+   "old_value": "Derivatives may be used primarily to help manage interest rate exposure.",
+   "new_value": "Derivatives may be used primarily to help manage interest rate and credit risk exposure.",
+   "effective_date": null,
+   "evidence_quote": "The fund may use futures contracts and other derivatives primarily to help manage interest rate and credit risk exposure.",
+   "form": "497K",
+   "filed": "2026-04-28",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1454889/000088454626000188/c497k.htm",
+   "accession": "0000884546-26-000188",
+   "id": "A26",
+   "verdict": "material"
+  },
+  {
+   "tickers": [
+    "VOO"
+   ],
+   "category": "investment_strategy",
+   "description": "Added an explicit requirement to invest at least 80% of net assets, plus investment-purpose borrowings, in Target Index stocks.",
+   "old_value": null,
+   "new_value": "At least 80% of net assets, plus the amount of any borrowings for investment purposes, invested in Target Index stocks under normal circumstances.",
+   "effective_date": null,
+   "evidence_quote": "Under normal circumstances, the Fund invests at least 80% of its net assets, plus the amount of any borrowings for investment purposes, in the stocks that make up the Target Index.",
+   "form": "497K",
+   "filed": "2026-04-28",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/36405/000003640526000183/f44783d1.htm",
+   "accession": "0000036405-26-000183",
+   "id": "A27",
+   "verdict": "material"
+  },
+  {
+   "tickers": [
+    "VWINX"
+   ],
+   "category": "fees_expenses",
+   "description": "Investor Shares management fees and total annual fund operating expenses decreased.",
+   "old_value": "Management fees: 0.22%; total annual fund operating expenses: 0.23%.",
+   "new_value": "Management fees: 0.21%; total annual fund operating expenses: 0.22%.",
+   "effective_date": null,
+   "evidence_quote": "Management Fees 0.21 % 0.14% 12b-1 Distribution Fee None None Other Expenses 0.01 % 0.01% Total Annual Fund Operating Expenses 0.22 % 0.15%",
+   "form": "497K",
+   "filed": "2026-01-28",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/105544/000119312526024979/f43809d1.htm",
+   "accession": "0001193125-26-024979",
+   "id": "A28",
+   "verdict": "material"
+  },
+  {
+   "tickers": [
+    "XLK"
+   ],
+   "category": "other",
+   "description": "Emiliano Rabinovich was added to the professionals primarily responsible for day-to-day portfolio management.",
+   "old_value": null,
+   "new_value": "Emiliano Rabinovich, CFA, is a portfolio manager responsible for day-to-day management of the Fund.",
+   "effective_date": null,
+   "evidence_quote": "The professionals primarily responsible for the day-to-day management of the Fund are Karl Schneider, David Chin and Emiliano Rabinovich.",
+   "form": "497K",
+   "filed": "2026-01-30",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312526031725/d27499d497k.htm",
+   "accession": "0001193125-26-031725",
+   "id": "A29",
+   "verdict": "material"
+  },
+  {
+   "tickers": [
+    "XLK"
+   ],
+   "category": "other",
+   "description": "The fund's name changed from The Technology Select Sector SPDR Fund to State Street Technology Select Sector SPDR ETF.",
+   "old_value": "The Technology Select Sector SPDR Fund",
+   "new_value": "State Street Technology Select Sector SPDR ETF",
+   "effective_date": "2025-12-01",
+   "evidence_quote": "State Street \u00ae Technology Select Sector SPDR \u00ae ETF",
+   "form": "497K",
+   "filed": "2026-01-30",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312526031725/d27499d497k.htm",
+   "accession": "0001193125-26-031725",
+   "id": "A30",
+   "verdict": "material"
+  }
+ ]
+}

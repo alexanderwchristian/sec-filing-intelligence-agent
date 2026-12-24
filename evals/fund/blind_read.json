@@ -1,0 +1,1398 @@
+{
+ "version": 1,
+ "note": "Every changed passage in five year-over-year prospectus pairs, chosen by a fixed rule before any model read them. One fund per family, none used in development. Verdicts pending.",
+ "filings": [
+  {
+   "ticker": "FSKAX",
+   "name": "Fidelity Total Market Index Fund",
+   "filed": "2026-04-28",
+   "compared_with": "2025-04-28",
+   "accession": "0000819118-26-000078",
+   "earlier_accession": "0000819118-25-000150",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/819118/000081911826000078/filing11574.htm",
+   "earlier_url": "https://www.sec.gov/Archives/edgar/data/819118/000081911825000150/filing8627.htm",
+   "rows": [
+    {
+     "change": "revised",
+     "before": "497K 1 filing8627.htm PRIMARY DOCUMENT",
+     "after": "497K 1 filing11574.htm PRIMARY DOCUMENT",
+     "position": 0
+    },
+    {
+     "change": "revised",
+     "before": "Summary Prospectus\nApril 29, 2025",
+     "after": "Summary Prospectus\nApril 29, 2026",
+     "position": 94
+    },
+    {
+     "change": "revised",
+     "before": "The fund's prospectus and SAI dated April 29, 2025 are incorporated herein by reference.",
+     "after": "The fund's prospectus and SAI dated April 29, 2026 are incorporated herein by reference.",
+     "position": 569
+    },
+    {
+     "change": "revised",
+     "before": "The Dow Jones U.S. Total Stock Market Index SM is a float-adjusted market capitalization-weighted index of approximately 5,000 common stocks of companies headquartered in the United States, on a primary U.S. exchange.",
+     "after": "The Dow Jones U.S. Total Stock Market Index SM is a float-adjusted market capitalization-weighted index of approximately 5,000 common stocks of companies headquartered in the United States and listed on a primary U.S. exchange.",
+     "position": 2859
+    },
+    {
+     "change": "revised",
+     "before": "The Dow Jones U.S. Total Stock Market Index SM represents the performance of a broad range of U.S. stocks.",
+     "after": "The index represents the performance of a broad range of U.S. stocks.",
+     "position": 3087
+    },
+    {
+     "change": "revised",
+     "before": "Effective December 11, 2025, derivative instruments that provide investment exposure to the investments above or exposure to one or more market risk factors associated with such investments are included in the fund's 80% policy, consistent with the fund's investment policies and limitations with respect to investments in derivatives.",
+     "after": "Derivative instruments that provide investment exposure to the investments above or exposure to one or more market risk factors associated with such investments are included in the fund's 80% policy, consistent with the fund's investment policies and limitations with respect to investments in derivatives.",
+     "position": 3157
+    },
+    {
+     "change": "added",
+     "before": null,
+     "after": "The fund may operate as a non-diversified fund, as defined under the Investment Company Act of 1940 (1940 Act), to the approximate extent the index is non-diversified.",
+     "position": 3790
+    },
+    {
+     "change": "added",
+     "before": null,
+     "after": "The fund may therefore operate as non-diversified solely as a result of a change in relative market capitalization or index weighting of one or more constituents of the index.",
+     "position": 3958
+    },
+    {
+     "change": "added",
+     "before": null,
+     "after": "In addition, the fund may operate as a non-diversified fund under the 1940 Act to the approximate extent the index is non-diversified.",
+     "position": 6503
+    },
+    {
+     "change": "added",
+     "before": null,
+     "after": "A non-diversified fund may invest a greater portion of its assets in securities of a smaller number of individual issuers than a diversified fund.",
+     "position": 6638
+    },
+    {
+     "change": "added",
+     "before": null,
+     "after": "As a result, changes in the market value of a single investment could cause greater fluctuations in share price than would occur in a more diversified fund.",
+     "position": 6785
+    },
+    {
+     "change": "revised",
+     "before": "Year-by-Year Returns\n2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 0.47 % 12.68 % 21.18 % - 5.28 % 30.92 % 20.78 % 25.65 % - 19.51 % 26.12 % 23.88 %",
+     "after": "Year-by-Year Returns\n2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 12.68 % 21.18 % - 5.28 % 30.92 % 20.78 % 25.65 % - 19.51 % 26.12 % 23.88 % 17.05 %",
+     "position": 7733
+    },
+    {
+     "change": "revised",
+     "before": "During the periods shown in the chart: Returns Quarter ended Highest Quarter Return 22.09 % June 30, 2020 Lowest Quarter Return - 20.97 % March 31, 2020 Year-to-Date Return - 4.87 % March 31, 2025",
+     "after": "During the periods shown in the chart: Returns Quarter ended Highest Quarter Return 22.09 % June 30, 2020 Lowest Quarter Return - 20.97 % March 31, 2020 Year-to-Date Return - 3.98 % March 31, 2026",
+     "position": 7887
+    },
+    {
+     "change": "revised",
+     "before": "For the periods ended December 31, 2024 Past 1 year Past 5 years Past 10 years Fidelity\u00ae Total Market Index Fund Return Before Taxes 23.88 % 13.80 % 12.50 % Return After Taxes on Distributions 23.52 % 13.41 % 11.99 % Return After Taxes on Distributions and Sale of Fund Shares 14.37 % 11.00 % 10.26 % Dow Jones U.S.",
+     "after": "For the periods ended December 31, 2025 Past 1 year Past 5 years Past 10 years Fidelity\u00ae Total Market Index Fund Return Before Taxes 17.05 % 13.09 % 14.23 % Return After Taxes on Distributions 16.76 % 12.73 % 13.75 % Return After Taxes on Distributions and Sale of Fund Shares 10.28 % 10.41 % 11.83 % Dow Jones U.S.",
+     "position": 8750
+    },
+    {
+     "change": "revised",
+     "before": "Total Stock Market Index\u2120 (reflects no deduction for fees, expenses, or taxes) 23.88 % 13.78 % 12.48 %",
+     "after": "Total Stock Market Index\u2120 (reflects no deduction for fees, expenses, or taxes) 17.05 % 13.07 % 14.21 %",
+     "position": 9066
+    },
+    {
+     "change": "added",
+     "before": null,
+     "after": "The index is a product of S&P Dow Jones Indices LLC or its affiliates (\"SPDJI\") and has been licensed for us by Fidelity.",
+     "position": 11666
+    },
+    {
+     "change": "added",
+     "before": null,
+     "after": "S&P \u00ae , S&P 500 \u00ae , US 500, The 500, iBoxx \u00ae , iTraxx \u00ae and CDX \u00ae are trademarks of S&P Global, Inc. or its affiliates (\"S&P\") and Dow Jones \u00ae is a registered trademark of Dow Jones Trademark Holdings LLC (\"Dow Jones\").",
+     "position": 11788
+    },
+    {
+     "change": "added",
+     "before": null,
+     "after": "The fund is not sponsored, endorsed, sold or promoted by SPDJI, Dow Jones, S&P, or their respective affiliates and none of such parties make any representation regarding the advisability of investing in such product(s) nor do they have any liability for any errors, omissions, or interruptions of the index or indices.",
+     "position": 12008
+    },
+    {
+     "change": "revised",
+     "before": "Any third-party marks that are used herein are trademarks or service marks of their respective owners. \u00a9 2025 FMR LLC.",
+     "after": "Any third-party marks that are used herein are trademarks or service marks of their respective owners. \u00a9 2026 FMR LLC.",
+     "position": 13479
+    },
+    {
+     "change": "revised",
+     "before": "All rights reserved.\n1.929389.123 STI-I-SUM-0425",
+     "after": "All rights reserved.\n1.929389.124 STI-I-SUM-0426",
+     "position": 13598
+    }
+   ]
+  },
+  {
+   "ticker": "XLU",
+   "name": "Utilities Select Sector SPDR Fund",
+   "filed": "2026-01-30",
+   "compared_with": "2025-01-30",
+   "accession": "0001193125-26-031732",
+   "earlier_accession": "0001193125-25-017248",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312526031732/d96415d497k.htm",
+   "earlier_url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312525017248/d865423d497k.htm",
+   "rows": [
+    {
+     "change": "revised",
+     "before": "497K 1 d865423d497k.htm SELECT SECTOR SPDR TRUST",
+     "after": "497K 1 d96415d497k.htm SELECT SECTOR SPDR TRUST",
+     "position": 0
+    },
+    {
+     "change": "revised",
+     "before": "The Utilities Select Sector SPDR Fund",
+     "after": "State Street \u00ae Utilities Select Sector SPDR \u00ae ETF",
+     "position": 48
+    },
+    {
+     "change": "revised",
+     "before": "XLU\n(NYSE Ticker)\nSummary Prospectus-January 31, 2025",
+     "after": "XLU\n(NYSE Ticker)\nSummary Prospectus-January 31, 2026",
+     "position": 98
+    },
+    {
+     "change": "revised",
+     "before": "Before you invest in The Utilities Select Sector SPDR Fund (the \u201c Fund \u201d ), you may want to review the Fund's prospectus and statement of additional information, which contain more information about the Fund and the risks of investing in the Fund.",
+     "after": "Before you invest in State Street \u00ae Utilities Select Sector SPDR \u00ae ETF (the \u201c Fund \u201d ), you may want to review the Fund's prospectus and statement of additional information, which contain more information about the Fund and the risks of investing in the Fund.",
+     "position": 152
+    },
+    {
+     "change": "revised",
+     "before": "The Fund's prospectus and statement of additional information dated January 31, 2025, are incorporated by reference into this summary prospectus.",
+     "after": "The Fund's prospectus and statement of additional information dated January 31, 2026, are incorporated by reference into this summary prospectus.",
+     "position": 412
+    },
+    {
+     "change": "revised",
+     "before": "You can find the Fund's prospectus, statement of additional information and reports to shareholders, as well as other information about the Fund, online at www.sectorspdr.com.",
+     "after": "You can find the Fund's prospectus, statement of additional information and reports to shareholders, as well as other information about the Fund, online at www.statestreet.com/SectorETFs .",
+     "position": 558
+    },
+    {
+     "change": "revised",
+     "before": "Investment Objective The Utilities Select Sector SPDR Fund (the \u201c Fund \u201d ) seeks to provide investment results that, before expenses, correspond generally to the price and yield performance of publicly traded equity securities of companies in the Utilities Select Sector Index (the \u201c Index \u201d ).",
+     "after": "Investment Objective State Street Utilities Select Sector SPDR ETF (the \u201c Fund \u201d ) seeks to provide investment results that, before expenses, correspond generally to the price and yield performance of publicly traded equity securities of companies in the Utilities Select Sector Index (the \u201c Index \u201d ).",
+     "position": 881
+    },
+    {
+     "change": "revised",
+     "before": "During the most recent fiscal year, the Fund's portfolio turnover rate was 5 % of the average value of its portfolio.",
+     "after": "During the most recent fiscal year, the Fund's portfolio turnover rate was 2 % of the average value of its portfolio.",
+     "position": 2727
+    },
+    {
+     "change": "removed",
+     "before": "State Street Global Advisors",
+     "after": null,
+     "position": 3093
+    },
+    {
+     "change": "revised",
+     "before": "1 of 5\nThe Utilities Select Sector SPDR Fund",
+     "after": "1 of 5\nState Street \u00ae Utilities Select Sector SPDR \u00ae ETF",
+     "position": 3137
+    },
+    {
+     "change": "revised",
+     "before": "As of November 30, 2024, the Index was composed of 31 stocks.",
+     "after": "As of November 30, 2025, the Index was composed of 31 stocks.",
+     "position": 4688
+    },
+    {
+     "change": "revised",
+     "before": "Local, regional or global events such as war, military conflicts, acts of terrorism, natural disasters, the spread of infectious illness or other public health issues, or other events could have a significant impact on the Fund and its investments.",
+     "after": "Local, regional or global events such as war, military conflicts, acts of terrorism, trade policy changes or disputes, the threat or actual imposition of tariffs, natural disasters, the spread of infectious illness or other public health issues, or other events could have a significant impact on the Fund and its investments.",
+     "position": 6091
+    },
+    {
+     "change": "removed",
+     "before": "State Street Global Advisors",
+     "after": null,
+     "position": 9207
+    },
+    {
+     "change": "revised",
+     "before": "2 of 5\nThe Utilities Select Sector SPDR Fund",
+     "after": "2 of 5\nState Street \u00ae Utilities Select Sector SPDR \u00ae ETF",
+     "position": 9312
+    },
+    {
+     "change": "revised",
+     "before": "The trading prices of Fund Shares in the secondary market may differ from the Fund's daily net asset value per share and there may be times when the market price of the shares is more than the net asset value per share (premium) or less than the net asset value per share (discount).",
+     "after": "The trading prices of Fund Shares in the secondary market may differ from the Fund's daily net asset value ( \u201c NAV \u201d ) per share and there may be times when the market price of the shares is more than the NAV per share (premium) or less than the NAV per share (discount).",
+     "position": 9548
+    },
+    {
+     "change": "revised",
+     "before": "The Fund incurs a number of operating expenses not applicable to the Index, and incurs costs in buying and selling securities.",
+     "after": "The Fund incurs a number of operating expenses not applicable to the Index, and may incur costs in buying and selling securities.",
+     "position": 11630
+    },
+    {
+     "change": "revised",
+     "before": "Updated performance information is available by calling 1-866-732-8673 or visiting our website at www.sectorspdr.com .",
+     "after": "Updated performance information is available by calling 1-866-732-8673 or visiting our website at www.statestreet.com/SectorETFs .",
+     "position": 13781
+    },
+    {
+     "change": "removed",
+     "before": "State Street Global Advisors",
+     "after": null,
+     "position": 13963
+    },
+    {
+     "change": "revised",
+     "before": "3 of 5\nThe Utilities Select Sector SPDR Fund",
+     "after": "3 of 5\nState Street \u00ae Utilities Select Sector SPDR \u00ae ETF",
+     "position": 14054
+    },
+    {
+     "change": "revised",
+     "before": "Average Annual Total Returns (for periods ending 12/31/24)",
+     "after": "Average Annual Total Returns (for periods ending 12/31/25)",
+     "position": 14111
+    },
+    {
+     "change": "removed",
+     "before": "One Year Five Years Ten Years Return Before Taxes 23.22 % 6.51 % 8.31 % Return After Taxes on Distributions 22.31 % 5.70 % 7.46 % Return After Taxes on Distributions and Sale of Fund Shares 14.32 % 4.96 % 6.55 % Utilities Select Sector Index (reflects no deduction for fees, expenses or taxes) 23.43 % 6.62 % 8.45 % S&P 500 Index (reflects no deduction for fees, expenses or taxes) 25.02 % 14.53 % 13.10 %",
+     "after": null,
+     "position": 14726
+    },
+    {
+     "change": "added",
+     "before": null,
+     "after": "One Year Five Years Ten Years Return Before Taxes 16.01 % 9.64 % 10.48 % Return After Taxes on Distributions 15.24 % 8.84 % 9.64 % Return After Taxes on Distributions and Sale of Fund Shares 9.98 % 7.48 % 8.42 % Utilities Select Sector Index (reflects no deduction for fees, expenses or taxes) 16.04 % 9.73 % 10.61 % S&P 500 Index (reflects no deduction for fees, expenses or taxes) 17.88 % 14.42 % 14.82 %",
+     "position": 14800
+    },
+    {
+     "change": "added",
+     "before": null,
+     "after": "The Adviser and certain other affiliates of State Street Corporation make up State Street Investment Management.",
+     "position": 15301
+    },
+    {
+     "change": "revised",
+     "before": "Karl Schneider, CAIA, is a Managing Director of the Adviser and Co-Head of the Systematic Equity Beta Group in the Americas.",
+     "after": "Karl Schneider, CAIA, is a Managing Director of the Adviser and Co-Head of the Systematic Equity Team in the Americas.",
+     "position": 15559
+    },
+    {
+     "change": "revised",
+     "before": "Emiliano Rabinovich, CFA, is a Managing Director of the Adviser and Co-Head of the Systematic Equity Beta Group in the Americas.",
+     "after": "Emiliano Rabinovich, CFA, is a Managing Director of the Adviser and Co-Head of the Systematic Equity Team in the Americas.",
+     "position": 15709
+    },
+    {
+     "change": "revised",
+     "before": "Because Fund Shares trade at market prices rather than at net asset value ( \u201c NAV \u201d ), Fund Shares may trade at a price greater than NAV (premium) or less than NAV (discount).",
+     "after": "Because Fund Shares trade at market prices rather than at NAV, Fund Shares may trade at a price greater than NAV (premium) or less than NAV (discount).",
+     "position": 16450
+    },
+    {
+     "change": "revised",
+     "before": "Recent information regarding the Fund's NAV, market price, premiums and discounts, and bid-ask spreads is available at www.sectorspdr.com .",
+     "after": "Recent information regarding the Fund's NAV, market price, premiums and discounts, and bid-ask spreads is available at www.statestreet.com/SectorETFs .",
+     "position": 16895
+    },
+    {
+     "change": "removed",
+     "before": "State Street Global Advisors",
+     "after": null,
+     "position": 17214
+    },
+    {
+     "change": "revised",
+     "before": "4 of 5\nThe Utilities Select Sector SPDR Fund",
+     "after": "4 of 5\nState Street \u00ae Utilities Select Sector SPDR \u00ae ETF",
+     "position": 17378
+    },
+    {
+     "change": "removed",
+     "before": "State Street Global Advisors",
+     "after": null,
+     "position": 18023
+    },
+    {
+     "change": "revised",
+     "before": "5 of 5\nThe Utilities Select Sector SPDR Fund",
+     "after": "5 of 5\nState Street \u00ae Utilities Select Sector SPDR \u00ae ETF",
+     "position": 18170
+    },
+    {
+     "change": "revised",
+     "before": "ssga.com\nSelect Sector SPDR Trust",
+     "after": "www.statestreet.com/im\nSelect Sector SPDR Trust",
+     "position": 18227
+    },
+    {
+     "change": "removed",
+     "before": "State Street Global Advisors",
+     "after": null,
+     "position": 18229
+    },
+    {
+     "change": "revised",
+     "before": "One Iron Street, Boston, MA 02210",
+     "after": "One Congress Street, Boston, MA 02114",
+     "position": 18275
+    },
+    {
+     "change": "revised",
+     "before": "\u00a9 2025 State Street Corporation.",
+     "after": "\u00a9 2026 State Street Corporation.",
+     "position": 18313
+    }
+   ]
+  },
+  {
+   "ticker": "EWJ",
+   "name": "iShares MSCI Japan ETF",
+   "filed": "2025-12-30",
+   "compared_with": "2025-04-01",
+   "accession": "0001193125-25-336645",
+   "earlier_accession": "0001193125-25-069008",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/930667/000119312525336645/d48256d497k.htm",
+   "earlier_url": "https://www.sec.gov/Archives/edgar/data/930667/000119312525069008/d930199d497k.htm",
+   "rows": [
+    {
+     "change": "revised",
+     "before": "497K 1 d930199d497k.htm FORM 497K",
+     "after": "497K 1 d48256d497k.htm FORM 497K",
+     "position": 0
+    },
+    {
+     "change": "added",
+     "before": null,
+     "after": "December 30, 2025\nSummary Prospectus",
+     "position": 33
+    },
+    {
+     "change": "removed",
+     "before": "December 30, 2024 (as revised April 1, 2025)",
+     "after": null,
+     "position": 34
+    },
+    {
+     "change": "revised",
+     "before": "Summary Prospectus\n\u25cf\niShares MSCI Japan ETF | EWJ | NYSE Arca",
+     "after": "\u25cf\niShares MSCI Japan ETF | EWJ | NYSE Arca",
+     "position": 70
+    },
+    {
+     "change": "revised",
+     "before": "The Fund\u2019s prospectus and statement of additional information, both dated December 30, 2024, as amended and supplemented from time to time, are incorporated by reference into (legally made a part of) this Summary Prospectus.",
+     "after": "The Fund\u2019s prospectus and statement of additional information, both dated December 30, 2025, as amended and supplemented from time to time, are incorporated by reference into (legally made a part of) this Summary Prospectus.",
+     "position": 669
+    },
+    {
+     "change": "added",
+     "before": null,
+     "after": "Amounts in the table are rounded to the nearest basis point, which in some cases may be \u201c 0.00. \u201d The investment advisory agreement between iShares, Inc.",
+     "position": 1575
+    },
+    {
+     "change": "removed",
+     "before": "The investment advisory agreement between iShares, Inc.",
+     "after": null,
+     "position": 1602
+    },
+    {
+     "change": "revised",
+     "before": "Annual Fund Operating Expenses (ongoing expenses that you pay each year as a percentage of the value of your investments) 1 Management Fees Distribution and Service (12b-1) Fees Other Expenses 2 Total Annual Fund Operating Expenses 0.50% None 0.00% 0.50%",
+     "after": "Annual Fund Operating Expenses (ongoing expenses that you pay each year as a percentage of the value of your investments) 1 Management Fees Distribution and Service (12b-1) Fees Other Expenses Total Annual Fund Operating Expenses 0.49% None 0.00% 0.49%",
+     "position": 2387
+    },
+    {
+     "change": "removed",
+     "before": "2 The amount rounded to 0.00%.",
+     "after": null,
+     "position": 2693
+    },
+    {
+     "change": "revised",
+     "before": "1 Year 3 Years 5 Years 10 Years $ 51 $ 160 $ 280 $ 628",
+     "after": "1 Year 3 Years 5 Years 10 Years $ 50 $ 157 $ 274 $ 616",
+     "position": 3274
+    },
+    {
+     "change": "revised",
+     "before": "As of August 31, 2024, a significant portion of the Underlying Index is represented by securities of companies in the consumer discretionary and industrials industries or sectors.",
+     "after": "As of August 31, 2025, a significant portion of the Underlying Index is represented by securities of companies in the consumer goods and services, financials and industrials industries or sectors.",
+     "position": 4121
+    },
+    {
+     "change": "revised",
+     "before": "BFA uses a representative sampling indexing strategy to manage the Fund. \u201c Representative sampling \u201d is an indexing strategy that involves investing in a representative sample of securities that collectively has an investment profile similar to that of an applicable underlying index.",
+     "after": "BFA uses a representative sampling indexing strategy to manage the Fund. \u201c Representative sampling \u201d is an indexing strategy that involves investing in a representative sample of securities or other instruments that collectively has an investment profile similar to that of an applicable underlying index.",
+     "position": 4975
+    },
+    {
+     "change": "revised",
+     "before": "The securities selected are expected to have, in the aggregate, investment characteristics (based on factors such as market capitalization and industry weightings), fundamental characteristics (such as return variability and yield) and liquidity measures similar to those of an applicable underlying index.",
+     "after": "The instruments selected are expected to have, in the aggregate, investment characteristics (based on factors such as market capitalization and industry weightings), fundamental characteristics (such as return variability and yield) and liquidity measures similar to those of an applicable underlying index.",
+     "position": 5281
+    },
+    {
+     "change": "revised",
+     "before": "The Fund may or may not hold all of the securities in the Underlying Index.",
+     "after": "The Fund may or may not hold all of the components of the Underlying Index.",
+     "position": 5589
+    },
+    {
+     "change": "revised",
+     "before": "Consumer goods and services companies ( \u201c consumer companies \u201d ) face risks related to changes in consumer preferences and disposable income, commodity prices, government regulation, supply chain disruptions, damage to brand or reputation, economic slowdown and labor shortages, among other things.",
+     "after": "Consumer goods and services companies face risks related to changes in consumer preferences and disposable income, commodity prices, government regulation, supply chain disruptions, damage to brand or reputation, economic slowdown and labor shortages, among other things.",
+     "position": 13742
+    },
+    {
+     "change": "removed",
+     "before": "Cybersecurity Risk . Failures or breaches of the electronic systems of the Fund, its adviser, distributor, Index Provider, other service providers, counterparties, or issuers of assets in which the Fund invests may cause disruptions that negatively impact the Fund and its shareholders.",
+     "after": null,
+     "position": 14500
+    },
+    {
+     "change": "added",
+     "before": null,
+     "after": "Financial Companies Risk . Financial services companies are subject to extensive governmental regulation and intervention, which may adversely affect their profitability, the scope of their activities, the prices they can charge, the amount of capital and liquid assets they must maintain and their size, among other things.",
+     "position": 14550
+    },
+    {
+     "change": "removed",
+     "before": "While the Fund has established business continuity plans and risk management systems seeking to address system breaches or failures, there are inherent limitations in such plans and systems.",
+     "after": null,
+     "position": 14787
+    },
+    {
+     "change": "added",
+     "before": null,
+     "after": "Financial services companies also may be significantly affected by, among other things, interest rates, economic conditions, volatility in financial markets, credit rating downgrades, adverse public perception, exposure concentration and counterparty risk.",
+     "position": 14875
+    },
+    {
+     "change": "removed",
+     "before": "The Fund cannot control the cybersecurity plans and systems of its service providers, counterparties, and other third parties whose activities affect the Fund.",
+     "after": null,
+     "position": 14978
+    },
+    {
+     "change": "removed",
+     "before": "In addition, cyber incidents may adversely impact the issuers of securities in which the Fund invests, which may cause such investments to lose value.",
+     "after": null,
+     "position": 15138
+    },
+    {
+     "change": "revised",
+     "before": "Issuer Risk . The performance of the Fund depends on the performance of individual securities or other assets to which the",
+     "after": "Issuer Risk . The performance of the Fund depends on the performance of individual securities or other assets to which the Fund has exposure.",
+     "position": 15750
+    },
+    {
+     "change": "revised",
+     "before": "Fund has exposure. The value of securities or other assets may decline, or perform differently from the market as a whole, due to changes in the financial condition or credit rating of the issuer or counterparty.",
+     "after": "The value of securities or other assets may decline, or perform differently from the market as a whole, due to",
+     "position": 15892
+    },
+    {
+     "change": "added",
+     "before": null,
+     "after": "changes in the financial condition or credit rating of the issuer or counterparty.",
+     "position": 16003
+    },
+    {
+     "change": "removed",
+     "before": "Lack of Natural Resources Risk .",
+     "after": null,
+     "position": 16243
+    },
+    {
+     "change": "removed",
+     "before": "The Fund invests in Japan, which has few natural resources.",
+     "after": null,
+     "position": 16276
+    },
+    {
+     "change": "removed",
+     "before": "Any fluctuation or shortage in the commodity markets could have a negative impact on Japanese securities.",
+     "after": null,
+     "position": 16336
+    },
+    {
+     "change": "added",
+     "before": null,
+     "after": "Operational and Technology Risks .",
+     "position": 19042
+    },
+    {
+     "change": "added",
+     "before": null,
+     "after": "The Fund is directly and indirectly susceptible to operational and technology risks, including those related to human errors, processing errors, communication errors, systems failures, cybersecurity incidents, and the use of artificial intelligence and machine learning ( \u201c AI \u201d ), which may result in losses for the Fund and its shareholders or may impair the Fund\u2019s operations.",
+     "position": 19077
+    },
+    {
+     "change": "removed",
+     "before": "S-3\nOperational Risk . The Fund is exposed to operational risks arising from a number of factors, including, but not limited to, human error, processing and communication errors, errors of the Fund\u2019s service providers, counterparties or other third parties, failed or inadequate processes and technology or systems failures.",
+     "after": null,
+     "position": 19398
+    },
+    {
+     "change": "added",
+     "before": null,
+     "after": "While the Fund\u2019s service\nS-3",
+     "position": 19457
+    },
+    {
+     "change": "added",
+     "before": null,
+     "after": "providers are required to have appropriate operational, information security and cybersecurity risk management policies and procedures, their methods of risk management may differ from those of the Fund.",
+     "position": 19486
+    },
+    {
+     "change": "added",
+     "before": null,
+     "after": "Operational and technology risks for the issuers in which the Fund invests could also result in material adverse consequences for such issuers and may cause the Fund\u2019s investments in such issuers to lose value.",
+     "position": 19690
+    },
+    {
+     "change": "removed",
+     "before": "The Fund and BFA seek to reduce these operational risks through controls and procedures.",
+     "after": null,
+     "position": 19723
+    },
+    {
+     "change": "removed",
+     "before": "However, these measures do not address every possible risk and may be inadequate to address significant operational risks.",
+     "after": null,
+     "position": 19812
+    },
+    {
+     "change": "revised",
+     "before": "Tracking error may occur due to a number of factors, including differences between the securities and other assets held in the Fund\u2019s portfolio and those included in the Underlying Index; differences in the timing and methodologies used to value securities and other assets; transaction costs and",
+     "after": "Tracking error may occur due to a number of factors, including differences between the securities and other assets held in the Fund\u2019s portfolio and those included in the Underlying Index; differences in the timing and methodologies used to value securities and other assets; transaction costs and other expenses incurred by the Fund that the Underlying Index does not incur; the Fund\u2019s holding of uninvested cash; differences",
+     "position": 20907
+    },
+    {
+     "change": "revised",
+     "before": "other expenses incurred by the Fund that the Underlying Index does not incur; the Fund\u2019s holding of uninvested cash; differences in the timing of the accrual or the valuation of dividends or interest received by the Fund or distributions paid to Fund shareholders; tax gains or losses; the requirements for the Fund to maintain pass-through tax treatment; portfolio transactions carried out to minimize the distribution of capital gains to shareholders; the acceptance of custom baskets; changes to the Underlying Index; and impacts to the Fund of complying with certain regulatory requirements or limits.",
+     "after": "in the timing of the accrual or the valuation of dividends or interest received by the Fund or distributions paid to Fund shareholders; tax gains or losses; differences between the amount and/or timing of withholding taxes on dividends reflected in the Underlying Index from the Fund\u2019s obligation, if any, for foreign withholding taxes; the requirements for the Fund to maintain pass-through tax treatment; portfolio transactions carried out to minimize the distribution of capital gains to shareholders; the acceptance of custom baskets; changes to the Underlying Index; and impacts to the Fund of complying with certain regulatory requirements or limits.",
+     "position": 21333
+    },
+    {
+     "change": "revised",
+     "before": "Fund returns assume the reinvestment of any dividends and distributions.",
+     "after": "Returns assume the reinvestment of any dividends and distributions.",
+     "position": 23788
+    },
+    {
+     "change": "revised",
+     "before": "Return (%) Period Ended Calendar Year-to-Date Return 12.83% September 30, 2024 During the periods shown in the chart: Best Quarter 15.21% December 31, 2020 Worst Quarter -16.85% March 31, 2020",
+     "after": "Return (%) Period Ended Calendar Year-to-Date Return 21.69% September 30, 2025 During the periods shown in the chart: Best Quarter 15.21% December 31, 2020 Worst Quarter -16.85% March 31, 2020",
+     "position": 24305
+    },
+    {
+     "change": "revised",
+     "before": "Average Annual Total Returns (for the periods ended December 31, 2023)",
+     "after": "Average Annual Total Returns (for the periods ended December 31, 2024)",
+     "position": 24498
+    },
+    {
+     "change": "revised",
+     "before": "One Year Five Years Ten Years (Inception Date: 3/12/1996) Return Before Taxes 19.78% 6.44% 4.56% Return After Taxes on Distributions 19.32% 6.16% 4.32% Return After Taxes on Distributions and Sale of Fund Shares 12.24% 5.17% 3.73% MSCI ACWI ex USA Index 1 (Returns do not reflect deductions for fees, expenses or taxes) 15.62% 7.08% 3.83% MSCI Japan Index (Returns do not reflect deductions for fees, expenses or taxes) 20.32% 6.91% 4.97%",
+     "after": "One Year Five Years Ten Years (Inception Date: 3/12/1996) Return Before Taxes 6.80% 4.13% 5.73% Return After Taxes on Distributions 6.33% 3.83% 5.46% Return After Taxes on Distributions and Sale of Fund Shares 4.56% 3.31% 4.69% MSCI ACWI ex USA Index (Net) 1 (Returns do not reflect deductions for fees, expenses or taxes except for withholding taxes on reinvested dividends) 5.53% 4.10% 4.80% MSCI Japan Index (Net) 1 (Returns do not reflect deductions for fees, expenses or taxes except for withholding taxes on reinvested dividends) 8.31% 4.81% 6.25%",
+     "position": 24569
+    },
+    {
+     "change": "removed",
+     "before": "1 The Fund has added this broad-based index in response to new regulatory requirements.",
+     "after": null,
+     "position": 24867
+    },
+    {
+     "change": "added",
+     "before": null,
+     "after": "1 Returns for net indices generally assume the reinvestment of dividends after the deduction of the maximum withholding tax in each country applicable to non-residents of the country as determined by the index provider.",
+     "position": 25123
+    },
+    {
+     "change": "added",
+     "before": null,
+     "after": "Such indices use withholding tax rates that are often at a higher rate than the rates to which the Fund is subject in each country, including for countries where the Fund is not subject to withholding taxes.",
+     "position": 25343
+    },
+    {
+     "change": "added",
+     "before": null,
+     "after": "When this is the case, index performance will be lower than if the index used the Fund's applicable withholding tax rates, if any.",
+     "position": 25551
+    },
+    {
+     "change": "revised",
+     "before": "Jennifer Hsui, Paul Whitehead, Matt Waldron, Peter Sietsema and Steven White (the \u201c Portfolio Managers \u201d ) are primarily responsible for the day-to-day management of the Fund.",
+     "after": "Jennifer Hsui, Peter Sietsema, Matt Waldron and Steven White (the \u201c Portfolio Managers \u201d ) are primarily responsible for the day-to-day management of the Fund.",
+     "position": 26650
+    },
+    {
+     "change": "revised",
+     "before": "Ms. Hsui and Mr. Whitehead have been Portfolio Managers of the Fund since 2012 and 2022, respectively.",
+     "after": "Ms. Hsui has been a Portfolio Manager of the Fund since 2012.",
+     "position": 26873
+    },
+    {
+     "change": "revised",
+     "before": "Mr. Waldron, Mr. Sietsema and Mr. White have been Portfolio Managers of the Fund since 2025.",
+     "after": "Mr. Sietsema, Mr. Waldron and Mr. White have been Portfolio Managers of the Fund since 2025.",
+     "position": 26935
+    },
+    {
+     "change": "revised",
+     "before": "IS-SP-EWJ-0425",
+     "after": "IS-SP-EWJ-1225",
+     "position": 28749
+    }
+   ]
+  },
+  {
+   "ticker": "VCIT",
+   "name": "Vanguard Intermediate-Term Corporate Bond ETF",
+   "filed": "2026-12-18",
+   "compared_with": "2025-12-19",
+   "accession": "0001193125-26-502487",
+   "earlier_accession": "0001193125-25-325169",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1021882/000119312526502487/f46883d1.htm",
+   "earlier_url": "https://www.sec.gov/Archives/edgar/data/1021882/000119312525325169/f43526d1.htm",
+   "rows": [
+    {
+     "change": "revised",
+     "before": "497K 1 f43526d1.htm SP 3146 VANGUARD INTERMEDIATE-TERM CORPORATE BOND ETF",
+     "after": "497K 1 f46883d1.htm SP 3146 VANGUARD INTERMEDIATE-TERM CORPORATE BOND ETF",
+     "position": 0
+    },
+    {
+     "change": "revised",
+     "before": "December 19, 2025\nSummary Prospectus",
+     "after": "December 18, 2026\nSummary Prospectus",
+     "position": 74
+    },
+    {
+     "change": "revised",
+     "before": "The Fund\u2019s statutory Prospectus and Statement of Additional Information dated December 19, 2025, as may be amended or supplemented, are incorporated into and made part of this Summary Prospectus by reference.",
+     "after": "The Fund\u2019s statutory Prospectus and Statement of Additional Information dated December 18, 2026, as may be amended or supplemented, are incorporated into and made part of this Summary Prospectus by reference.",
+     "position": 318
+    },
+    {
+     "change": "revised",
+     "before": "You can find the Fund\u2019s Prospectus and other information about the Fund online at www.vanguard.com/prospectus and http://personal.vanguard.com/us/literature/reports/ETFs.",
+     "after": "You can find the Fund\u2019s Prospectus and other information about the Fund online at https://vgi.vg/fund-literature.",
+     "position": 654
+    },
+    {
+     "change": "revised",
+     "before": "Transaction Fee on Purchases and Sales None * Transaction Fee on Reinvested Dividends None * Transaction Fee on Conversion to ETF Shares None *",
+     "after": "Transaction Fee on Purchases and Sales None* Transaction Fee on Reinvested Dividends None* Transaction Fee on Conversion to ETF Shares None* * None through Vanguard (Broker fees vary)",
+     "position": 1744
+    },
+    {
+     "change": "added",
+     "before": null,
+     "after": "Annual Fund Operating Expenses",
+     "position": 1928
+    },
+    {
+     "change": "removed",
+     "before": "*\nNone through Vanguard (Broker fees vary)",
+     "after": null,
+     "position": 1945
+    },
+    {
+     "change": "revised",
+     "before": "Annual Fund Operating Expenses (Expenses that you pay each year as a percentage of the value of your investment)",
+     "after": "(Expenses that you pay each year as a percentage of the value of your investment)",
+     "position": 1959
+    },
+    {
+     "change": "revised",
+     "before": "During the most recent fiscal year, the Fund\u2019s portfolio turnover rate was 85 % of the average value of its portfolio.",
+     "after": "During the most recent fiscal year, the Fund\u2019s portfolio turnover rate was 73% of the average value of its portfolio.",
+     "position": 3137
+    },
+    {
+     "change": "revised",
+     "before": "As of August 31, 2025, the dollar-weighted average maturity of the Target Index was 7.4 years.",
+     "after": "As of August 31, 2026, the dollar-weighted average maturity of the Target Index was 7.5 years.",
+     "position": 4139
+    },
+    {
+     "change": "revised",
+     "before": "These factors, which can be real or perceived, may include economic, market, political, and regulatory conditions and developments as well as local, regional, or global events such as wars, military conflicts, natural disasters, and public health issues.",
+     "after": "These factors, which can be real or perceived, may include economic, market, political, and regulatory conditions and developments, technological advances and disruption, as well as local, regional, or global events such as wars, military conflicts, natural disasters, and public health issues.",
+     "position": 4661
+    },
+    {
+     "change": "revised",
+     "before": "The Fund may be impacted by the general condition of the bond markets and by factors that affect bonds and bond issuers.",
+     "after": "The Fund may be impacted by the general condition of the bond markets and by factors that affect bonds and bond",
+     "position": 5467
+    },
+    {
+     "change": "revised",
+     "before": "For example, as a general rule, bond prices and interest rates move",
+     "after": "2\nissuers. For example, as a general rule, bond prices and interest rates move in opposite directions.",
+     "position": 5579
+    },
+    {
+     "change": "revised",
+     "before": "2\nin opposite directions. When interest rates rise, bond prices tend to fall, and when interest rates fall, bond prices tend to go up.",
+     "after": "When interest rates rise, bond prices tend to fall, and when interest rates fall, bond prices tend to go up.",
+     "position": 5682
+    },
+    {
+     "change": "revised",
+     "before": "The degree to which the Fund is impacted by certain bond market risks may vary based on factors disclosed in its principal investment strategies, such as the types of bonds in which it invests and the overall credit quality, average maturity, and/or average duration of its bond holdings.",
+     "after": "The degree to which the Fund is impacted by certain bond market risks may vary based on factors disclosed in its principal investment strategies, such as the types of bonds in which it invests and the overall credit quality, average maturity, and/or average duration of its",
+     "position": 6300
+    },
+    {
+     "change": "added",
+     "before": null,
+     "after": "bond holdings.\n\u2022 Interest Rate Risk .",
+     "position": 6574
+    },
+    {
+     "change": "revised",
+     "before": "\u2022 Interest Rate Risk . During periods of rising interest rates, bond prices overall may decline, which could result in a decline in the Fund\u2019s value.",
+     "after": "During periods of rising interest rates, bond prices overall may decline, which could result in a decline in the Fund\u2019s value.",
+     "position": 6612
+    },
+    {
+     "change": "revised",
+     "before": "\u2022 Index Investing . The Fund is subject to risks associated with index investing.",
+     "after": "3\n\u2022 Index Investing . The Fund is subject to risks associated with index investing.",
+     "position": 8567
+    },
+    {
+     "change": "revised",
+     "before": "3\nIndex regardless of how the Target Index is performing, the Fund\u2019s performance may be lower than it would be if it were actively managed.",
+     "after": "Because the Fund generally seeks to track the performance of the Target Index regardless of how the Target Index is performing, the Fund\u2019s performance may be lower than it would be if it were actively managed.",
+     "position": 8651
+    },
+    {
+     "change": "removed",
+     "before": "Because the Fund generally seeks to track the performance of the Target",
+     "after": null,
+     "position": 8673
+    },
+    {
+     "change": "revised",
+     "before": "Annual Total Returns \u2014 Vanguard Intermediate-Term Corporate Bond Index Fund ETF Shares 1",
+     "after": "Annual Total Returns \u2014 Vanguard Intermediate-Term Corporate Bond Index Fund ETF",
+     "position": 12464
+    },
+    {
+     "change": "added",
+     "before": null,
+     "after": "Shares 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 20% 13.97 15% 9.55 8.91 9.40 10% 5.30 5.50 3.26 5% 0% \u20131.75 \u20131.46 -5% -10% -15% \u201314.05 -20%",
+     "position": 12544
+    },
+    {
+     "change": "removed",
+     "before": "1 The year-to-date return as of the most recent calendar quarter, which ended on September 30, 2025, was 8.10%.",
+     "after": null,
+     "position": 12577
+    },
+    {
+     "change": "removed",
+     "before": "During the periods shown in the bar chart, the highest and lowest returns for a calendar quarter were:",
+     "after": null,
+     "position": 12689
+    },
+    {
+     "change": "added",
+     "before": null,
+     "after": "The highest and lowest returns for a calendar quarter during the periods shown in the bar chart and the year-to-date return as of the most recent calendar quarter were:",
+     "position": 12693
+    },
+    {
+     "change": "revised",
+     "before": "Total Return Quarter Highest 9.65 % June 30, 2020 Lowest -6.96 % March 31, 2022",
+     "after": "Total Return Quarter Highest 9.65% June 30, 2020 Lowest -6.96% March 31, 2022 Year-to-Date Return -3.40% September 30, 2026",
+     "position": 12862
+    },
+    {
+     "change": "removed",
+     "before": "1 Year 5 Years 10 Years Vanguard Intermediate-Term Corporate Bond Index Fund ETF Shares Based on NAV Return Before Taxes 3.26 % 0.85 % 2.73 % Return After Taxes on Distributions 1.43 -0.50 1.32 Return After Taxes on Distributions and Sale of Fund Shares 1.91 0.09 1.48 Based on Market Price Return Before Taxes 3.20 0.79 2.69 Bloomberg U.S.",
+     "after": null,
+     "position": 12939
+    },
+    {
+     "change": "revised",
+     "before": "5\nAverage Annual Total Returns for Periods Ended December 31, 2024",
+     "after": "5\nAverage Annual Total Returns for Periods Ended December 31, 2025",
+     "position": 12986
+    },
+    {
+     "change": "added",
+     "before": null,
+     "after": "1 Year 5 Years 10 Years Vanguard Intermediate-Term Corporate Bond Index Fund ETF Shares Based on NAV Return Before Taxes 9.40% 0.83% 3.57% Return After Taxes on Distributions 7.34 -0.68 2.09 Return After Taxes on Distributions and Sale of Fund Shares 5.52 -0.03 2.10 Based on Market Price Return Before Taxes 9.33 0.77 3.52 Bloomberg U.S.",
+     "position": 13053
+    },
+    {
+     "change": "revised",
+     "before": "5-10 Year Corporate Bond Index (reflects no deduction for fees, expenses, or taxes) 3.21 % 0.89 % 2.82 % Bloomberg U.S.",
+     "after": "5-10 Year Corporate Bond Index (reflects no deduction for fees, expenses, or taxes) 9.58% 0.86% 3.68% Bloomberg U.S.",
+     "position": 13392
+    },
+    {
+     "change": "revised",
+     "before": "Aggregate Float Adjusted Index (reflects no deduction for fees, expenses, or taxes) 1.33 -0.27 1.39",
+     "after": "Aggregate Float Adjusted Index (reflects no deduction for fees, expenses, or taxes) 7.21 -0.37 2.05",
+     "position": 13509
+    },
+    {
+     "change": "removed",
+     "before": "(Vanguard)\nPortfolio Managers",
+     "after": null,
+     "position": 14359
+    },
+    {
+     "change": "removed",
+     "before": "Joshua C. Barrickman, CFA, Principal of Vanguard and co-head of Vanguard\u2019s Fixed Income Indexing Americas.",
+     "after": null,
+     "position": 14389
+    },
+    {
+     "change": "added",
+     "before": null,
+     "after": "(Vanguard) through its wholly owned subsidiary, Vanguard Capital Management (VCM).",
+     "position": 14468
+    },
+    {
+     "change": "added",
+     "before": null,
+     "after": "VCM exercises portfolio management responsibilities for the Fund.",
+     "position": 14551
+    },
+    {
+     "change": "added",
+     "before": null,
+     "after": "Portfolio Managers\nJoshua C.",
+     "position": 14617
+    },
+    {
+     "change": "added",
+     "before": null,
+     "after": "Barrickman, CFA, Principal of Vanguard and Portfolio Manager at VCM.",
+     "position": 14646
+    },
+    {
+     "change": "revised",
+     "before": "He has managed the Fund since its inception in 2009 (co-managed since June 2025).",
+     "after": "He has managed the Fund since its inception in 2009 (co-managed since 2025).",
+     "position": 14715
+    },
+    {
+     "change": "revised",
+     "before": "Jake Riley, CFA, Portfolio Manager at Vanguard.",
+     "after": "Jake Riley, CFA, Portfolio Manager at VCM.",
+     "position": 14792
+    },
+    {
+     "change": "revised",
+     "before": "He has co-managed the Fund since June 2025.",
+     "after": "He has co-managed the Fund since 2025.",
+     "position": 14835
+    },
+    {
+     "change": "revised",
+     "before": "The price you pay or receive for ETF Shares will be the prevailing market price, which may be more (premium) or less (discount) than the NAV of the shares.",
+     "after": "The price you pay or receive for ETF Shares will be the prevailing market price, which may be more (premium) or less (discount) than",
+     "position": 14996
+    },
+    {
+     "change": "removed",
+     "before": "Unless imposed by your brokerage firm, there is no",
+     "after": null,
+     "position": 15023
+    },
+    {
+     "change": "revised",
+     "before": "The brokerage firm may charge you a commission to execute the transaction.",
+     "after": "6\nthe NAV of the shares. The brokerage firm may charge you a commission to execute the transaction.",
+     "position": 15129
+    },
+    {
+     "change": "revised",
+     "before": "6\nminimum dollar amount you must invest and no minimum number of shares you must buy.",
+     "after": "Unless imposed by your brokerage firm, there is no minimum dollar amount you must invest and no minimum number of shares you must buy.",
+     "position": 15229
+    },
+    {
+     "change": "removed",
+     "before": "7\nThis page intentionally left blank.",
+     "after": null,
+     "position": 16431
+    },
+    {
+     "change": "revised",
+     "before": "CFA \u00ae is a registered trademark owned by CFA Institute.",
+     "after": "7\nCFA \u00ae is a registered trademark owned by CFA Institute.",
+     "position": 16635
+    },
+    {
+     "change": "revised",
+     "before": "Aggregate Float Adjusted Index (the \u201cIndices\u201d) are service marks of Bloomberg Finance L.P. and its affiliates, including Bloomberg Index Services Limited (\u201cBISL\u201d), the administrator of the index (collectively, \u201cBloomberg\u201d), and have been licensed for use for certain purposes by Vanguard.",
+     "after": "Aggregate Float Adjusted Index (the \u201cIndices\u201d) are service marks of Bloomberg Finance L.P. and its affiliates, including Bloomberg Index Services Limited (\u201cBISL\u201d), the administrator of the Indices (collectively, \u201cBloomberg\u201d), and have been licensed for use for certain purposes",
+     "position": 16777
+    },
+    {
+     "change": "revised",
+     "before": "Vanguard Intermediate-Term Corporate Bond Index Fund (the \u201cFund\u201d) are not sponsored, endorsed, sold or promoted by Bloomberg.",
+     "after": "by Vanguard.\nVanguard Intermediate-Term Corporate Bond Index Fund (the \u201cFund\u201d) are not sponsored, endorsed, sold or promoted by Bloomberg.",
+     "position": 17055
+    },
+    {
+     "change": "revised",
+     "before": "This page intentionally left blank.",
+     "after": "8\nThis page intentionally left blank.",
+     "position": 19301
+    },
+    {
+     "change": "revised",
+     "before": "\u00a9 2025 The Vanguard Group, Inc.",
+     "after": "\u00a9 2026 The Vanguard Group, Inc.",
+     "position": 19563
+    },
+    {
+     "change": "revised",
+     "before": "SP 3146 122025",
+     "after": "SP 3146 122026",
+     "position": 19661
+    }
+   ]
+  },
+  {
+   "ticker": "SCHF",
+   "name": "Schwab International Equity ETF",
+   "filed": "2026-12-21",
+   "compared_with": "2026-02-27",
+   "accession": "0000884546-26-000494",
+   "earlier_accession": "0001104659-26-020707",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1454889/000088454626000494/c497k.htm",
+   "earlier_url": "https://www.sec.gov/Archives/edgar/data/1454889/000110465926020707/tm266454-7_497k.htm",
+   "rows": [
+    {
+     "change": "removed",
+     "before": "497K 1 tm266454-7_497k.htm 497K",
+     "after": null,
+     "position": 0
+    },
+    {
+     "change": "revised",
+     "before": "\u200b\nBefore you invest, you may want to review the fund\u2019s prospectus, which contains more information about the fund and its risks.",
+     "after": "497K 1 c497k.htm\nSummary Prospectus | December 21, 2026 Schwab \u00ae International Equity ETF Ticker Symbol: SCHF Before you invest, you may want to review the fund\u2019s prospectus, which contains more information about the fund and its risks.",
+     "position": 0
+    },
+    {
+     "change": "removed",
+     "before": "\u200b\nSummary Prospectus | February 27, 2026",
+     "after": null,
+     "position": 32
+    },
+    {
+     "change": "removed",
+     "before": "Schwab International Equity ETF",
+     "after": null,
+     "position": 73
+    },
+    {
+     "change": "removed",
+     "before": "\u200b\n\u200b Ticker Symbol: \u200b \u200b SCHF \u200b",
+     "after": null,
+     "position": 105
+    },
+    {
+     "change": "revised",
+     "before": "The fund\u2019s prospectus and SAI, both dated December 22, 2025, as supplemented, include a more detailed discussion of fund investment policies and the risks associated with various fund investments.",
+     "after": "The fund\u2019s prospectus and SAI, both dated December 21, 2026, include a more detailed discussion of fund investment policies and the risks associated with various fund investments.",
+     "position": 778
+    },
+    {
+     "change": "revised",
+     "before": "Investment Objective\n\u200b\nThe fund\u2019s goal is to track as closely as possible, before fees and expenses, the total return of the FTSE Developed ex US Index.",
+     "after": "Investment Objective\nThe fund\u2019s goal is to track as closely as possible, before fees and expenses, the total return of the FTSE Developed ex US Index.",
+     "position": 1094
+    },
+    {
+     "change": "revised",
+     "before": "Fund Fees and Expenses\n\u200b\nThis table describes the fees and expenses you may pay if you buy, hold and sell shares of the fund.",
+     "after": "Fund Fees and Expenses\nThis table describes the fees and expenses you may pay if you buy, hold and sell shares of the fund.",
+     "position": 1245
+    },
+    {
+     "change": "revised",
+     "before": "Annual Fund Operating Expenses (expenses that you pay each year as a % of the value of your investment) (1) \u200b Management fees \u200b \u200b 0.03 \u200b Other expenses \u200b \u200b 0.00 \u200b Total annual fund operating expenses \u200b \u200b 0.03 \u200b",
+     "after": "Shareholder Fees (fees paid directly from your investment) None Annual Fund Operating Expenses (expenses that you pay each year as a % of the value of your investment) Management Fees 0.03 Other Expenses 0.00 Total annual fund operating expenses 0.03",
+     "position": 1523
+    },
+    {
+     "change": "removed",
+     "before": "Shareholder Fees (fees paid directly from your investment) \u200b \u200b \u200b \u200b None \u200b",
+     "after": null,
+     "position": 1571
+    },
+    {
+     "change": "revised",
+     "before": "\u200b\nExample\nThis example is intended to help you compare the cost of investing in the fund with the cost of investing in other funds.",
+     "after": "Example\nThis example is intended to help you compare the cost of investing in the fund with the cost of investing in other funds.",
+     "position": 1774
+    },
+    {
+     "change": "removed",
+     "before": "\u200b\n(1)\nThe information in the table has been restated to reflect current fees and expenses. \u200b",
+     "after": null,
+     "position": 1856
+    },
+    {
+     "change": "revised",
+     "before": "\u200b Expenses on a $10,000 Investment \u200b \u200b 1 Year \u200b \u200b 3 Years \u200b \u200b 5 Years \u200b \u200b 10 Years \u200b \u200b \u200b $ 3 \u200b \u200b \u200b \u200b $ 10 \u200b \u200b \u200b \u200b $ 17 \u200b \u200b \u200b \u200b $ 39 \u200b \u200b",
+     "after": "Expenses on a $10,000 Investment 1 Year 3 Years 5 Years 10 Years $3 $10 $17 $39",
+     "position": 2228
+    },
+    {
+     "change": "revised",
+     "before": "\u200b\nTo pursue its goal, the fund generally invests in stocks that are included in the FTSE Developed ex US Index \u2020 .",
+     "after": "To pursue its goal, the fund generally invests in stocks that are included in the FTSE Developed ex US Index \u2020 .",
+     "position": 2867
+    },
+    {
+     "change": "revised",
+     "before": "As of August 31, 2025, the index was composed of 1,428 stocks in 24 developed market countries.",
+     "after": "As of August 31, 2026, the index was composed of 1,474 stocks in 24 developed market countries.",
+     "position": 3244
+    },
+    {
+     "change": "revised",
+     "before": "\u200b\n\u200b\n\u2020\nIndex ownership \u2014 FTSE is a trademark of the London Stock Exchange Group companies (LSEG) and is used by the fund under license.",
+     "after": "\u2020 Index ownership \u2013 FTSE is a trademark of the London Stock Exchange Group companies (LSEG) and is used by the fund under license.",
+     "position": 3340
+    },
+    {
+     "change": "revised",
+     "before": "It is the fund\u2019s policy that under normal circumstances it will invest at least 90% of its net assets (including, for this purposes, any borrowings for investment purposes) in these stocks, including depositary receipts representing securities of the index; such depositary receipts may be in the form of American Depositary Receipts (ADRs), Global Depositary Receipts (GDRs) and European Depositary Receipts (EDRs).",
+     "after": "It is the fund\u2019s policy that under normal circumstances it will invest at least 90% of its net assets (including, for this purpose, any borrowings for investment purposes) in these stocks, including depositary receipts representing securities of the index; such depositary receipts may be in the form of American Depositary Receipts (ADRs), Global Depositary Receipts (GDRs) and European Depositary Receipts (EDRs).",
+     "position": 3750
+    },
+    {
+     "change": "removed",
+     "before": "The principal types of these investments include those that the investment adviser",
+     "after": null,
+     "position": 4413
+    },
+    {
+     "change": "revised",
+     "before": "REG58809-45 00323038 \u200b\n\u200b\nbelieves will help the fund track the index, such as investments in (a) securities that are not represented in the index but the investment adviser anticipates will be added to the index or as necessary to reflect various corporate actions (such as mergers and spin-offs); (b) other investment companies; and (c) derivatives, principally futures contracts.",
+     "after": "The principal types of these investments include those that the investment adviser believes will help the fund track the index, such as investments in (a) securities that are not represented in the index but the investment adviser anticipates will be added to the index or as necessary to reflect various corporate actions (such as",
+     "position": 4587
+    },
+    {
+     "change": "revised",
+     "before": "\u200b\nSchwab International Equity ETF | Summary Prospectus 1 \u200b",
+     "after": "Schwab International Equity ETF | Summary Prospectus 1 REG58809-46 00328667",
+     "position": 4919
+    },
+    {
+     "change": "added",
+     "before": null,
+     "after": "mergers and spin-offs); (b) other investment companies; and (c) derivatives, principally futures contracts.",
+     "position": 4995
+    },
+    {
+     "change": "revised",
+     "before": "Principal Risks\n\u200b\nThe fund is subject to risks, any of which could cause an investor to lose money.",
+     "after": "Principal Risks\nThe fund is subject to risks, any of which could cause an investor to lose money.",
+     "position": 6552
+    },
+    {
+     "change": "revised",
+     "before": "Market Risk. Financial markets rise and fall in response to a variety of factors, sometimes rapidly and unpredictably.",
+     "after": "Market Risk \u2014 Financial markets rise and fall in response to a variety of factors, sometimes rapidly and unpredictably.",
+     "position": 6686
+    },
+    {
+     "change": "revised",
+     "before": "Markets may be impacted by economic, political, regulatory and other conditions, including economic sanctions, tariffs and other government actions.",
+     "after": "Markets may be impacted by economic, political, regulatory, and other conditions, including economic sanctions, tariffs, and other government actions.",
+     "position": 6806
+    },
+    {
+     "change": "revised",
+     "before": "Investment Style Risk. The fund is an index fund.",
+     "after": "Investment Style Risk \u2014 The fund is an index fund.",
+     "position": 7331
+    },
+    {
+     "change": "revised",
+     "before": "Equity Risk. The prices of equity securities rise and fall daily.",
+     "after": "Equity Risk \u2014 The prices of equity securities rise and fall daily.",
+     "position": 8009
+    },
+    {
+     "change": "revised",
+     "before": "Market Capitalization Risk. Securities issued by companies of different market capitalizations tend to go in and out of favor based on market and economic conditions.",
+     "after": "Market Capitalization Risk \u2014 Securities issued by companies of different market capitalizations tend to go in and out of favor based on market and economic conditions.",
+     "position": 8331
+    },
+    {
+     "change": "added",
+     "before": null,
+     "after": "Large-Cap Company Risk \u2014 Large-cap companies are generally more mature and the securities issued by these companies may not be able to reach the same levels of growth as the securities issued by small- or mid-cap companies.",
+     "position": 8651
+    },
+    {
+     "change": "added",
+     "before": null,
+     "after": "Mid-Cap Company Risk \u2014 Mid-cap companies may be more vulnerable to adverse business or economic events than larger, more established companies and the value of securities issued by these companies may move sharply.",
+     "position": 8875
+    },
+    {
+     "change": "removed",
+     "before": "Large-Cap Company Risk. Large-cap companies are generally more mature and the securities issued by these companies may not be able to reach the same levels of growth as the securities issued by small- or mid-cap companies.",
+     "after": null,
+     "position": 8897
+    },
+    {
+     "change": "revised",
+     "before": "Foreign Investment Risk. The fund\u2019s investments in securities of foreign issuers involve certain risks that may be greater than those associated with investments in securities of U.S. issuers.",
+     "after": "Foreign Investment Risk \u2014 The fund\u2019s investments in securities of foreign issuers involve certain risks that may be greater than those associated with investments in securities of U.S. issuers.",
+     "position": 9090
+    },
+    {
+     "change": "removed",
+     "before": "Mid-Cap Company Risk. Mid-cap companies may be more vulnerable to adverse business or economic events than larger, more established companies and the value of securities issued by these companies may move sharply.",
+     "after": null,
+     "position": 9120
+    },
+    {
+     "change": "revised",
+     "before": "To the extent the fund\u2019s investments in a single country or a limited number of countries represent a large percentage of the fund\u2019s assets, the fund\u2019s performance may be adversely affected by the economic, political, regulatory and social conditions in those countries, and the fund\u2019s price may be more volatile than the price of a fund that is geographically diversified.",
+     "after": "Foreign securities also include ADRs, GDRs and EDRs, which may be less liquid than the underlying shares in their primary trading market, and GDRs, in particular, many of which are issued by companies in emerging markets, may be more volatile.To the extent the fund\u2019s investments in a single country or a limited number of countries represent a large percentage of the fund\u2019s assets, the fund\u2019s performance may be adversely affected by the economic, political, regulatory, and social conditions in those countries, and the fund\u2019s price may be more volatile than the price of a fund that is geographically diversified.",
+     "position": 10113
+    },
+    {
+     "change": "removed",
+     "before": "Foreign securities also include ADRs, GDRs and EDRs, which may be less liquid than the underlying shares in their primary trading market, and GDRs, in particular, many of which are issued by companies in emerging markets, may be more volatile.",
+     "after": null,
+     "position": 10356
+    },
+    {
+     "change": "revised",
+     "before": "The fund may not fully replicate the index and may hold securities not included in the index.",
+     "after": "Sampling Index Tracking Risk \u2014 The fund may not fully replicate the index and may hold securities not included in the index.",
+     "position": 10731
+    },
+    {
+     "change": "removed",
+     "before": "Sampling Index Tracking Risk.",
+     "after": null,
+     "position": 10974
+    },
+    {
+     "change": "revised",
+     "before": "\u200b\n2 Schwab International Equity ETF | Summary Prospectus",
+     "after": "2 Schwab International Equity ETF | Summary Prospectus",
+     "position": 11233
+    },
+    {
+     "change": "revised",
+     "before": "As an index fund, the fund seeks to track the performance of the index, although it may not be",
+     "after": "Tracking Error and Correlation Risk \u2014 As an index fund, the fund seeks to track the performance of the index, although it may not be successful in doing so.",
+     "position": 11288
+    },
+    {
+     "change": "revised",
+     "before": "\u200b\nsuccessful in doing so. Further, there can be no guarantee that the fund will achieve a high degree of correlation between the fund\u2019s performance and that of its index.",
+     "after": "Further, there can be no guarantee that the fund will achieve a high degree of correlation between the fund\u2019s performance and that of its index.",
+     "position": 11445
+    },
+    {
+     "change": "removed",
+     "before": "Tracking Error and Correlation Risk.",
+     "after": null,
+     "position": 11475
+    },
+    {
+     "change": "revised",
+     "before": "Derivatives Risk. The fund\u2019s use of derivative instruments involves risks different from, or possibly greater than, the risks associated with investing directly in securities and other traditional investments.",
+     "after": "Derivatives Risk \u2014 The fund\u2019s use of derivative instruments involves risks different from, or possibly greater than, the risks associated with investing directly in securities and other traditional investments.",
+     "position": 11787
+    },
+    {
+     "change": "revised",
+     "before": "The fund\u2019s use of derivatives could reduce the fund\u2019s performance, increase its volatility and cause the fund to lose more than the initial amount invested.",
+     "after": "The fund\u2019s use of derivatives could reduce the fund\u2019s performance, increase the fund\u2019s volatility, and could cause the fund to lose more than the initial amount invested.",
+     "position": 11998
+    },
+    {
+     "change": "revised",
+     "before": "Liquidity Risk. The fund may be unable to sell certain securities, such as illiquid securities, readily at a favorable time or price, or the fund may have to sell them at a loss.",
+     "after": "Liquidity Risk \u2014 The fund may be unable to sell certain securities, such as illiquid securities, readily at a favorable time or price, or the fund may have to sell them at a loss.",
+     "position": 12352
+    },
+    {
+     "change": "added",
+     "before": null,
+     "after": "Securities Lending Risk \u2014 Securities lending involves the risk of loss of rights in, or delay in recovery of, the loaned securities if the borrower fails to return the security loaned or becomes insolvent.",
+     "position": 12532
+    },
+    {
+     "change": "revised",
+     "before": "Concentration Risk. To the extent that the fund\u2019s or the index\u2019s portfolio is concentrated in the securities of issuers in a particular market, industry, group of industries, sector, country or asset class, the fund may be adversely affected by the performance of those securities, may be subject to increased price volatility and may be more vulnerable to adverse economic, market, political or regulatory occurrences affecting that market, industry, group of industries, sector, country or asset class.",
+     "after": "Concentration Risk \u2014 To the extent that the fund\u2019s or the index\u2019s portfolio is concentrated in the securities of issuers in a particular market, industry, group of industries, sector,country or asset class, the fund may be adversely affected by the performance of those securities, may be subject to increased price volatility and may be more vulnerable to adverse economic, market, political or regulatory occurrences affecting that market, industry, group of industries, sector,country or asset class.",
+     "position": 12738
+    },
+    {
+     "change": "removed",
+     "before": "Securities Lending Risk. Securities lending involves the risk of loss of rights in, or delay in recovery of, the loaned securities if the borrower fails to return the security loaned or becomes insolvent.",
+     "after": null,
+     "position": 12761
+    },
+    {
+     "change": "revised",
+     "before": "Market Trading Risk. Although fund shares are listed on national securities exchanges, there can be no assurance that an active trading market for fund shares will develop or be maintained.",
+     "after": "Market Trading Risk \u2014 Although fund shares are listed on national securities exchanges, there can be no assurance that an active trading market for fund shares will develop or be maintained.",
+     "position": 13242
+    },
+    {
+     "change": "revised",
+     "before": "Fund shares may be bought and sold in the secondary market at market prices.",
+     "after": "Shares of the Fund May Trade at Prices Other Than NAV \u2014 Fund shares may be bought and sold in the secondary market at market prices.",
+     "position": 13532
+    },
+    {
+     "change": "removed",
+     "before": "Shares of the Fund May Trade at Prices Other Than NAV.",
+     "after": null,
+     "position": 13760
+    },
+    {
+     "change": "revised",
+     "before": "Performance\n\u200b\nThe bar chart below shows how the fund\u2019s investment results have varied from year to year, and the following table shows how the fund\u2019s average annual total returns for various periods compared to that of one or more indices.",
+     "after": "Performance\nThe bar chart below shows how the fund\u2019s investment results have varied from year to year, and the following table shows how the fund\u2019s average annual total returns for various periods compared to that of one or more indices.",
+     "position": 14531
+    },
+    {
+     "change": "added",
+     "before": null,
+     "after": "Best Quarter: 16.96% Q4 2020 Worst Quarter: (23.12%) Q1 2020 Year-to-date performance (before taxes) as of 9/30/26: 15.06%",
+     "position": 15398
+    },
+    {
+     "change": "added",
+     "before": null,
+     "after": "Average Annual Total Returns as of 12/31/25 1 Year 5 Years 10 Years Before taxes 34.47% 9.30% 8.78% After taxes on distributions 33.35% 8.58% 8.15% After taxes on distributions and sale of shares 21.12% 7.28% 7.10% Comparative Indices (reflects no deduction for fees, expenses, or taxes) MSCI EAFE Index (Net) (1) 31.22% 8.92% 8.18% FTSE Developed ex US Index (Net) (1) 34.22% 9.13% 8.63% (1) The net version of the index reflects reinvested dividends net of withholding taxes, but reflects no deductions for expenses or other taxes.",
+     "position": 15521
+    },
+    {
+     "change": "removed",
+     "before": "\u200b\nBest Quarter: 16.96% Q4 2020",
+     "after": null,
+     "position": 15628
+    },
+    {
+     "change": "removed",
+     "before": "Worst Quarter: (23.12%) Q1 2020",
+     "after": null,
+     "position": 15659
+    },
+    {
+     "change": "removed",
+     "before": "Year-to-date performance (before taxes) as of 9/30/25: 26.55%",
+     "after": null,
+     "position": 15691
+    },
+    {
+     "change": "removed",
+     "before": "Average Annual Total Returns as of 12/31/24 \u200b \u200b \u200b \u200b 1 Year \u200b \u200b 5 Years \u200b \u200b 10 Years \u200b Before taxes \u200b \u200b \u200b \u200b 3.46% \u200b \u200b \u200b \u200b \u200b 4.97% \u200b \u200b \u200b \u200b \u200b 5.35% \u200b \u200b After taxes on distributions \u200b \u200b \u200b \u200b 2.78% \u200b \u200b \u200b \u200b \u200b 4.36% \u200b \u200b \u200b \u200b \u200b 4.78% \u200b \u200b After taxes on distributions and sale of shares \u200b \u200b \u200b \u200b 2.70% \u200b \u200b \u200b \u200b \u200b 3.93% \u200b \u200b \u200b \u200b \u200b 4.28% \u200b \u200b Comparative Indices (reflects no deduction for expenses or taxes) \u200b \u200b \u200b \u200b \u200b \u200b \u200b \u200b \u200b \u200b \u200b \u200b \u200b \u200b \u200b \u200b \u200b \u200b \u200b MSCI EAFE Index (Net) (1) \u200b \u200b \u200b \u200b 3.82% \u200b \u200b \u200b \u200b \u200b 4.73% \u200b \u200b \u200b \u200b \u200b 5.20% \u200b \u200b FTSE Developed ex US Index (Net) (1) \u200b \u200b \u200b \u200b 3.29% \u200b \u200b \u200b \u200b \u200b 4.82% \u200b \u200b \u200b \u200b \u200b 5.23% \u200b \u200b",
+     "after": null,
+     "position": 15753
+    },
+    {
+     "change": "revised",
+     "before": "\u200b\nThe after-tax figures reflect the highest individual federal income tax rates in effect during the period and do not reflect the impact of state and local taxes.",
+     "after": "The after-tax figures reflect the highest individual federal income tax rates in effect during the period and do not reflect the impact of state and local taxes.",
+     "position": 16055
+    },
+    {
+     "change": "added",
+     "before": null,
+     "after": "In addition, after-tax returns are not relevant if you hold your fund shares through a tax-deferred",
+     "position": 16288
+    },
+    {
+     "change": "removed",
+     "before": "\u200b\n(1)\nThe net version of the index reflects reinvested dividends net of withholding taxes, but reflects no deductions for expenses or other taxes. \u200b",
+     "after": null,
+     "position": 16346
+    },
+    {
+     "change": "revised",
+     "before": "\u200b\nSchwab International Equity ETF | Summary Prospectus 3 \u200b",
+     "after": "Schwab International Equity ETF | Summary Prospectus 3",
+     "position": 16388
+    },
+    {
+     "change": "revised",
+     "before": "In addition, after-tax returns are not relevant if you hold your fund shares through a tax-deferred arrangement, such as a 401(k) plan, an individual retirement account (IRA) or other tax-advantaged account.",
+     "after": "arrangement, such as a 401(k) plan, an individual retirement account (IRA) or other tax-advantaged account.",
+     "position": 16443
+    },
+    {
+     "change": "revised",
+     "before": "Investment Adviser\n\u200b\nCharles Schwab Investment Management, Inc., dba Schwab Asset Management \u00ae",
+     "after": "Investment Adviser\nCharles Schwab Investment Management, Inc., dba Schwab Asset Management \u00ae",
+     "position": 16551
+    },
+    {
+     "change": "revised",
+     "before": "\u200b\nPortfolio Managers\n\u200b\nChristopher Bliss, CFA, Managing Director and Head of Equity Index Strategies, is responsible for the day-to-day co-management of the fund.",
+     "after": "Portfolio Managers\nChristopher Bliss, CFA, Managing Director and Head of Equity Index Strategies, is responsible for the day-to-day co-management of the fund.",
+     "position": 16644
+    },
+    {
+     "change": "removed",
+     "before": "He has managed the fund since 2017.",
+     "after": null,
+     "position": 17255
+    },
+    {
+     "change": "revised",
+     "before": "\u200b\nThe fund issues and redeems shares at its NAV only in large blocks of shares (Creation Units).",
+     "after": "The fund issues and redeems shares at its NAV only in large blocks of shares (Creation Units).",
+     "position": 17285
+    },
+    {
+     "change": "revised",
+     "before": "Tax Information\n\u200b\nDividends and capital gains distributions received from the fund will generally be taxable as ordinary income or capital gains, unless you are investing through an IRA, 401(k) or other tax-advantaged account (in which case you may be taxed later, upon withdrawal of your investment from such account).",
+     "after": "Tax Information\nDividends and capital gains distributions received from the fund will generally be taxable as ordinary income or capital gains, unless you are investing through an IRA, 401(k) or other tax-advantaged account (in which case you may be taxed later, upon withdrawal of your investment from such account).",
+     "position": 18347
+    },
+    {
+     "change": "revised",
+     "before": "\u200b\nIf you purchase shares of the fund through a broker-dealer or other financial intermediary (such as a bank), the adviser and its related companies may pay the intermediary for the sale of fund shares and related services.",
+     "after": "If you purchase shares of the fund through a broker-dealer or other financial intermediary (such as a bank), the adviser and its related companies may pay the intermediary for the sale of fund shares and related services.",
+     "position": 18702
+    }
+   ]
+  }
+ ]
+}

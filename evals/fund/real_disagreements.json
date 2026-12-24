@@ -1,0 +1,767 @@
+{
+ "version": 1,
+ "source": "SEC EDGAR, run of 2026-12-23",
+ "note": "Material findings that only one of two models reported, with the fund analyst's verdicts from 2026-12-23. Risk wording is out of scope, so risk_text items are not scored.",
+ "items": [
+  {
+   "found_by": "gpt-6-luna",
+   "tickers": [
+    "BND"
+   ],
+   "category": "other",
+   "description": "The principal-risks section adds a distinct risk disclosure for investing in bond markets.",
+   "old_value": null,
+   "new_value": "Investing in Bond Markets is expressly identified as a principal risk, including discussion of interest-rate movements and potential bond-market volatility and illiquidity.",
+   "effective_date": null,
+   "evidence_quote": "\u2022 Investing in Bond Markets . The Fund may be impacted by the general condition of the bond markets and by factors that affect bonds and bond issuers.",
+   "form": "497K",
+   "filed": "2026-04-28",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/794105/000079410526000124/f44834d1.htm",
+   "accession": "0000794105-26-000124",
+   "id": "R01",
+   "verdict": "leave_out",
+   "risk_text": true
+  },
+  {
+   "found_by": "claude-haiku-5-5",
+   "tickers": [
+    "DODGX"
+   ],
+   "category": "share_class",
+   "description": "The Available Share Classes section was removed, including the Class X eligibility limits to defined contribution plans and the discretion to convert ineligible Class X investments to Class I.",
+   "old_value": "Class X shares are available only to certain defined contribution employee retirement benefit plans",
+   "new_value": null,
+   "effective_date": null,
+   "evidence_quote": "Class X shares are available only to certain defined contribution employee retirement benefit plans",
+   "form": "497K",
+   "filed": "2026-05-01",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/29440/000119312526197960/d42954d497k.htm",
+   "accession": "0001193125-26-197960",
+   "id": "R02",
+   "verdict": "leave_out",
+   "risk_text": false
+  },
+  {
+   "found_by": "claude-haiku-5-5",
+   "tickers": [
+    "FCNTX"
+   ],
+   "category": "fees_expenses",
+   "description": "Class K section adds language allowing trust liabilities and expenses to be allocated to a particular class, and general trust expenses may now be allocated among funds or classes. The earlier wording allocated expenses only to funds.",
+   "old_value": "The underlying assets of each fund in the trust shall be charged with the liabilities and expenses attributable to such fund. Any general expenses of the trust shall be allocated between or among any one or more of the funds.",
+   "new_value": "The underlying assets of each fund in the trust shall be charged with the liabilities and expenses attributable to such fund, except that liabilities and expenses may be allocated to a particular class. Any general expenses of the trust shall be allocated between or among any one or more of the funds or classes.",
+   "effective_date": null,
+   "evidence_quote": "except that liabilities and expenses may be allocated to a particular class. Any general expenses of the trust shall be allocated between or among any one or more of the funds or classes.",
+   "form": "497",
+   "filed": "2026-09-29",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/24238/000002423826000070/filing13557.htm",
+   "accession": "0000024238-26-000070",
+   "id": "R03",
+   "verdict": "leave_out",
+   "risk_text": false
+  },
+  {
+   "found_by": "gpt-6-luna",
+   "tickers": [
+    "HYG"
+   ],
+   "category": "benchmark",
+   "description": "The index from which eligible bonds are selected is identified as the iBoxx USD Corporate Bond Index rather than the Markit iBoxx USD Corporate Bond Index.",
+   "old_value": "Markit iBoxx USD Corporate Bond Index",
+   "new_value": "iBoxx USD Corporate Bond Index",
+   "effective_date": null,
+   "evidence_quote": "Bonds in the Underlying Index are selected from the universe of eligible bonds in the iBoxx USD Corporate Bond Index using defined rules.",
+   "form": "497K",
+   "filed": "2026-06-29",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1100663/000119312526287950/d128451d497k.htm",
+   "accession": "0001193125-26-287950",
+   "id": "R04",
+   "verdict": "leave_out",
+   "risk_text": false
+  },
+  {
+   "found_by": "claude-haiku-5-5",
+   "tickers": [
+    "ICLN"
+   ],
+   "category": "portfolio_manager",
+   "description": "The portfolio manager table now shows each manager's title as Managing Director. The earlier text gave only start years, so the titles are new to this filing. Manager tenure dates are unchanged.",
+   "old_value": "Ms. Hsui, Mr. Waldron, Mr. Sietsema and Mr. White have been Portfolio Managers of the Fund since 2012, 2025, 2025 and 2025, respectively.",
+   "new_value": "Jennifer Hsui 2012 Managing Director",
+   "effective_date": null,
+   "evidence_quote": "Jennifer Hsui 2012 Managing Director",
+   "form": "497K",
+   "filed": "2026-08-31",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1100663/000119312526375955/d156775d497k.htm",
+   "accession": "0001193125-26-375955",
+   "id": "R05",
+   "verdict": "leave_out",
+   "risk_text": false
+  },
+  {
+   "found_by": "claude-haiku-5-5",
+   "tickers": [
+    "IVV"
+   ],
+   "category": "investment_strategy",
+   "description": "The earlier cap that let the Fund invest up to 20% of its assets in futures, options, swaps, cash and cash equivalents was removed. It is replaced by a Rule 35d-1 80% policy that is measured against net assets plus borrowings.",
+   "old_value": "may invest up to 20% of its assets in certain futures, options and swap contracts, cash and cash equivalents, including shares of money market funds advised by BFA or its affiliates",
+   "new_value": "Subject to the limits described herein, the Fund may purchase and hold cash and cash equivalents, including shares of money market funds advised by BFA or its affiliates",
+   "effective_date": null,
+   "evidence_quote": "Subject to the limits described herein, the Fund may purchase and hold cash and cash equivalents, including shares of money market funds advised by BFA or its affiliates, and may also purchase and hold instruments not included in the Underlying Index",
+   "form": "497K",
+   "filed": "2026-07-31",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1100663/000119312526327930/d113852d497k.htm",
+   "accession": "0001193125-26-327930",
+   "id": "R06",
+   "verdict": "worth_noting",
+   "risk_text": false
+  },
+  {
+   "found_by": "claude-haiku-5-5",
+   "tickers": [
+    "IVV"
+   ],
+   "category": "portfolio_manager",
+   "description": "The portfolio managers are now listed in a table with each one's start year and title with the investment adviser, all shown as Managing Director. The earlier text gave start years only. The same four managers are named.",
+   "old_value": "Mr. Waldron, Mr. Sietsema and Mr. White have been Portfolio Managers of the Fund since 2025.",
+   "new_value": "Peter Sietsema 2025 Managing Director; Matt Waldron 2025 Managing Director; Steven White 2025 Managing Director",
+   "effective_date": null,
+   "evidence_quote": "Portfolio Manager Portfolio Manager of the Fund Since Title with Investment Adviser Jennifer Hsui 2012 Managing Director Peter Sietsema 2025 Managing Director Matt Waldron 2025 Managing Director Steven White 2025 Managing Director",
+   "form": "497K",
+   "filed": "2026-07-31",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1100663/000119312526327930/d113852d497k.htm",
+   "accession": "0001193125-26-327930",
+   "id": "R07",
+   "verdict": "leave_out",
+   "risk_text": false
+  },
+  {
+   "found_by": "gpt-6-luna",
+   "tickers": [
+    "IVV"
+   ],
+   "category": "investment_strategy",
+   "description": "The description of representative sampling now covers securities or other instruments, rather than securities alone, and says the Fund may use derivatives to gain or reduce exposure to index components or related market risk factors.",
+   "old_value": "Representative sampling involved a representative sample of securities; the strategy text did not expressly describe using derivatives to gain or reduce exposure.",
+   "new_value": "Representative sampling may use securities or other instruments, and derivatives may be used to gain or reduce specified exposures.",
+   "effective_date": null,
+   "evidence_quote": "The Fund may use derivatives to gain or reduce exposure to the components of the Underlying Index or exposure to one or more market risk factors associated with such components.",
+   "form": "497K",
+   "filed": "2026-07-31",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1100663/000119312526327930/d113852d497k.htm",
+   "accession": "0001193125-26-327930",
+   "id": "R08",
+   "verdict": "material",
+   "risk_text": false
+  },
+  {
+   "found_by": "claude-haiku-5-5",
+   "tickers": [
+    "PONAX"
+   ],
+   "category": "fees_expenses",
+   "description": "Wells Fargo Advisors sales charge waiver and discount disclosure in Appendix B is deleted in its entirety and replaced with new rules for this fund's Class A shares sold through Wells Fargo Advisors.",
+   "old_value": null,
+   "new_value": "Replacement Wells Fargo Advisors breakpoint, waiver and aggregation rules apply to Class A purchases through Wells Fargo Advisors, effective immediately and April 1, 2026.",
+   "effective_date": null,
+   "evidence_quote": "is deleted in its entirety and replaced with the following",
+   "form": "497",
+   "filed": "2026-04-01",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/810893/000119312526136995/d328054d497.htm",
+   "accession": "0001193125-26-136995",
+   "id": "R14",
+   "verdict": "leave_out",
+   "risk_text": false
+  },
+  {
+   "found_by": "gpt-6-luna",
+   "tickers": [
+    "PONAX"
+   ],
+   "category": "fees_expenses",
+   "description": "Adds a Class A CDSC waiver for sales initiated by Baird to pay Baird fees.",
+   "old_value": null,
+   "new_value": "CDSC waiver for sales to pay Baird fees only when Baird initiates the transaction.",
+   "effective_date": "2026-01-01",
+   "evidence_quote": "Shares sold to pay Baird fees but only if the transaction is initiated by Baird",
+   "form": "497",
+   "filed": "2026-01-23",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/810893/000119312526020848/d35855d497.htm",
+   "accession": "0001193125-26-020848",
+   "id": "R15",
+   "verdict": "leave_out",
+   "risk_text": false
+  },
+  {
+   "found_by": "gpt-6-luna",
+   "tickers": [
+    "PONAX"
+   ],
+   "category": "fees_expenses",
+   "description": "Adds a Class A CDSC waiver for required minimum distribution sales from IRA and retirement accounts when the shareholder reaches the applicable qualified age.",
+   "old_value": null,
+   "new_value": "CDSC waiver for qualifying required minimum distribution sales.",
+   "effective_date": "2026-01-01",
+   "evidence_quote": "Shares sold as part of a required minimum distribution for IRA and retirement accounts due to the shareholder reaching the qualified age based on applicable Internal Revenue Service regulations as described in the Fund\u2019s prospectus",
+   "form": "497",
+   "filed": "2026-01-23",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/810893/000119312526020848/d35855d497.htm",
+   "accession": "0001193125-26-020848",
+   "id": "R16",
+   "verdict": "leave_out",
+   "risk_text": false
+  },
+  {
+   "found_by": "gpt-6-luna",
+   "tickers": [
+    "PONAX"
+   ],
+   "category": "fees_expenses",
+   "description": "Adds a front-end sales charge waiver for Baird employees, registered representatives, and designated family members.",
+   "old_value": null,
+   "new_value": "Waiver for purchases by employees and registered representatives of Baird or its affiliates and their family members as designated by Baird.",
+   "effective_date": "2026-01-01",
+   "evidence_quote": "Shares purchased by employees and registered representatives of Baird or its affiliates and their family members as designated by Baird",
+   "form": "497",
+   "filed": "2026-01-23",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/810893/000119312526020848/d35855d497.htm",
+   "accession": "0001193125-26-020848",
+   "id": "R17",
+   "verdict": "leave_out",
+   "risk_text": false
+  },
+  {
+   "found_by": "gpt-6-luna",
+   "tickers": [
+    "PONAX"
+   ],
+   "category": "fees_expenses",
+   "description": "Adds a Class A contingent deferred sales charge (CDSC) waiver for shares sold due to the shareholder\u2019s death or disability.",
+   "old_value": null,
+   "new_value": "CDSC waiver for Class A shares sold due to death or disability of the shareholder.",
+   "effective_date": "2026-01-01",
+   "evidence_quote": "Shares sold due to death or disability of the shareholder",
+   "form": "497",
+   "filed": "2026-01-23",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/810893/000119312526020848/d35855d497.htm",
+   "accession": "0001193125-26-020848",
+   "id": "R18",
+   "verdict": "leave_out",
+   "risk_text": false
+  },
+  {
+   "found_by": "gpt-6-luna",
+   "tickers": [
+    "PONAX"
+   ],
+   "category": "fees_expenses",
+   "description": "Adds a Class A CDSC waiver for shares acquired through a right of reinstatement.",
+   "old_value": null,
+   "new_value": "CDSC waiver for shares acquired through a right of reinstatement.",
+   "effective_date": "2026-01-01",
+   "evidence_quote": "Shares acquired through a right of reinstatement",
+   "form": "497",
+   "filed": "2026-01-23",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/810893/000119312526020848/d35855d497.htm",
+   "accession": "0001193125-26-020848",
+   "id": "R19",
+   "verdict": "leave_out",
+   "risk_text": false
+  },
+  {
+   "found_by": "gpt-6-luna",
+   "tickers": [
+    "PONAX"
+   ],
+   "category": "fees_expenses",
+   "description": "The Wells Fargo sales-charge rules exclude First Clearing firms from their scope.",
+   "old_value": null,
+   "new_value": "First Clearing firms are not included in the Wells Fargo rules.",
+   "effective_date": "2026-04-01",
+   "evidence_quote": "Wells Fargo Clearing Services, LLC operates a First Clearing business, but these rules are not intended to include First Clearing firms.",
+   "form": "497",
+   "filed": "2026-04-01",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/810893/000119312526136995/d328054d497.htm",
+   "accession": "0001193125-26-136995",
+   "id": "R20",
+   "verdict": "leave_out",
+   "risk_text": false
+  },
+  {
+   "found_by": "claude-haiku-5-5",
+   "tickers": [
+    "PONAX"
+   ],
+   "category": "fees_expenses",
+   "description": "Other Expenses decreased from 0.04% to 0.01% for every share class, including interest expense in footnote 1 which fell from 0.04% to 0.01%. This is a class expense change.",
+   "old_value": "Other Expenses 0.04% for all classes (interest expense 0.04%)",
+   "new_value": "Other Expenses 0.01% for all classes (interest expense 0.01%)",
+   "effective_date": "2026-08-01",
+   "evidence_quote": "Other Expenses (1) 0.01% 0.01% 0.01% 0.01% 0.01% 0.01% 0.01%",
+   "form": "497K",
+   "filed": "2026-07-29",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/810893/000119312526321564/d133330d497k.htm",
+   "accession": "0001193125-26-321564",
+   "id": "R21",
+   "verdict": "worth_noting",
+   "risk_text": false
+  },
+  {
+   "found_by": "gpt-6-luna",
+   "tickers": [
+    "PONAX"
+   ],
+   "category": "fees_expenses",
+   "description": "Adds a front-end sales charge waiver for qualifying purchases within 90 days after a redemption (rights of reinstatement).",
+   "old_value": null,
+   "new_value": "Waiver for purchases within 90 days following a redemption from a Fund, subject to the stated household and prior sales-charge conditions.",
+   "effective_date": "2026-01-01",
+   "evidence_quote": "Shares purchased within 90 days following a redemption from a Fund, provided (1) the redemption and purchase occur within the purchaser\u2019s Baird household and (2) the redeemed shares were subject to a front-end or deferred sales charge (known as rights of reinstatement)",
+   "form": "497",
+   "filed": "2026-01-23",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/810893/000119312526020848/d35855d497.htm",
+   "accession": "0001193125-26-020848",
+   "id": "R22",
+   "verdict": "leave_out",
+   "risk_text": false
+  },
+  {
+   "found_by": "gpt-6-luna",
+   "tickers": [
+    "PONAX"
+   ],
+   "category": "fees_expenses",
+   "description": "Class A shares bought through reinvestment of distributions from the same fund receive a front-end load waiver.",
+   "old_value": null,
+   "new_value": "The front-end load is waived for shares purchased through reinvestment of dividends and capital gains distributions when purchasing shares of the same fund.",
+   "effective_date": "2026-04-01",
+   "evidence_quote": "Shares purchased through reinvestment of dividends and capital gains distributions when purchasing shares of the same fund.",
+   "form": "497",
+   "filed": "2026-04-01",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/810893/000119312526136995/d328054d497.htm",
+   "accession": "0001193125-26-136995",
+   "id": "R23",
+   "verdict": "leave_out",
+   "risk_text": false
+  },
+  {
+   "found_by": "gpt-6-luna",
+   "tickers": [
+    "PONAX"
+   ],
+   "category": "fees_expenses",
+   "description": "Adds a Class A CDSC waiver for shares sold as part of a systematic withdrawal plan described in the Prospectus.",
+   "old_value": null,
+   "new_value": "CDSC waiver for qualifying systematic withdrawal plan sales.",
+   "effective_date": "2026-01-01",
+   "evidence_quote": "Shares sold as part of a systematic withdrawal plan as described in the Fund\u2019s Prospectus",
+   "form": "497",
+   "filed": "2026-01-23",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/810893/000119312526020848/d35855d497.htm",
+   "accession": "0001193125-26-020848",
+   "id": "R24",
+   "verdict": "leave_out",
+   "risk_text": false
+  },
+  {
+   "found_by": "gpt-6-luna",
+   "tickers": [
+    "PONAX"
+   ],
+   "category": "fees_expenses",
+   "description": "Adds a Class A CDSC waiver for shares sold to return excess IRA contributions.",
+   "old_value": null,
+   "new_value": "CDSC waiver for shares sold due to returns of excess contributions from an IRA account.",
+   "effective_date": "2026-01-01",
+   "evidence_quote": "Shares bought due to returns of excess contributions from an IRA Account",
+   "form": "497",
+   "filed": "2026-01-23",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/810893/000119312526020848/d35855d497.htm",
+   "accession": "0001193125-26-020848",
+   "id": "R25",
+   "verdict": "leave_out",
+   "risk_text": false
+  },
+  {
+   "found_by": "gpt-6-luna",
+   "tickers": [
+    "QQQM"
+   ],
+   "category": "benchmark",
+   "description": "The methodology describes circumstances for removing securities outside a scheduled rebalance, including ineligibility-causing fundamental alterations or action needed to maintain index integrity.",
+   "old_value": null,
+   "new_value": "Off-schedule removals may occur for a fundamental alteration that would make a security ineligible or when needed to maintain index integrity",
+   "effective_date": "2026-05-01",
+   "evidence_quote": "In addition, securities may be removed from the Underlying Index outside of a scheduled rebalance in certain situations, including, for example, if the Index Provider determines that a security has or will undergo a fundamental alteration that would make it ineligible for inclusion in the Underlying Index, or if it is determined to be necessary to maintain the integrity of the Underlying Index.",
+   "form": "497K",
+   "filed": "2026-04-30",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1378872/000110465926052977/tm2612890d3_497k.htm",
+   "accession": "0001104659-26-052977",
+   "id": "R26",
+   "verdict": "material",
+   "risk_text": false
+  },
+  {
+   "found_by": "claude-haiku-5-5",
+   "tickers": [
+    "SCHB"
+   ],
+   "category": "investment_strategy",
+   "description": "SAI fundamental investment limitation on diversification revised to permit the Broad Market ETF to become non-diversified with respect to issuers to the extent necessary to approximate its index, as permitted by law or regulatory relief.",
+   "old_value": "Purchase securities of an issuer, except as consistent with the maintenance of its status as an open-end diversified company under the 1940 Act",
+   "new_value": "Purchase securities of an issuer, except as consistent with the maintenance of its status as an open-end diversified company under the 1940 Act, except that the Schwab U.S. Broad Market ETF may become non-diversified to the extent necessary to approximate the composition of the index it seeks to track",
+   "effective_date": "2027-01-15",
+   "evidence_quote": "However, the Schwab U.S. Broad Market ETF, the Schwab U.S. Large-Cap ETF, the Schwab U.S. Large-Cap Growth ETF, and the Schwab U.S. Large Cap Value ETF may become \u201cnon-diversified,\u201d as defined under the 1940 Act, with respect to investments in an issuer or several issuers to the extent necessary to approximate the composition of the index each fund seeks to track to the extent permitted by law or regulatory relief.",
+   "form": "497",
+   "filed": "2026-12-21",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1454889/000088454626000535/c497.htm",
+   "accession": "0000884546-26-000535",
+   "id": "R27",
+   "verdict": "leave_out",
+   "risk_text": false
+  },
+  {
+   "found_by": "gpt-6-luna",
+   "tickers": [
+    "VOO"
+   ],
+   "category": "other",
+   "description": "States that a fund reserves the right to bar purchases by an intermediary or certain of its clients.",
+   "old_value": null,
+   "new_value": "A fund may prohibit purchases of its shares by any intermediary or certain clients of the intermediary.",
+   "effective_date": "2026-05-20",
+   "evidence_quote": "Each fund reserves the right to prohibit the purchase of its shares by any intermediary or by certain clients of the intermediary.",
+   "form": "497",
+   "filed": "2026-05-20",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/36405/000089119026000154/f45282d1.htm",
+   "accession": "0000891190-26-000154",
+   "id": "R28",
+   "verdict": "leave_out",
+   "risk_text": false
+  },
+  {
+   "found_by": "gpt-6-luna",
+   "tickers": [
+    "VOO"
+   ],
+   "category": "other",
+   "description": "Encourages investors using intermediaries to review those intermediaries\u2019 frequent-trading requirements, which may differ from Vanguard\u2019s policy.",
+   "old_value": null,
+   "new_value": "Investors through intermediaries are encouraged to understand the intermediary\u2019s frequent-trading requirements, which may differ from Vanguard\u2019s policy.",
+   "effective_date": "2026-05-20",
+   "evidence_quote": "Clients investing in Vanguard funds through an intermediary are encouraged to read and understand the intermediary\u2019s frequent trading policy requirements as they may differ from Vanguard\u2019s Frequent Trading Policy.",
+   "form": "497",
+   "filed": "2026-05-20",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/36405/000089119026000154/f45282d1.htm",
+   "accession": "0000891190-26-000154",
+   "id": "R29",
+   "verdict": "leave_out",
+   "risk_text": false
+  },
+  {
+   "found_by": "gpt-6-luna",
+   "tickers": [
+    "VOO"
+   ],
+   "category": "other",
+   "description": "Describes Vanguard\u2019s oversight of omnibus-account trading activity as an effort to identify potentially disruptive transactions.",
+   "old_value": null,
+   "new_value": "Vanguard generally conducts oversight at the omnibus-account level to identify potentially disruptive transactions.",
+   "effective_date": "2026-05-20",
+   "evidence_quote": "Vanguard generally conducts oversight of trading activity at the omnibus account level in an effort to identify potentially disruptive transactions.",
+   "form": "497",
+   "filed": "2026-05-20",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/36405/000089119026000154/f45282d1.htm",
+   "accession": "0000891190-26-000154",
+   "id": "R30",
+   "verdict": "leave_out",
+   "risk_text": false
+  },
+  {
+   "found_by": "gpt-6-luna",
+   "tickers": [
+    "VOO"
+   ],
+   "category": "other",
+   "description": "Adds a disclosure that Vanguard may not request omnibus-account data frequently enough to effectively detect or deter excessive trading.",
+   "old_value": null,
+   "new_value": "No assurance is given that Vanguard will request data frequently enough to effectively detect or deter excessive trading in omnibus accounts.",
+   "effective_date": "2026-05-20",
+   "evidence_quote": "There is no assurance that Vanguard will request data frequently enough to effectively detect or deter excessive trading in omnibus accounts.",
+   "form": "497",
+   "filed": "2026-05-20",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/36405/000089119026000154/f45282d1.htm",
+   "accession": "0000891190-26-000154",
+   "id": "R31",
+   "verdict": "leave_out",
+   "risk_text": false
+  },
+  {
+   "found_by": "claude-haiku-5-5",
+   "tickers": [
+    "VOO"
+   ],
+   "category": "investment_strategy",
+   "description": "The Fund may become nondiversified solely as a result of tracking an index, and the sentence citing index rebalance or market movement as the cause was reworded to describe events leading to this.",
+   "old_value": "The Fund may become nondiversified, as defined under the Investment Company Act of 1940, solely as a result of an index rebalance or market movement.",
+   "new_value": "The Fund may become nondiversified, as defined under the Investment Company Act of 1940, solely as a result of tracking an index.",
+   "effective_date": null,
+   "evidence_quote": "The Fund may become nondiversified, as defined under the Investment Company Act of 1940, solely as a result of tracking an index.",
+   "form": "497K",
+   "filed": "2026-04-28",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/36405/000003640526000183/f44783d1.htm",
+   "accession": "0000036405-26-000183",
+   "id": "R32",
+   "verdict": "leave_out",
+   "risk_text": false
+  },
+  {
+   "found_by": "gpt-6-luna",
+   "tickers": [
+    "VWELX"
+   ],
+   "category": "other",
+   "description": "The committee is expressly given authority to recommend removal of any trustee.",
+   "old_value": null,
+   "new_value": "Authority to recommend the removal of any trustee",
+   "effective_date": null,
+   "evidence_quote": "Nominating and Governance Committee: This committee nominates candidates for election to the board of trustees of each fund and has the authority to recommend the removal of any trustee.",
+   "form": "497",
+   "filed": "2026-06-30",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/105563/000089119026000239/f45593d1.htm",
+   "accession": "0000891190-26-000239",
+   "id": "R33",
+   "verdict": "leave_out",
+   "risk_text": false
+  },
+  {
+   "found_by": "gpt-6-luna",
+   "tickers": [
+    "VWELX"
+   ],
+   "category": "other",
+   "description": "The principal-risk disclosure newly addresses market-capitalization-related differences in volatility, performance, and company behavior.",
+   "old_value": null,
+   "new_value": "A market-capitalization risk disclosure covering small-, mid-, and large-cap stocks and differences in their risk and performance.",
+   "effective_date": null,
+   "evidence_quote": "\u2022 Market Capitalization (Market Cap). Companies are generally classified into three types of market cap depending on their size: small-, mid-, and",
+   "form": "497K",
+   "filed": "2026-03-27",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/105563/000010556326000104/f44458d1.htm",
+   "accession": "0000105563-26-000104",
+   "id": "R34",
+   "verdict": "leave_out",
+   "risk_text": true
+  },
+  {
+   "found_by": "claude-haiku-5-5",
+   "tickers": [
+    "VWELX"
+   ],
+   "category": "adviser",
+   "description": "Vanguard's portfolio management and proxy voting administration reorganized into two new wholly owned subsidiaries, VCM and VPM. The filing lists Impacted Funds and does not name Vanguard Wellington Fund, so it is unclear whether this fund is affected. Confirm with the fund's prospectus or SAI.",
+   "old_value": null,
+   "new_value": "Portfolio management and proxy voting moved to Vanguard Capital Management, LLC (VCM) and Vanguard Portfolio Management, LLC (VPM); fund not listed among Impacted Funds",
+   "effective_date": "2026-01-12",
+   "evidence_quote": "portfolio management and proxy voting administration services have reorganized into separate teams within two newly established wholly owned subsidiaries, Vanguard Capital Management, LLC (VCM) and Vanguard Portfolio Management, LLC (VPM)",
+   "form": "497",
+   "filed": "2026-01-12",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/105563/000119312526009903/f43758d1.htm",
+   "accession": "0001193125-26-009903",
+   "id": "R35",
+   "verdict": "leave_out",
+   "risk_text": false
+  },
+  {
+   "found_by": "gpt-6-luna",
+   "tickers": [
+    "VWELX"
+   ],
+   "category": "other",
+   "description": "The minimum amounts are unchanged, but the later text describes them as required to open an account generally and no longer says they are required to maintain the account.",
+   "old_value": "The minimum investment amount required to open and maintain a Fund account for Investor Shares or Admiral Shares is $3,000 or $50,000, respectively.",
+   "new_value": "The minimum investment amount required to open a Fund account for Investor Shares or Admiral Shares is generally $3,000 or $50,000, respectively.",
+   "effective_date": null,
+   "evidence_quote": "The minimum investment amount required to open a Fund account for Investor Shares or Admiral Shares is generally $3,000 or $50,000, respectively.",
+   "form": "497K",
+   "filed": "2026-03-27",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/105563/000010556326000104/f44458d1.htm",
+   "accession": "0000105563-26-000104",
+   "id": "R36",
+   "verdict": "worth_noting",
+   "risk_text": false
+  },
+  {
+   "found_by": "gpt-6-luna",
+   "tickers": [
+    "VWELX"
+   ],
+   "category": "other",
+   "description": "The prior statement that credit risk should be low because the Fund invests in only a portion of its assets in mostly high-quality bonds is no longer included; the new disclosure describes credit risk generally across debt securities.",
+   "old_value": "Credit risk should be low for the Fund because it invests only a portion of its assets in bonds, most of which are considered to be of high quality.",
+   "new_value": "A general credit-risk description distinguishing higher- from lower-credit-quality debt securities.",
+   "effective_date": null,
+   "evidence_quote": "While all debt securities are subject to credit risk to some extent, those with higher credit quality ratings generally pose less credit risk than those with lower credit quality ratings.",
+   "form": "497K",
+   "filed": "2026-03-27",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/105563/000010556326000104/f44458d1.htm",
+   "accession": "0000105563-26-000104",
+   "id": "R37",
+   "verdict": "material",
+   "risk_text": true
+  },
+  {
+   "found_by": "claude-haiku-5-5",
+   "tickers": [
+    "VWELX"
+   ],
+   "category": "portfolio_manager",
+   "description": "For Impacted Funds, portfolio manager titles that reference Vanguard are changed to VPM. Titles referencing 'Principal of Vanguard' remain unchanged.",
+   "old_value": "Portfolio manager titles referencing Vanguard",
+   "new_value": "Portfolio manager titles referencing VPM",
+   "effective_date": null,
+   "evidence_quote": "All other references to \u201cVanguard\u201d within a portfolio manager\u2019s title are hereby deleted and replaced with \u201cVPM.\u201d",
+   "form": "497",
+   "filed": "2026-01-12",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/105563/000119312526009900/f43755d1.htm",
+   "accession": "0001193125-26-009900",
+   "id": "R38",
+   "verdict": "leave_out",
+   "risk_text": false
+  },
+  {
+   "found_by": "claude-haiku-5-5",
+   "tickers": [
+    "VWELX"
+   ],
+   "category": "adviser",
+   "description": "For funds with multiple advisors, Vanguard through VPM administers a small portion of fund assets to facilitate cash flows to and from the fund's advisors.",
+   "old_value": null,
+   "new_value": "Vanguard, through VPM, administers a small portion of the Fund's assets to facilitate cash flows to and from the Fund's advisors",
+   "effective_date": null,
+   "evidence_quote": "Vanguard, through its wholly owned subsidiary VPM, administers a small portion of the Fund\u2019s assets to facilitate cash flows to and from the Fund\u2019s advisors.",
+   "form": "497",
+   "filed": "2026-01-12",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/105563/000119312526009900/f43755d1.htm",
+   "accession": "0001193125-26-009900",
+   "id": "R39",
+   "verdict": "leave_out",
+   "risk_text": false
+  },
+  {
+   "found_by": "gpt-6-luna",
+   "tickers": [
+    "VWELX"
+   ],
+   "category": "other",
+   "description": "Prepayment risk is now separately disclosed and expressly covers mortgage-backed, asset-backed, and similar debt securities, beyond the earlier mortgage-backed-security reference within Call Risk.",
+   "old_value": "For mortgage-backed securities, this risk is known as prepayment risk.",
+   "new_value": "A separate Prepayment Risk disclosure covering mortgage-backed, asset-backed, and similar debt securities.",
+   "effective_date": null,
+   "evidence_quote": "\u2022 Prepayment Risk . Certain bonds are subject to risks associated with prepayment. Prepayment risk for callable bonds is described under Call Risk . With respect to mortgage-backed, asset-backed, and similar debt securities, prepayment typically refers to borrowers repaying their debt early (e.g., before the maturity date).",
+   "form": "497K",
+   "filed": "2026-03-27",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/105563/000010556326000104/f44458d1.htm",
+   "accession": "0000105563-26-000104",
+   "id": "R40",
+   "verdict": "leave_out",
+   "risk_text": true
+  },
+  {
+   "found_by": "gpt-6-luna",
+   "tickers": [
+    "VWELX"
+   ],
+   "category": "other",
+   "description": "The bond-market risk disclosure now specifically notes that rates below zero and changing market conditions can create heightened bond-market volatility and potential illiquidity.",
+   "old_value": null,
+   "new_value": "Expanded bond-market risk disclosure including rates below zero, heightened volatility, and potential illiquidity.",
+   "effective_date": null,
+   "evidence_quote": "Changing interest rates, including, but not limited to, rates that fall below zero, could have unpredictable effects on the overall market and may expose the bond markets in particular to heightened volatility and potential illiquidity.",
+   "form": "497K",
+   "filed": "2026-03-27",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/105563/000010556326000104/f44458d1.htm",
+   "accession": "0000105563-26-000104",
+   "id": "R41",
+   "verdict": "leave_out",
+   "risk_text": true
+  },
+  {
+   "found_by": "gpt-6-luna",
+   "tickers": [
+    "VWELX"
+   ],
+   "category": "other",
+   "description": "The prior description that interest-rate risk should be moderate because the Fund holds only part of its assets in bonds and generally has intermediate-term duration is no longer stated; the new disclosure emphasizes the greater sensitivity of longer-term bonds.",
+   "old_value": "Interest rate risk should be moderate for the Fund because the Fund invests only a portion of its assets in bonds and because the average duration of the Fund\u2019s bond portfolio is generally intermediate-term.",
+   "new_value": "The updated disclosure says longer-term bond prices are more sensitive to interest-rate changes than shorter-term bond prices, without the prior moderate-risk and average-duration characterization.",
+   "effective_date": null,
+   "evidence_quote": "\u2022 Interest Rate Risk . During periods of rising interest rates, bond prices overall may decline, which could result in a decline in the Fund\u2019s value. The prices of longer-term bonds are more sensitive to changes in interest rates than the prices of shorter-term bonds.",
+   "form": "497K",
+   "filed": "2026-03-27",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/105563/000010556326000104/f44458d1.htm",
+   "accession": "0000105563-26-000104",
+   "id": "R42",
+   "verdict": "material",
+   "risk_text": true
+  },
+  {
+   "found_by": "claude-haiku-5-5",
+   "tickers": [
+    "VWINX"
+   ],
+   "category": "other",
+   "description": "The minimum initial investment amounts are now described as generally $3,000 for Investor Shares and $50,000 for Admiral Shares. The amounts are unchanged, but the qualifier 'generally' was added.",
+   "old_value": "The minimum investment amount required to open and maintain a Fund account for Investor Shares or Admiral Shares is $3,000 or $50,000, respectively.",
+   "new_value": "The minimum investment amount required to open a Fund account for Investor Shares or Admiral Shares is generally $3,000 or $50,000, respectively.",
+   "effective_date": null,
+   "evidence_quote": "The minimum investment amount required to open a Fund account for Investor Shares or Admiral Shares is generally $3,000 or $50,000, respectively.",
+   "form": "497K",
+   "filed": "2026-01-28",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/105544/000119312526024979/f43809d1.htm",
+   "accession": "0001193125-26-024979",
+   "id": "R43",
+   "verdict": "leave_out",
+   "risk_text": false
+  },
+  {
+   "found_by": "claude-haiku-5-5",
+   "tickers": [
+    "VWINX"
+   ],
+   "category": "other",
+   "description": "Vanguard's portfolio management and proxy voting administration were reorganized into two new subsidiaries, VCM and VPM. The filing says this does not increase the expense ratio of the Vanguard funds or change their investment objectives or strategies. The filing does not name Vanguard Wellesley Income Fund in the Impacted Fund lists, so the fund-specific effect is unclear and worth confirming.",
+   "old_value": null,
+   "new_value": null,
+   "effective_date": "2026-01-12",
+   "evidence_quote": "effective today, The Vanguard Group, Inc.\u2019s (Vanguard) portfolio management and proxy voting administration services have reorganized into separate teams within two newly established wholly owned subsidiaries, Vanguard Capital Management, LLC (VCM) and Vanguard Portfolio Management, LLC (VPM)",
+   "form": "497",
+   "filed": "2026-01-12",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/105544/000119312526009903/f43758d1.htm",
+   "accession": "0001193125-26-009903",
+   "id": "R44",
+   "verdict": "leave_out",
+   "risk_text": false
+  },
+  {
+   "found_by": "claude-haiku-5-5",
+   "tickers": [
+    "VWINX"
+   ],
+   "category": "investment_strategy",
+   "description": "Added that the Fund's equity holdings have a value orientation rather than a growth orientation.",
+   "old_value": null,
+   "new_value": "As a result, the Fund\u2019s equity holdings have more of a value orientation than a growth orientation.",
+   "effective_date": null,
+   "evidence_quote": "As a result, the Fund\u2019s equity holdings have more of a value orientation than a growth orientation.",
+   "form": "497K",
+   "filed": "2026-01-28",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/105544/000119312526024979/f43809d1.htm",
+   "accession": "0001193125-26-024979",
+   "id": "R45",
+   "verdict": "material",
+   "risk_text": false
+  }
+ ]
+}

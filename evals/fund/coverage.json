@@ -1,0 +1,5 @@
+{
+ "note": "20 funds from the 50-fund pilot list: 11 fund families, active and index, stocks and bonds. Edit freely; tickers must exist in data/universes/fund50-2026-11-03.csv.",
+ "tickers": ["FCNTX", "FXAIX", "PONAX", "DODGX", "PRNHX", "VWINX", "VWELX", "VHYAX", "VOO", "BND",
+             "IVV", "EEM", "HYG", "ICLN", "SCHB", "SCHZ", "XLK", "ARKK", "QQQM", "CGDV"]
+}

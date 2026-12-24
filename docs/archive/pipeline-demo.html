@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SEC Filing Intelligence: pipeline demo</title><style>
+:root{--bg:#f3f5f5;--paper:#fff;--ink:#162b31;--muted:#54676c;--line:#dce3e3;--green:#066c5b;--navy:#102b32;--add:#cdebd8;--del:#f8d9d3;--warn:#fff4df;--warnink:#74500f}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1a1e;--paper:#15252a;--ink:#e6eeee;--muted:#a0b3b6;--line:#2a3f45;--green:#6fd0b4;--navy:#0a1417;--add:#1d4f3a;--del:#5e2c26;--warn:#3a2f17;--warnink:#f0cf94}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+header{background:var(--navy);color:#fff;padding:16px 20px;font-weight:700}main{max-width:1080px;margin:auto;padding:28px 20px 60px}
+h1{font-size:clamp(26px,4vw,38px);line-height:1.15;letter-spacing:-1px;margin:0 0 10px}h2{font-size:22px;margin:44px 0 6px}h3{font-size:16px;margin:0}
+.muted{color:var(--muted);font-size:13.5px}.notice{background:var(--warn);color:var(--warnink);border-radius:7px;padding:12px 16px;margin:18px 0;font-size:14px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:18px 0}.stat{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:14px 16px}.stat b{display:block;font-size:26px;line-height:1.25}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}button{font:inherit;font-size:13.5px;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:6px;padding:8px 13px;cursor:pointer}button[aria-pressed=true]{background:var(--green);color:var(--paper);border-color:var(--green)}button:focus-visible,summary:focus-visible{outline:3px solid #cc8d23;outline-offset:2px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:9px;padding:18px 20px;margin:12px 0}.tags{display:flex;gap:8px;flex-wrap:wrap;font-size:12.5px;color:var(--muted);margin:4px 0 12px}
+.figure{font-size:20px;font-weight:700;margin:6px 0 12px}.figure span{color:var(--muted);font-weight:500;font-size:14px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:12px}.quote{border:1px solid var(--line);border-radius:7px;padding:12px 14px;overflow-wrap:anywhere}.quote small{display:block;color:var(--muted);font-weight:650;margin-bottom:5px}
+ins{background:var(--add);text-decoration:none;border-radius:3px}del{background:var(--del);border-radius:3px}details{margin-top:12px}summary{cursor:pointer;color:var(--green);font-weight:600;font-size:14px}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px;background:var(--paper)}th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:16px;font-size:13px}[hidden]{display:none!important}
+</style></head><body>
+<header>SEC Filing Intelligence</header><main>
+<h1>What changed in each filing, with the evidence</h1>
+<p class="muted">Compares each new filing with the right earlier one and quotes both sides.</p>
+<div class="notice"><strong>Fictional data.</strong> These companies, funds and filings are invented. The findings were produced by the project's own scan, detection and evidence-checking code, not written by hand.</div>
+<div class="stats"><div class="stat">Filings scanned<b>5</b><span class="muted">4 companies and funds</span></div>
+<div class="stat">Findings<b>13</b><span class="muted">candidates for review</span></div>
+<div class="stat">Quotes verified<b>21/21</b><span class="muted">exact match in the filing</span></div>
+<div class="stat">Holdout recall<b>77%</b><span class="muted">precision 91%, fictional cases</span></div></div>
+<h2>Findings</h2><div class="filters" role="group" aria-label="Filter by company or fund"><button data-filter="all" aria-pressed="true">All</button><button data-filter="Copperfield Global Equity ETF" aria-pressed="false">Copperfield Global Equity ETF</button><button data-filter="Fenwick Tidal Energy" aria-pressed="false">Fenwick Tidal Energy</button><button data-filter="Harbor Ridge Income Fund" aria-pressed="false">Harbor Ridge Income Fund</button><button data-filter="Meridian Loop Systems" aria-pressed="false">Meridian Loop Systems</button></div><article class="card" data-entity="Copperfield Global Equity ETF"><h3>Copperfield Global Equity ETF: fund lifecycle</h3><div class="tags"><span>New filing</span><span>497</span><span>filed 2026-05-12</span><span>effective 2026-06-30</span><span>needs identity review</span></div><div class="two"><div class="quote"><small>After · DEMO-CGEQ-497-0512</small>The Board of Trustees approved the liquidation of the Fund, effective on or about June 30, 2026.</div></div><details><summary>Review checklist</summary><ul><li>Verify the before/after language and affected security or fund directly in the linked SEC filing.</li><li>Confirm the exact SEC fund series and share class before attributing the change.</li><li>Check the disclosure&#x27;s effective date and whether a later amendment superseded it.</li></ul></details></article><article class="card" data-entity="Fenwick Tidal Energy"><h3>Fenwick Tidal Energy: financial performance</h3><div class="tags"><span>Revised</span><span>10-Q</span><span>filed 2026-05-05</span><span>effective date not stated</span></div><div class="figure">$81 million → $96 million <span>+18.5%</span></div><div class="two"><div class="quote"><small>Before · DEMO-FTEN-10Q-Q1-2025</small>Net sales for the quarter were <del>$81</del> million across all regions.</div><div class="quote"><small>After · DEMO-FTEN-10Q-Q1-2026</small>Net sales for the quarter were <ins>$96</ins> million across all regions.</div></div><details><summary>Review checklist</summary><ul><li>Verify the before/after language and affected security or fund directly in the linked SEC filing.</li><li>Check the disclosure&#x27;s effective date and whether a later amendment superseded it.</li><li>Compare earlier related filings to determine whether this is a substantive new development.</li></ul></details></article><article class="card" data-entity="Fenwick Tidal Energy"><h3>Fenwick Tidal Energy: liquidity financing</h3><div class="tags"><span>Revised</span><span>10-Q</span><span>filed 2026-05-05</span><span>effective date not stated</span></div><div class="two"><div class="quote"><small>Before · DEMO-FTEN-10Q-Q1-2025</small>We were in compliance with <del>every</del> debt covenant at quarter <del>end.</del></div><div class="quote"><small>After · DEMO-FTEN-10Q-Q1-2026</small>We were<ins> not</ins> in compliance with <ins>one</ins> debt covenant at quarter <ins>end and obtained a waiver from our lenders.</ins></div></div><details><summary>Review checklist</summary><ul><li>Verify the before/after language and affected security or fund directly in the linked SEC filing.</li><li>Check the disclosure&#x27;s effective date and whether a later amendment superseded it.</li><li>Compare earlier related filings to determine whether this is a substantive new development.</li></ul></details></article><article class="card" data-entity="Harbor Ridge Income Fund"><h3>Harbor Ridge Income Fund: fees expenses</h3><div class="tags"><span>Revised</span><span>485BPOS</span><span>filed 2026-04-28</span><span>effective date not stated</span></div><div class="figure">0.50% → 0.65% <span>+0.15 pts</span></div><div class="two"><div class="quote"><small>Before · DEMO-HRIFX-485B-2025</small>Management Fees <del>0.50%</del> Distribution (12b-1) Fees 0.25% Other Expenses 0.10%</div><div class="quote"><small>After · DEMO-HRIFX-485B-2026</small>Management Fees <ins>0.65%</ins> Distribution (12b-1) Fees 0.25% Other Expenses 0.10%</div></div><details><summary>Review checklist</summary><ul><li>Verify the before/after language and affected security or fund directly in the linked SEC filing.</li><li>Confirm the exact SEC fund series and share class before attributing the change.</li><li>Check the disclosure&#x27;s effective date and whether a later amendment superseded it.</li></ul></details></article><article class="card" data-entity="Harbor Ridge Income Fund"><h3>Harbor Ridge Income Fund: portfolio manager</h3><div class="tags"><span>Revised</span><span>485BPOS</span><span>filed 2026-04-28</span><span>effective date not stated</span></div><div class="two"><div class="quote"><small>Before · DEMO-HRIFX-485B-2025</small><del>Alice</del> <del>Smith</del> is the portfolio manager primarily responsible for day-to-day management of the Fund.</div><div class="quote"><small>After · DEMO-HRIFX-485B-2026</small><ins>Robert</ins> <ins>Jones</ins> is the portfolio manager primarily responsible for day-to-day management of the Fund.</div></div><details><summary>Review checklist</summary><ul><li>Verify the before/after language and affected security or fund directly in the linked SEC filing.</li><li>Confirm the exact SEC fund series and share class before attributing the change.</li><li>Check the disclosure&#x27;s effective date and whether a later amendment superseded it.</li></ul></details></article><article class="card" data-entity="Harbor Ridge Income Fund"><h3>Harbor Ridge Income Fund: benchmark</h3><div class="tags"><span>Revised</span><span>485BPOS</span><span>filed 2026-04-28</span><span>effective date not stated</span></div><div class="two"><div class="quote"><small>Before · DEMO-HRIFX-485B-2025</small>The Fund compares its returns with its benchmark index, the Alder <del>Broad</del> <del>Bond</del> Index.</div><div class="quote"><small>After · DEMO-HRIFX-485B-2026</small>The Fund compares its returns with its benchmark index, the Alder <ins>Short</ins> <ins>Credit</ins> Index.</div></div></article><article class="card" data-entity="Harbor Ridge Income Fund"><h3>Harbor Ridge Income Fund: investment strategy</h3><div class="tags"><span>Added</span><span>485BPOS</span><span>filed 2026-04-28</span><span>effective date not stated</span></div><div class="two"><div class="quote"><small>After · DEMO-HRIFX-485B-2026</small>The Fund&#x27;s principal investment strategies now include writing covered call options on up to 30% of its portfolio.</div></div></article><article class="card" data-entity="Meridian Loop Systems"><h3>Meridian Loop Systems: corporate event</h3><div class="tags"><span>New filing</span><span>8-K</span><span>filed 2026-03-04</span><span>effective 2026-03-31</span></div><div class="two"><div class="quote"><small>After · DEMO-MLSX-8K-0304</small>The Company approved a restructuring plan that reduces its workforce by about 12%, effective March 31, 2026.</div></div><details><summary>Review checklist</summary><ul><li>Verify the before/after language and affected security or fund directly in the linked SEC filing.</li><li>Check the disclosure&#x27;s effective date and whether a later amendment superseded it.</li><li>Compare earlier related filings to determine whether this is a substantive new development.</li></ul></details></article><article class="card" data-entity="Meridian Loop Systems"><h3>Meridian Loop Systems: financial performance</h3><div class="tags"><span>Revised</span><span>10-K</span><span>filed 2026-02-20</span><span>effective date not stated</span></div><div class="figure">$412 million → $365 million <span>-11.4%</span></div><div class="two"><div class="quote"><small>Before · DEMO-MLSX-10K-2024</small>Total revenue for the year was <del>$412</del> million, <del>driven</del> <del>by</del> <del>growth</del> <del>in</del> subscription contracts.</div><div class="quote"><small>After · DEMO-MLSX-10K-2025</small>Total revenue for the year was <ins>$365</ins> million, <ins>reflecting</ins> <ins>the</ins> <ins>loss</ins> <ins>of two</ins> subscription contracts.</div></div><details><summary>Review checklist</summary><ul><li>Verify the before/after language and affected security or fund directly in the linked SEC filing.</li><li>Check the disclosure&#x27;s effective date and whether a later amendment superseded it.</li><li>Compare earlier related filings to determine whether this is a substantive new development.</li></ul></details></article><article class="card" data-entity="Meridian Loop Systems"><h3>Meridian Loop Systems: financial performance</h3><div class="tags"><span>Revised</span><span>10-K</span><span>filed 2026-02-20</span><span>effective date not stated</span></div><div class="figure">$58 million → $31 million <span>-46.6%</span></div><div class="two"><div class="quote"><small>Before · DEMO-MLSX-10K-2024</small>Operating income was <del>$58</del> million for the year, reflecting <del>disciplined</del> <del>hiring.</del></div><div class="quote"><small>After · DEMO-MLSX-10K-2025</small>Operating income was <ins>$31</ins> million for the year, reflecting <ins>higher</ins> <ins>hosting costs.</ins></div></div><details><summary>Review checklist</summary><ul><li>Verify the before/after language and affected security or fund directly in the linked SEC filing.</li><li>Check the disclosure&#x27;s effective date and whether a later amendment superseded it.</li><li>Compare earlier related filings to determine whether this is a substantive new development.</li></ul></details></article><article class="card" data-entity="Meridian Loop Systems"><h3>Meridian Loop Systems: liquidity financing</h3><div class="tags"><span>Added</span><span>10-K</span><span>filed 2026-02-20</span><span>effective date not stated</span></div><div class="two"><div class="quote"><small>After · DEMO-MLSX-10K-2025</small>In October we entered into a $150 million revolving credit facility that matures in 2031.</div></div><details><summary>Review checklist</summary><ul><li>Verify the before/after language and affected security or fund directly in the linked SEC filing.</li><li>Check the disclosure&#x27;s effective date and whether a later amendment superseded it.</li><li>Compare earlier related filings to determine whether this is a substantive new development.</li></ul></details></article><article class="card" data-entity="Meridian Loop Systems"><h3>Meridian Loop Systems: management governance</h3><div class="tags"><span>Revised</span><span>10-K</span><span>filed 2026-02-20</span><span>effective date not stated</span></div><div class="two"><div class="quote"><small>Before · DEMO-MLSX-10K-2024</small><del>Morgan</del> <del>Lee</del> has served as our Chief Financial Officer since <del>2018.</del></div><div class="quote"><small>After · DEMO-MLSX-10K-2025</small><ins>Taylor</ins> <ins>Kim</ins> has served as our Chief Financial Officer since <ins>2025.</ins></div></div></article><article class="card" data-entity="Meridian Loop Systems"><h3>Meridian Loop Systems: risk disclosure</h3><div class="tags"><span>Added</span><span>10-K</span><span>filed 2026-02-20</span><span>effective date not stated</span></div><div class="two"><div class="quote"><small>After · DEMO-MLSX-10K-2025</small>In August we experienced a cybersecurity incident that interrupted service for some customers for four days.</div></div></article>
+<h2>Evaluation</h2><p class="muted">Fictional filings with hand-written labels, so this is not accuracy on real SEC filings. The detector was tuned on the core and adversarial cases, not the holdout.</p>
+<div class="scroll"><table><thead><tr><th>Case group</th><th class="n">Passed</th><th class="n">Precision</th><th class="n">Recall</th><th class="n">F1</th></tr></thead><tbody><tr><td>Adversarial</td><td class="n">10/10</td><td class="n">1.00</td><td class="n">1.00</td><td class="n">1.00</td></tr><tr><td>Core</td><td class="n">22/22</td><td class="n">1.00</td><td class="n">1.00</td><td class="n">1.00</td></tr><tr><td>Stretch</td><td class="n">0/3</td><td class="n">0.00</td><td class="n">0.00</td><td class="n">0.00</td></tr><tr><td>Holdout (not tuned on)</td><td class="n">10/14</td><td class="n">0.91</td><td class="n">0.77</td><td class="n">0.83</td></tr>
+<tr><td>Agent guardrails (scripted model)</td><td class="n">13/13</td><td></td><td></td><td></td></tr></tbody></table></div>
+<h2>Known gaps</h2><p class="muted">These cases fail today. The detector relies on keywords, so it misses changes described in other words and flags some routine edits.</p>
+<div class="scroll"><table><thead><tr><th>Case</th><th>What it tests</th></tr></thead><tbody><tr><td><code>stretch-paraphrase</code></td><td>Reworded risk with the same meaning should not be flagged</td></tr><tr><td><code>stretch-year-roll</code></td><td>Routine fiscal-year roll-forward should not be flagged</td></tr><tr><td><code>stretch-guidance-no-keyword</code></td><td>Outlook raised without using the usual keywords</td></tr><tr><td><code>h-fund-manager-retires-no-title</code></td><td>Retirement described without the words portfolio manager</td></tr><tr><td><code>h-stock-customer-loss</code></td><td>Loss of a major customer, with no category keyword</td></tr><tr><td><code>h-stock-8k-auditor</code></td><td>Auditor dismissed, a common 8-K item</td></tr><tr><td><code>h-stock-share-count-boilerplate</code></td><td>Routine cover-page style update that is not a finding</td></tr></tbody></table></div>
+<h2>Daily briefing</h2><details><summary>Show the generated briefing</summary><pre># SEC Fund &amp; Stock Intelligence | 2026-12-23
+
+**FICTIONAL DEMO DATA.** These companies, funds and filings are invented.
+**Run status:** COMPLETED
+**Watchlist:** 2 fund(s), 2 stock(s)
+**New candidate findings:** 13
+
+Candidate changes require human verification. Fund share-class attribution is not assumed from registrant CIK alone.
+
+## Fund filing changes
+
+5 candidate(s) detected.
+
+### Harbor Ridge Income Fund | investment strategy
+- Form: 485BPOS; filed 2026-04-28
+- Change: added; review priority medium
+- Event ID: b6a67a24dfea8440ea48d3d8c8831631a8ea3848577343b0e8dbd8d5c7975b4f
+- Identity: source_mentions_class_and_series
+- Effective date: unknown
+- Source excerpt: The Fund&#x27;s principal investment strategies now include writing covered call options on up to 30% of its portfolio.
+- Fictional source: synthetic://9900000013/DEMO-HRIFX-485B-2026
+- Investigate: Verify the source passage, fund/class attribution and any effective date.
+
+### Harbor Ridge Income Fund | fees expenses
+- Form: 485BPOS; filed 2026-04-28
+- Change: revised; review priority high
+- Event ID: 2b057f00ebcc2ecad227adda1c60d45647034a2d85b7b300b557abd2cfdbc2bb
+- Identity: source_mentions_class_and_series
+- Effective date: unknown
+- Source excerpt: Management Fees 0.65% Distribution (12b-1) Fees 0.25% Other Expenses 0.10%
+- Fictional source: synthetic://9900000013/DEMO-HRIFX-485B-2026
+- Figure: 0.50% to 0.65% (+0.15 pts)
+- Research: Revised fees expenses disclosure in the 485BPOS filed 2026-04-28: 0.50% to 0.65% (+0.15 pts). Economic significance has not been established.
+  - Investigate: Verify the before/after language and affected security or fund directly in the linked SEC filing.
+  - Investigate: Confirm the exact SEC fund series and share class before attributing the change.
+
+### Harbor Ridge Income Fund | benchmark
+- Form: 485BPOS; filed 2026-04-28
+- Change: revised; review priority medium
+- Event ID: 400b595f340ee486391d91166e3ad3e8e55dd3ac15355b2f2e01e09f97cb0e67
+- Identity: source_mentions_class_and_series
+- Effective date: unknown
+- Source excerpt: The Fund compares its returns with its benchmark index, the Alder Short Credit Index.
+- Fictional source: synthetic://9900000013/DEMO-HRIFX-485B-2026
+- Investigate: Verify the source passage, fund/class attribution and any effective date.
+
+### Harbor Ridge Income Fund | portfolio manager
+- Form: 485BPOS; filed 2026-04-28
+- Change: revised; review priority high
+- Event ID: 07f21539dfaf9aaa68f2a71e1bd1c4e4f463eeba17a6ee0efdfc1209aa968f30
+- Identity: source_mentions_class_and_series
+- Effective date: unknown
+- Source excerpt: Robert Jones is the portfolio manager primarily responsible for day-to-day management of the Fund.
+- Fictional source: synthetic://9900000013/DEMO-HRIFX-485B-2026
+- Research: Revised portfolio manager disclosure in the 485BPOS filed 2026-04-28. Economic significance has not been established.
+  - Investigate: Verify the before/after language and affected security or fund directly in the linked SEC filing.
+  - Investigate: Confirm the exact SEC fund series and share class before attributing the change.
+
+### Copperfield Global Equity ETF | fund lifecycle
+- Form: 497; filed 2026-05-12
+- Change: first_observed; review priority high
+- Event ID: 472a1913fb0d8ce30718bdef434a702fc587bb1bee00a7fb0dfe4dd26027d1d8
+- Identity: unconfirmed_series
+- Effective date (source text): 2026-06-30
+- Source excerpt: The Board of Trustees approved the liquidation of the Fund, effective on or about June 30, 2026.
+- Fictional source: synthetic://9900000014/DEMO-CGEQ-497-0512
+- Research: Newly filed fund lifecycle disclosure in the 497 filed 2026-05-12. Economic significance has not been established.
+  - Investigate: Verify the before/after language and affected security or fund directly in the linked SEC filing.
+  - Investigate: Confirm the exact SEC fund series and share class before attributing the change.
+
+## Stock filing changes
+
+8 candidate(s) detected.
+
+### Meridian Loop Systems | corporate event
+- Form: 8-K; filed 2026-03-04
+- Change: first_observed; review priority high
+- Event ID: fbd5bac6b06082e7aa630049e65d711b95fa77bcb20dc0cbf1cfdefd4af6e05d
+- Identity: registrant_only
+- Effective date (source text): 2026-03-31
+- Source excerpt: The Company approved a restructuring plan that reduces its workforce by about 12%, effective March 31, 2026.
+- Fictional source: synthetic://9900000011/DEMO-MLSX-8K-0304
+- Research: Newly filed corporate event disclosure in the 8-K filed 2026-03-04. Economic significance has not been established.
+  - Investigate: Verify the before/after language and affected security or fund directly in the linked SEC filing.
+  - Investigate: Check the disclosure&#x27;s effective date and whether a later amendment superseded it.
+
+### Meridian Loop Systems | liquidity financing
+- Form: 10-K; filed 2026-02-20
+- Change: added; review priority high
+- Event ID: e4b96c5a67cad04a966bb2774b31b3da3d28a37adc410e8ce1b296c5de03c4c7
+- Identity: registrant_only
+- Effective date: unknown
+- Source excerpt: In October we entered into a $150 million revolving credit facility that matures in 2031.
+- Fictional source: synthetic://9900000011/DEMO-MLSX-10K-2025
+- Research: New liquidity financing disclosure in the 10-K filed 2026-02-20. Economic significance has not been established.
+  - Investigate: Verify the before/after language and affected security or fund directly in the linked SEC filing.
+  - Investigate: Check the disclosure&#x27;s effective date and whether a later amendment superseded it.
+
+### Meridian Loop Systems | management governance
+- Form: 10-K; filed 2026-02-20
+- Change: revised; review priority medium
+- Event ID: 6c3914478dbda3a4a3011cde0220cac0b3b6a0eedce734c0e1327df3e4be68a2
+- Identity: registrant_only
+- Effective date: unknown
+- Source excerpt: Taylor Kim has served as our Chief Financial Officer since 2025.
+- Fictional source: synthetic://9900000011/DEMO-MLSX-10K-2025
+- Investigate: Verify the source passage, fund/class attribution and any effective date.
+
+### Meridian Loop Systems | risk disclosure
+- Form: 10-K; filed 2026-02-20
+- Change: added; review priority medium
+- Event ID: 9e20b4ec02ae65e6d9ae511b34ba89afcb71dc5b3a37743ff663c552cee24a27
+- Identity: registrant_only
+- Effective date: unknown
+- Source excerpt: In August we experienced a cybersecurity incident that interrupted service for some customers for four days.
+- Fictional source: synthetic://9900000011/DEMO-MLSX-10K-2025
+- Investigate: Verify the source passage, fund/class attribution and any effective date.
+
+### Meridian Loop Systems | financial performance
+- Form: 10-K; filed 2026-02-20
+- Change: revised; review priority high
+- Event ID: 63422f22c218c6d93e0ca25838885d650b9e1ee13a0af1a51d1e853b930c9d93
+- Identity: registrant_only
+- Effective date: unknown
+- Source excerpt: Operating income was $31 million for the year, reflecting higher hosting costs.
+- Fictional source: synthetic://9900000011/DEMO-MLSX-10K-2025
+- Figure: $58 million to $31 million (-46.6%)
+- Research: Revised financial performance disclosure in the 10-K filed 2026-02-20: $58 million to $31 million (-46.6%). Economic significance has not been established.
+  - Investigate: Verify the before/after language and affected security or fund directly in the linked SEC filing.
+  - Investigate: Check the disclosure&#x27;s effective date and whether a later amendment superseded it.
+
+### Meridian Loop Systems | financial performance
+- Form: 10-K; filed 2026-02-20
+- Change: revised; review priority high
+- Event ID: 1c6f5b838002f762c49faa87d11fe2a465aab66456e6c3ac0d8e3bab1c3f5d68
+- Identity: registrant_only
+- Effective date: unknown
+- Source excerpt: Total revenue for the year was $365 million, reflecting the loss of two subscription contracts.
+- Fictional source: synthetic://9900000011/DEMO-MLSX-10K-2025
+- Figure: $412 million to $365 million (-11.4%)
+- Research: Revised financial performance disclosure in the 10-K filed 2026-02-20: $412 million to $365 million (-11.4%). Economic significance has not been established.
+  - Investigate: Verify the before/after language and affected security or fund directly in the linked SEC filing.
+  - Investigate: Check the disclosure&#x27;s effective date and whether a later amendment superseded it.
+
+### Fenwick Tidal Energy | liquidity financing
+- Form: 10-Q; filed 2026-05-05
+- Change: revised; review priority high
+- Event ID: 37c16bfc28e29fc0b57591bcc8c9f2c8969beaeaf821152bbabd5fef9d7626c4
+- Identity: registrant_only
+- Effective date: unknown
+- Source excerpt: We were not in compliance with one debt covenant at quarter end and obtained a waiver from our lenders.
+- Fictional source: synthetic://9900000012/DEMO-FTEN-10Q-Q1-2026
+- Research: Revised liquidity financing disclosure in the 10-Q filed 2026-05-05. Economic significance has not been established.
+  - Investigate: Verify the before/after language and affected security or fund directly in the linked SEC filing.
+  - Investigate: Check the disclosure&#x27;s effective date and whether a later amendment superseded it.
+
+### Fenwick Tidal Energy | financial performance
+- Form: 10-Q; filed 2026-05-05
+- Change: revised; review priority high
+- Event ID: cdc60c18a9eb25a9aca1bc0941bc9d5c5d7a22667bc181856ce64c54a0c940a7
+- Identity: registrant_only
+- Effective date: unknown
+- Source excerpt: Net sales for the quarter were $96 million across all regions.
+- Fictional source: synthetic://9900000012/DEMO-FTEN-10Q-Q1-2026
+- Figure: $81 million to $96 million (+18.5%)
+- Research: Revised financial performance disclosure in the 10-Q filed 2026-05-05: $81 million to $96 million (+18.5%). Economic significance has not been established.
+  - Investigate: Verify the before/after language and affected security or fund directly in the linked SEC filing.
+  - Investigate: Check the disclosure&#x27;s effective date and whether a later amendment superseded it.
+
+## Method and limitations
+Filing and detected dates are different. These are source-linked lexical/category candidates, not confirmed material events or trade advice.
+Daily completeness applies to the configured watchlist and supported forms only. Failed filings and missing fund identity are not silently cleared.
+</pre></details>
+</main><script>
+const buttons=[...document.querySelectorAll('[data-filter]')],cards=[...document.querySelectorAll('[data-entity]')];
+buttons.forEach(b=>b.addEventListener('click',()=>{buttons.forEach(x=>x.setAttribute('aria-pressed',x===b));
+cards.forEach(c=>c.hidden=b.dataset.filter!=='all'&&c.dataset.entity!==b.dataset.filter)}));
+</script></body></html>

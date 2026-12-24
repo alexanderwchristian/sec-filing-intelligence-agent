@@ -1,0 +1,37 @@
+name: Tests
+on:
+  push:
+  pull_request:
+
+jobs:
+  unit:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ['3.11', '3.12', '3.13']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install package and tests
+        run: python -m pip install -e '.[dev]'
+      - name: Compile source and UI
+        run: python -m compileall -q app.py src/filing_intel
+      - name: Run tests
+        run: python -m pytest
+      - name: Validate synthetic evaluation
+        run: filing-intel evaluate
+      - name: Fund and stock benchmark with regression gate
+        run: filing-intel benchmark
+  dashboard:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install with the dashboard
+        run: python -m pip install -e '.[ui,dev]'
+      - name: Run the dashboard on demo data
+        run: python -m pytest tests/test_demo.py -rs

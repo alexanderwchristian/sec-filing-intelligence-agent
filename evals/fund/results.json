@@ -1,0 +1,93 @@
+{
+ "run_date": "2026-12-23",
+ "cases": 24,
+ "repeats": 3,
+ "effort": "medium",
+ "models": [
+  {
+   "model": "keyword-detector",
+   "recall": 0.333,
+   "recall_range": [
+    0.333,
+    0.333
+   ],
+   "precision": 0.471,
+   "notable_recall": 0.2,
+   "upcoming_recall": 0.091,
+   "date_accuracy": 0.625,
+   "quote_accuracy": 1.0,
+   "failed_calls": 0,
+   "calls": 24,
+   "median_seconds": 0.0,
+   "cost_usd": 0.0
+  },
+  {
+   "model": "gpt-6.2-sol",
+   "recall": 1.0,
+   "recall_range": [
+    1.0,
+    1.0
+   ],
+   "precision": 0.947,
+   "notable_recall": 1.0,
+   "upcoming_recall": 0.939,
+   "date_accuracy": 0.986,
+   "quote_accuracy": 1.0,
+   "failed_calls": 0,
+   "calls": 72,
+   "median_seconds": 2.69,
+   "cost_usd": 0.26
+  },
+  {
+   "model": "claude-sonnet-5-6",
+   "recall": 1.0,
+   "recall_range": [
+    1.0,
+    1.0
+   ],
+   "precision": 1.0,
+   "notable_recall": 1.0,
+   "upcoming_recall": 1.0,
+   "date_accuracy": 1.0,
+   "quote_accuracy": 1.0,
+   "failed_calls": 0,
+   "calls": 72,
+   "median_seconds": 2.49,
+   "cost_usd": 0.443
+  },
+  {
+   "model": "gpt-6-luna",
+   "recall": 0.958,
+   "recall_range": [
+    0.958,
+    0.958
+   ],
+   "precision": 1.0,
+   "notable_recall": 1.0,
+   "upcoming_recall": 1.0,
+   "date_accuracy": 1.0,
+   "quote_accuracy": 1.0,
+   "failed_calls": 0,
+   "calls": 72,
+   "median_seconds": 1.89,
+   "cost_usd": 0.0143
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "recall": 1.0,
+   "recall_range": [
+    1.0,
+    1.0
+   ],
+   "precision": 1.0,
+   "notable_recall": 1.0,
+   "upcoming_recall": 1.0,
+   "date_accuracy": 1.0,
+   "quote_accuracy": 1.0,
+   "failed_calls": 0,
+   "calls": 72,
+   "median_seconds": 2.11,
+   "cost_usd": 0.0281
+  }
+ ]
+}
